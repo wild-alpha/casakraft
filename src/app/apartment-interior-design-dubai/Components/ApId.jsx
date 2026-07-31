@@ -89,9 +89,9 @@ const ApId = () => {
 
         {/* MAIN HEADING & INTRO */}
         <div className="space-y-8 max-w-4xl mx-auto text-left">
-          <h1 className="text-3xl md:text-5xl font-normal text-white text-center font-serif leading-tight">
+          <h2 className="text-3xl md:text-5xl font-normal text-white text-center font-serif leading-tight">
             Apartment Interior Design in  <span className="text-[#B89D6A]">Dubai</span>
-          </h1>
+          </h2>
 
           <div className="text-sm sm:text-base leading-relaxed text-[#C8B9A7] space-y-4 font-light text-center">
             <p>

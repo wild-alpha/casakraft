@@ -18,7 +18,7 @@ const DesignV = () => {
 
         {/* Sub-text */}
         <p className="text-[#C8B9A7] text-xs md:text-sm mb-8 font-light max-w-xl mx-auto">
-          Apartment Interior Design & Renovation Company in Dubai
+          Luxury Penthouse Interior Design & Fit-Out Specialists in Palm Jumeirah, Dubai
         </p>
 
         {/* Action Buttons */}

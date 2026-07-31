@@ -14,8 +14,8 @@ const TestimonialCarousel = () => {
   const testimonials = [
     {
       quote:
-        " Casa Kraft Interiors transformed our apartment into a stylish and comfortable home. The attention to detail and quality of the finishes truly exceeded our expectations.",
-      author: "Rajesh Patel, Business Bay",
+        " It was really amazing to work with Casa Kraft Interiors. They knew what we wanted and made our penthouse look like a luxury and comfortable house. The whole process went well, and we got results that exceeded our expectations.",
+      author: "Aisha Al Hammadi",
     },
   ];
 
@@ -112,54 +112,67 @@ const TestimonialCarousel = () => {
 };
 
 const apartmentGallery = [
-  { image: "/images/acacia-1.png", link: "/acacia-3-bedroom-apartment" },
-  { image: "/images/bulgari-9.png", link: "/bulgari-2-bedroom-apartment" },
-  { image: "/images/citywalk-8.png", link: "city-walk-3-bedroom-apartment" },
-  { image: "/images/jbr-1.png", link: "/jbr-3-bedroom-apartment" },
-  { image: "/images/nba-1.png", link: "/nikki-beach-2-bedroom-apartment" },
-  { image: "/images/pja-7.png", link: "palm-jumeirah-apartment" },
-  { image: "/images/dca-9.png", link: "/dubai-creek-2-bedroom-apartment" },
-  { image: "/images/ca-8.png", link: "/contemporary-2-bedroom-apartment" },
-  { image: "/images/mha-2.png", link: "/mirdif-hills-apartment" },
-  { image: "/images/sam-4.png", link: "/studio-apartment-in-milan" },
-  { image: "/images/ba-3.png", link: "/bvlgari-one-bedroom-apartment" },
-  { image: "/images/aa-7.png", link: "/amfali-4-bedroom-apartment" },
-  { image: "/images/dso-5.png", link: "/dubai-silicon-oasis-apartment" },
+  { image: "/images/Penthouse (2).jpeg"},
+  { image: "/images/Penthouse (3).jpeg" },
+  { image: "/images/Penthouse (4).jpeg" },
+  { image: "/images/Penthouse (5).jpeg" },
+  
+  
 ];
 
 const krSteps = [
   {
     id: '01',
-    title: 'Discovery & Consultation',
-    desc: 'Every project starts with understanding budget, lifestyle and functional requirements, since the process works best when the concept is built around how the client actually lives, not a generic template.',
+    title: 'Initial Consultation & Brief',
+    desc: ' A first meeting at the showroom or on-site where we map budget, how the space is actually used day to day, and any style direction the client already has in mind. This becomes the reference brief every later decision gets checked against.',
   },
   {
     id: '02',
-    title: 'Concept Development',
-    desc: 'Casa Kraft designers produce spatial plans, mood boards and full 3D rendering so the client can visualize the apartment and make real decisions before anything is ordered.',
+    title: 'Site Visit & Measurement',
+    desc: 'Our team surveys the unit in person, recording structural conditions, glazing and window details, ceiling heights, and terrace or balcony specifics where relevant. These measurements feed straight into the concept and 3D stages, so nothing gets redesigned later over a missed dimension.',
   },
   {
     id: '03',
-    title: 'Quality Material Selection',
-    desc: 'Materials, finishes, furnishings, lighting and fabrics get chosen to match the agreed design style with space planning confirmed alongside material choices rather than after them.',
+    title: 'Concept Development & Moodboarding',
+    desc: 'Before any detailed drawing starts, we settle the material palette, colour direction, and overall style contemporary, timeless, or a specific reference the client brings through moodboards and material samples. The look of the space gets agreed in principle here, so the 3D stage is refining a direction rather than inventing one.',
   },
   {
     id: '04',
-    title: 'Execution & Fit-Out',
-    desc: 'Project managers, craftsmen and fit-out specialists carry out the plan from civil work through joinery installation to a consistent quality standard.',
+    title: '3D Design & Visualization',
+    desc: ' Full 3D renders and walkthroughs of every room let the client see the finished space  layout, finishes, lighting  before any material is ordered or joinery is cut. Revisions happen on screen at this stage, which is far cheaper than revisions on-site once execution starts.',
   },
   {
     id: '05',
-    title: 'Final Handover',
-    desc: 'A full inspection catches anything that needs adjusting before the apartment is handed over complete.',
+    title: 'Material & Finish Selection',
+    desc: 'Stone, joinery finishes, and fabric choices get confirmed against the approved concept and 3D visuals usually against physical samples rather than renders alone, since stone veining and wood grain read differently in person. Everything is locked here before it is priced in the quotation.',
+  },
+   {
+    id: '06',
+    title: ' Detailed Quotation',
+    desc: 'An itemized quotation broken down by room and scope  joinery, flooring, MEP, finishes instead of one lump-sum figure, so the client can see exactly where the budget goes and adjust scope room by room if needed.',
+  },
+   {
+    id: '07',
+    title: 'Approvals & NOC',
+    desc: 'Dubai Municipality, Dubai Civil Defence, and the relevant developer authority  Nakheel or Trakhees for a Palm Jumeirah unit  all sign off before work begins, with Casa Kraft in-house team handling every submission directly. The client is not the one chasing paperwork.',
+  },
+   {
+    id: '08',
+    title: 'Execution, Joinery & Fit-Out',
+    desc: 'This is where the design becomes physical: on-site build work, bespoke joinery installation, and MEP coordination all run in parallel under the same in-house team rather than being handed between separate contractors. Regular site updates keep the client informed through this stage.',
+  },
+   {
+    id: '09',
+    title: 'Final Styling, Quality Check & Handover',
+    desc: ' Furniture and final styling go in once the build is otherwise complete. A full snag list is closed out  joinery alignment, finish quality, MEP function all checked  before a final walkthrough confirms the space matches what was agreed at the 3D stage, and it is handed over turnkey.',
   },
 ];
 
 const serviceAreas = [
-  { title: "Dubai Marina" },
-  { title: "Downtown Dubai" },
+  { title: "Dubai Marina", link: "/interior-design-dubai-marina" },
+  { title: "Downtown Dubai", link: "/interior-design-downtown-dubai" },
   { title: "Business Bay", link: "/interior-design-company-business-bay" },
-  { title: "Palm Jumeirah", link: "/interior-design-palm-jumeirah" },
+  { title: "Palm Jumeirah" },
   { title: "Jumeirah Lake Towers" },
   { title: "Dubai Hills Estate" },
   { title: "Dubai Creek Harbour" },
@@ -168,55 +181,41 @@ const serviceAreas = [
 
 const faqs = [
   {
-    question: 'How much does apartment interior design cost in Dubai?',
+    question: 'How much does penthouse interior design cost in Palm Jumeirah?',
     answer:
-      'Cost depends on the apartment size, style of design, material choices, and the amount of fit-out work involved. General Dubai market ranges run from roughly AED 25,000–80,000 for a studio or 1-bedroom up to AED 250,000+ for a full turnkey 3-bedroom fit-out, depending on finish level and how much joinery and layout work is involved. Book a walkthrough for an exact quote rather than a broad estimate; the consultation is complimentary once you confirm your project with us.',
+      'Costs generally range from AED 400 to 900+ per square foot depending on finish level, materials, and whether smart-home automation is included. Larger, fully bespoke units sit at the higher end of that range.',
   },
   {
-    question: 'Who is the best apartment interior design company in Dubai?',
+    question: 'How long does a penthouse interior design project take?',
     answer:
-      'Casa Kraft Interiors has 8+ years of experience and 200+ residential projects, with in-house design, joinery, and approvals under one roof, making it a full-service alternative to coordinating separate designers and contractors.',
+      'A full penthouse project typically runs 10 to 20 weeks from initial consultation to handover, depending on size, approval timelines, and the extent of custom joinery involved.',
   },
   {
-    question: 'How long does apartment interior design take in Dubai?',
+    question: 'Do you provide 3D visualization before starting a penthouse project?',
     answer:
-      'Most such projects and renovations run 4 to 8 weeks, depending on size, scope, and how much fit-out work is included alongside the design itself.',
+      'Yes. Casa Kraft provides full 3D design visualization before any material orders or construction begins, so clients can review the layout and finishes in advance.',
   },
   {
-    question: 'What is included in apartment interior design in Dubai?',
+    question: 'Is penthouse interior design more expensive than villa interior design in Palm Jumeirah?',
     answer:
-      'Space planning, custom joinery, materials and furniture selection, and fit-out execution, with approvals handled in-house where structural or electrical work is involved.',
+      ' It can be, largely due to higher-spec finishes, more extensive bespoke joinery, and the technical complexity of double-height ceilings and large glazing. Villa renovation in Dubai currently runs AED 150–400 per sq ft as a comparison point.',
   },
   {
-    question: 'Do I need building management approval or a NOC to renovate my apartment in Dubai?',
+    question: 'Who is the best penthouse interior design company in Palm Jumeirah?',
     answer:
-      'Cosmetic changes to furniture, lighting, paint, and soft furnishings almost never need approval. Anything touching plumbing, electrical routing, or load-bearing walls typically requires a No Objection Certificate from building management first. We handle this submission as part of the turnkey process.',
+      'Casa Kraft Interior Design & Renovation has 8+ years of experience and 200+ residential projects, with in-house approvals handled across Dubai Municipality, Civil Defense, Trakhees, and DDA, a full-service alternative to managing design, joinery, and approvals through separate contractors.',
   },
   {
-    question: 'Can you design a rented apartment or only owned units?',
+    question: 'Can one company handle penthouse design, joinery, and approvals together?',
     answer:
-      'Yes, most of our apartment clients rent rather than own. Furniture, joinery, lighting, and styling changes generally do not need landlord sign-off; structural changes do. We will flag anything that needs landlord approval before work starts.',
+      'Yes. Casa Kraft manages the full journey design, custom joinery, and regulatory approvals under a single contract, which removes the coordination gaps that come from hiring separate firms for each stage.',
   },
   {
-    question: 'What is included in a turnkey apartment fit-out package?',
+    question: 'How do I hire a penthouse interior designer in Dubai?',
     answer:
-      'Our design packages at Casa Kraft cover design concept, material and furniture sourcing, custom joinery, on-site execution with a dedicated supervisor, and final styling one contract, one point of contact, from first walkthrough to handover.',
+      ' Start with a free consultation to share your brief, budget, and timeline. Casa Kraft follows up with a site visit and 3D concept before any commitment, so you can see the direction before signing off on execution.',
   },
-  {
-    question: 'Can you design small apartments in Dubai?',
-    answer:
-      'Yes. Our designers optimize available space in small units through clever layout, multi-functional furniture, and space-saving storage systems see our dedicated studio apartment interior design page for more detail.',
-  },
-  {
-    question: 'Do you offer smart home integration as part of apartment design?',
-    answer:
-      'Yes, lighting scenes, scheduled climate control, motorized blinds, and video intercom integration are specified at the concept stage so wiring is planned before joinery goes in, rather than retrofitted afterward.',
-  },
-  {
-    question: 'Do you provide custom furniture for apartments in Dubai?',
-    answer:
-      'Yes. Using our own joinery workshop, we design and produce custom wardrobes, kitchen units, TV units, and storage sized to your specific apartment.',
-  },
+ 
   
 ];
 
@@ -233,19 +232,26 @@ const DProjects = () => {
           {/* Left Side - Text */}
           <div>
             <h2 className="text-2xl md:text-4xl font-serif text-white mb-6 font-normal">
-              Why Choose Casa Kraft for <span className="text-[#B89D6A]"> <a href="https://www.google.com/search?sca_esv=af942003f9f66d10&sxsrf=APpeQnvkG4jgh-s48l3uFU-gr2MlJGlPuQ:1785158445032&kgmid=/g/11yql27kgy&q=Casa+Kraft+Interiors&shem=dlvs1,epsd1,ltae,rimspwouoe&shndl=30&source=sh/x/loc/uni/m1/1&kgs=ada3c3875c102179&utm_source=dlvs1,epsd1,ltae,rimspwouoe,sh/x/loc/uni/m1/1" className="font-bold hover:underline text-[#B89D6A]">
-Apartment Interior Design Dubai </a></span> 
+              Why   <span className="text-[#B89D6A]"> <a href="https://casakraftinteriors.ae/interior-design-palm-jumeirah" className="font-bold hover:underline text-[#B89D6A]">
+Palm Jumeirah </a></span> Penthouses Need a Different Design Approach
+            </h2>
+
+            <p className="text-[#C8B9A7] text-xs md:text-sm font-light leading-relaxed mb-6">
+              There are certain structural differences between a penthouse and an ordinary apartment, which is why the concept of standard interior design cannot be applied to the former. Planning is needed to balance issues such as lighting, heating, and space with the help of double ceiling heights, glazing, and terraces.
+This is why choosing a professional penthouse interior design company in Dubai matters. The interior of a luxury penthouse not only adds value to its architecture but also makes the investment worthwhile.  That is the reason why people prefer penthouse interior designers in Palm Jumeirah over a general construction firm.            </p>
+         <h2 className="text-2xl md:text-4xl font-serif text-white mb-6 font-normal">
+            Get Modern Penthouse   <span className="text-[#B89D6A]">Design Solutions</span> By Casa Kraft
             </h2>
 
             <p className="text-[#C8B9A7] text-xs md:text-sm font-light leading-relaxed">
-              Casa Kraft is a licensed apartment interior design contractor in Dubai and a genuine one-company, full-journey provider. Design, custom joinery and approvals Dubai Municipality, Dubai Civil Defence, Nakheel, Emaar, Trakhees, and DDA all sit with one in-house team instead of being split across separate firms. There's also a physical showroom to back it up: Casa Kraft is a showroom-based interior design company in Dubai, based at The Curve Building, Sheikh Zayed Road, where clients can see materials and finishes in person instead of judging them from a render. That combination is what makes Casa Kraft one of the best apartment interior design companies in Dubai for anyone who wants to hire an apartment interior designer without coordinating multiple vendors themselves.
-            </p>
+              Straight lines, neutral background, and just one or two elements to create impact rather than many elements are the foundations on which a modern penthouse design is built. The Casa Kraft team takes the unique characteristics of each penthouse into consideration when designing the interior glazing, height of the ceiling, and the presence of views of water, which affect the extent to which the minimalism of the design can go. Both acoustic and thermal comfort are considered as part of the aesthetics, so the finished space looks contemporary and actually lives well day to day.
+              </p>
           </div>
 
           {/* Right Side - Image */}
           <div className="relative overflow-hidden border border-[#3B382B] rounded-none">
             <Image
-              src="/images/pja-3.png"
+              src="/images/Penthouse (6).jpeg"
               alt="Villa Interior Design Dubai"
               width={700}
               height={500}
@@ -264,37 +270,34 @@ Apartment Interior Design Dubai </a></span>
             OUR PORTFOLIO
           </p>
           <h2 className="text-2xl md:text-4xl font-serif text-white mb-3 font-normal">
-            Apartment Interior <span className="text-[#B89D6A]">Design Portfolio</span>
+            Penthouse Interior <span className="text-[#B89D6A]">Design Portfolio</span>
           </h2>
 
           <p className="max-w-2xl mx-auto text-[#C8B9A7] text-xs sm:text-sm font-light">
-            Explore a selection of luxury and modern Apartments showcasing our
-            craftsmanship, premium finishes, and attention to detail.
+            Explore a curated selection of luxury penthouses in Palm Jumeirah, showcasing bespoke joinery, expansive ocean view layouts, premium marble finishes, and tailored architectural craftsmanship.
           </p>
         </div>
 
         <div className="relative overflow-hidden">
           <div className="flex animate-marquee gap-5 w-max">
             {[...apartmentGallery, ...apartmentGallery].map((project, index) => (
-              <Link
-                key={index}
-                href={project.link}
-                className="group relative flex-shrink-0 overflow-hidden border border-[#3B382B] rounded-none"
-              >
-                <Image
-                  src={project.image}
-                  alt={`Villa Project ${index + 1}`}
-                  width={600}
-                  height={450}
-                  className="w-[300px] sm:w-[360px] md:w-[340px] h-[220px] sm:h-[260px] md:h-[230px] object-cover transition duration-500 group-hover:scale-105"
-                />
+  
+             <div className="relative group overflow-hidden inline-block">
+  <Image
+    src={project.image}
+    alt={`Penthouse Project ${index + 1}`}
+    width={600}
+    height={450}
+    className="w-[300px] sm:w-[360px] md:w-[340px] h-[220px] sm:h-[260px] md:h-[230px] object-cover transition duration-500 group-hover:scale-105"
+  />
 
-                <div className="absolute inset-0 bg-[#0D0E0D]/80 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
-                  <span className="text-[#B89D6A] text-sm font-medium uppercase tracking-widest font-serif">
-                    View Project
-                  </span>
-                </div>
-              </Link>
+  <div className="absolute inset-0 bg-[#0D0E0D]/80 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+    <span className="text-[#B89D6A] text-sm font-medium uppercase tracking-widest font-serif">
+      View Project
+    </span>
+  </div>
+</div>
+             
             ))}
           </div>
         </div>
@@ -308,11 +311,11 @@ Apartment Interior Design Dubai </a></span>
             HOW WE WORK
           </p>
           <h2 className="text-2xl md:text-4xl font-serif text-white text-center mb-3 font-normal">
-            Our Apartment Interior <span className="text-[#B89D6A]">Design Process in Dubai</span>
+           How Your Penthouse Project  <span className="text-[#B89D6A]">Comes to Life</span>
           </h2>
 
           <p className="text-center text-xs md:text-sm text-[#C8B9A7] mb-10 font-light max-w-xl mx-auto">
-            The design process at Casa Kraft runs through five stages, from first consultation to handover.
+            The penthouse interior design process in Dubai involves more coordination than a standard apartment project, simply because more trades and approvals are involved. Casa Kraft runs this in nine stages:
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -351,7 +354,7 @@ Apartment Interior Design Dubai </a></span>
           </h2>
 
           <p className="text-[#C8B9A7] text-xs md:text-sm mb-8 font-light">
-            Apartment Interior Design & Renovation Company in Dubai
+             Luxury Penthouse Interior Design & Fit-Out Specialists in Palm Jumeirah, Dubai
           </p>
 
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
@@ -391,12 +394,11 @@ Apartment Interior Design Dubai </a></span>
               LOCATIONS
             </p>
             <h2 className="text-2xl md:text-4xl font-serif text-white text-center mb-3 font-normal">
-              Communities We Serve <span className="text-[#B89D6A]">Across Dubai</span>
+              Dubai Communities <span className="text-[#B89D6A]">We Serve</span>
             </h2>
 
             <p className="text-[#C8B9A7] max-w-3xl mx-auto text-xs md:text-sm font-light">
-              Palm Jumeirah, Emaar or Trakhees for several master-planned communities) handled in-house rather than left to the client. Interior styles range from contemporary and minimalist to Arabic style direction, matched to each community and client brief as a  <a href="https://casakraftinteriors.ae/about-us" className="font-bold hover:underline text-[#B89D6A]">
-licensed contractor </a> with Dubai Municipality approval handled in-house.
+              Our team manages approvals from authorities such as Nakheel, Emaar, Trakhees, and Dubai Municipality, ensuring a smooth project from start to finish. We create contemporary, minimalist, Moroccan-style and classic Arabic interiors, tailoring every design to the community, property, and client's vision. 
             </p>
           </div>
 
@@ -453,225 +455,257 @@ licensed contractor </a> with Dubai Municipality approval handled in-house.
         {/* Why Apartment Interior Design in Dubai Matters (H2) */}
         <div className="max-w-4xl mx-auto bg-[#121312] border border-[#3B382B] rounded-none p-6 sm:p-10 space-y-6">
           <h2 className="text-2xl md:text-3xl font-serif text-white">
-            Why <span className="text-[#B89D6A]">Apartment Interior Design</span> in Dubai Matters
+              <span className="text-[#B89D6A]">Casa Kraft vs. Multiple Contractors:</span> What's the Difference?
           </h2>
           <p className="text-[#C8B9A7] text-xs md:text-sm font-light leading-relaxed">
-            Apartment interior design in Dubai matters because an apartment's layout, glazing and shared-building rules differ from a villa's — floor plates are fixed and structural changes usually need building-management sign off. The design has to work with what the unit offers, not reshape it. Apartment interiors for investors in Dubai comes down to resale value and rental speed. For landlords, apartment interior design for landlords in Dubai is about tenant retention over years not a single sale. For tenants, apartment interior design for tenants in Dubai is usually a lighter refresh within lease terms. Is it worth it? For most owners, yes it outlasts DIY and costs less than redoing the work later.
+            By Choosing Casa Kraft, which is among the Top penthouse interior design companies in Dubai, you get your design, joinery, approvals, and project management from a single experienced team through a single contract. You won’t need to coordinate with various contractors because you will only have one point of contact for your design, joinery, approvals, and project management.<br/>
+          Our own team takes care of approvals and NOCs from the relevant authority, thus ensuring that there aren’t any delays in the process. There will be better communication, no coordination problems among various vendors and consistent quality because of this method. Even after the completion of your project, you will have post-handover support provided to you under the same contract.
           </p>
         </div>
 
-        {/* Apartment Interior Design vs Renovation in Dubai (H3) */}
-        <div className="max-w-4xl mx-auto bg-[#121312] border border-[#3B382B] rounded-none p-6 sm:p-10 space-y-6">
-          <h3 className="text-xl md:text-2xl font-serif text-white">
-            Apartment Interior Design vs <span className="text-[#B89D6A]">Renovation in Dubai</span>
-          </h3>
-          <p className="text-[#C8B9A7] text-xs md:text-sm font-light leading-relaxed">
-            Apartment interiors vs. renovation in Dubai is a common point of confusion. Interior design covers layout, furniture, materials, and styling; renovation covers structural, civil and MEP work. Casa Kraft offers both under one roof, so it isn't really a hard choice between the two but knowing the difference sets the right budget and expectations from the start.
-          </p>
+       {/* Pricing Guide Section */}
+<div className="max-w-4xl mx-auto bg-[#121312] border border-[#3B382B] rounded-none p-6 sm:p-10 space-y-6 mt-12">
+  <h3 className="text-xl md:text-2xl font-serif text-white">
+    Palm Jumeirah Penthouse Interior Design <span className="text-[#B89D6A]">Pricing Guide</span>
+  </h3>
+  <p className="text-[#C8B9A7] text-xs md:text-sm font-light leading-relaxed">
+    Penthouse interior design cost in Dubai depends on the finish level, the extent of custom joinery, and whether smart home automation is included. Understanding the price per sq ft up front helps set a realistic budget before design work starts. These are indicative Dubai market ranges; get a free, project-specific quote for exact costs. For context, villa renovation in Dubai currently runs AED 150–400 per sq ft; the higher penthouse range reflects larger glazing packages, higher-spec finishes, and more extensive bespoke joinery.
+  </p>
 
-          <div className="overflow-x-auto">
-            <table className="w-full text-left border-collapse border border-[#3B382B] text-xs md:text-sm text-[#C8B9A7]">
-              <thead>
-                <tr className="bg-[#0D0E0D] text-[#B89D6A] font-serif border-b border-[#3B382B]">
-                  <th className="p-3 border-r border-[#3B382B]">Aspect</th>
-                  <th className="p-3 border-r border-[#3B382B]">Interior Design and Fit-Out</th>
-                  <th className="p-3">Apartment Renovation</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-[#3B382B]">
-                <tr>
-                  <td className="p-3 font-medium text-white border-r border-[#3B382B]">Main purpose</td>
-                  <td className="p-3 border-r border-[#3B382B]">Design and implementation of the interior</td>
-                  <td className="p-3">Broader upgrading of the existing apartment and its systems</td>
-                </tr>
-                <tr>
-                  <td className="p-3 font-medium text-white border-r border-[#3B382B]">Typical works</td>
-                  <td className="p-3 border-r border-[#3B382B]">Space planning, finishes, ceilings, flooring, lighting, and joinery</td>
-                  <td className="p-3">Demolition, major layout changes, bathroom or kitchen rebuilding, and extensive MEP upgrades</td>
-                </tr>
-                <tr>
-                  <td className="p-3 font-medium text-white border-r border-[#3B382B]">Structural work</td>
-                  <td className="p-3 border-r border-[#3B382B]">Normally excluded</td>
-                  <td className="p-3">May be included where technically permitted</td>
-                </tr>
-                <tr>
-                  <td className="p-3 font-medium text-white border-r border-[#3B382B]">Approvals</td>
-                  <td className="p-3 border-r border-[#3B382B]">Depends on the building and fixed works</td>
-                  <td className="p-3">Usually more extensive</td>
-                </tr>
-                <tr>
-                  <td className="p-3 font-medium text-white border-r border-[#3B382B]">Best suited for</td>
-                  <td className="p-3 border-r border-[#3B382B]">Developer-finished units and design-led upgrades</td>
-                  <td className="p-3">Older units needing deeper structural or system changes</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
+  <div className="overflow-x-auto">
+    <table className="w-full text-left border-collapse border border-[#3B382B] text-xs md:text-sm text-[#C8B9A7]">
+      <thead>
+        <tr className="bg-[#0D0E0D] text-[#B89D6A] font-serif border-b border-[#3B382B]">
+          <th className="p-3 border-r border-[#3B382B]">Finish level</th>
+          <th className="p-3 border-r border-[#3B382B]">Approx. cost per sqft (AED)</th>
+          <th className="p-3 border-r border-[#3B382B]">Est. total cost*</th>
+          <th className="p-3">What it typically includes</th>
+        </tr>
+      </thead>
+      <tbody className="divide-y divide-[#3B382B]">
+        <tr>
+          <td className="p-3 font-medium text-white border-r border-[#3B382B]">Refined contemporary</td>
+          <td className="p-3 border-r border-[#3B382B]">400–550</td>
+          <td className="p-3 border-r border-[#3B382B]">AED 1.80M – 2.48M</td>
+          <td className="p-3">Quality materials, custom joinery in key rooms, standard MEP</td>
+        </tr>
+        <tr>
+          <td className="p-3 font-medium text-white border-r border-[#3B382B]">High-end luxury</td>
+          <td className="p-3 border-r border-[#3B382B]">550–750</td>
+          <td className="p-3 border-r border-[#3B382B]">AED 2.48M – 3.38M</td>
+          <td className="p-3">Premium stone/marble, full bespoke joinery, smart-home integration</td>
+        </tr>
+        <tr>
+          <td className="p-3 font-medium text-white border-r border-[#3B382B]">Ultra-luxury</td>
+          <td className="p-3 border-r border-[#3B382B]">750–900+</td>
+          <td className="p-3 border-r border-[#3B382B]">AED 3.38M – 4.05M+</td>
+          <td className="p-3">Imported materials, full automation, fully custom furniture</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
 
-        <div className="max-w-4xl mx-auto bg-[#121312] border border-[#3B382B] rounded-none p-6 sm:p-10 space-y-6">
-          <h2 className="text-2xl md:text-3xl font-serif text-white">
-            Mistakes to Avoid in <span className="text-[#B89D6A]">Apartment Interior Design</span>
-          </h2>
-          
-          <ul className="space-y-3 text-xs md:text-sm text-[#C8B9A7] font-light list-disc pl-5">
-            <li><strong className="text-white font-normal">Furnishing before finalizing the layout:</strong> Buying furniture before the space plan is locked almost always wastes room that proper planning would have used better.</li>
-            <li><strong className="text-white font-normal">Skipping professional space planning:</strong>  Dubai apartments rarely have spare square footage to absorb a layout mistake once furniture is already in place.</li>
-            <li><strong className="text-white font-normal">Starting fit-out work before building approval is confirmed:</strong> Most Dubai apartment buildings require developer or management NOC before partition, flooring, or electrical work begins skipping this step is a common source of costly delay.</li>
-            <li><strong className="text-white font-normal">Underestimating joinery lead times:</strong> Custom wardrobes, kitchen units, and storage take longer to produce than off-the-shelf furniture; planning for it late in the project pushes back the whole timeline.</li>
-            <li><strong className="text-white font-normal">Splitting design and execution across separate providers:</strong> Coordinating a designer and a separate contractor yourself often creates mismatched expectations and unclear accountability if something goes wrong.</li>
-            <li><strong className="text-white font-normal">Choosing furniture sized for a villa, not an apartment:</strong> Ceiling height and room proportions in most Dubai apartments don't match villa-scale furniture scale to match the actual unit.</li>
-          </ul>
-         
-        </div>
 
-        {/* Types of Apartments We Design */}
-        <div className="max-w-4xl mx-auto bg-[#121312] border border-[#3B382B] rounded-none p-6 sm:p-10 space-y-6">
-          <h2 className="text-2xl md:text-3xl font-serif text-white">
-            Types of <span className="text-[#B89D6A]">Apartments We Design</span>
-          </h2>
-          <p className="text-[#C8B9A7] text-xs md:text-sm font-light leading-relaxed">
-            Dubai's apartment market spans a wide range of layouts and each type comes with different design priorities:
-          </p>
-          <ul className="space-y-3 text-xs md:text-sm text-[#C8B9A7] font-light list-disc pl-5">
-            <li><strong className="text-white font-normal">Studio apartments:</strong> living, sleeping and kitchen in one open zone — the priority is multi-functional furniture and clear visual zoning</li>
-            <li><strong className="text-white font-normal">1BHK apartments:</strong> one separate bedroom, common for couples and young professionals; storage and a flexible second use space (home office or guest area) matter most</li>
-            <li><strong className="text-white font-normal">2BHK apartments:</strong> family oriented — needs clear zoning between children's areas, guest-facing living space and private family space</li>
-            <li><strong className="text-white font-normal">3BHK apartments:</strong> larger families, often with a maid's room or study — benefits from splitting formal living/dining from everyday family space</li>
-            <li><strong className="text-white font-normal">Penthouses:</strong> larger floor plates, often with a terrace or double height ceiling — the design opportunity is usually a statement living area and indoor outdoor flow</li>
-            <li><strong className="text-white font-normal">Duplex apartments:</strong> two internal levels connected by a staircase; the staircase becomes a design feature and zoning typically splits social space downstairs from private space upstairs</li>
-          </ul>
-          <p className="text-xs text-[#C8B9A7] font-light leading-relaxed">
-            Whatever the layout, the same apartment interior design process applies the difference is in the space plan not the service.
-          </p>
-        </div>
+{/* Penthouse vs. Apartment Interior Design Comparison */}
+<div className="max-w-4xl mx-auto bg-[#121312] border border-[#3B382B] rounded-none p-6 sm:p-10 space-y-6 mt-12">
+  <h3 className="text-xl md:text-2xl font-serif text-white">
+    Penthouse vs. Apartment <span className="text-[#B89D6A]">Interior Design</span>
+  </h3>
+  <p className="text-[#C8B9A7] text-xs md:text-sm font-light leading-relaxed">
+    Penthouse vs. apartment interior design in Dubai differs in more than square footage, whether you're comparing a compact unit against a full-floor residence:
+  </p>
+
+  <div className="overflow-x-auto">
+    <table className="w-full text-left border-collapse border border-[#3B382B] text-xs md:text-sm text-[#C8B9A7]">
+      <thead>
+        <tr className="bg-[#0D0E0D] text-[#B89D6A] font-serif border-b border-[#3B382B]">
+          <th className="p-3 border-r border-[#3B382B]">Aspect</th>
+          <th className="p-3 border-r border-[#3B382B]">Penthouse</th>
+          <th className="p-3">Standard apartment</th>
+        </tr>
+      </thead>
+      <tbody className="divide-y divide-[#3B382B]">
+        <tr>
+          <td className="p-3 font-medium text-white border-r border-[#3B382B]">Ceiling height</td>
+          <td className="p-3 border-r border-[#3B382B]">Often double-height in living areas</td>
+          <td className="p-3">Standard single-height</td>
+        </tr>
+        <tr>
+          <td className="p-3 font-medium text-white border-r border-[#3B382B]">Glazing</td>
+          <td className="p-3 border-r border-[#3B382B]">Extensive floor-to-ceiling, multiple exposures</td>
+          <td className="p-3">Standard window sizes</td>
+        </tr>
+        <tr>
+          <td className="p-3 font-medium text-white border-r border-[#3B382B]">Outdoor space</td>
+          <td className="p-3 border-r border-[#3B382B]">Private terrace, sometimes multiple</td>
+          <td className="p-3">Balcony or none</td>
+        </tr>
+        <tr>
+          <td className="p-3 font-medium text-white border-r border-[#3B382B]">Layout</td>
+          <td className="p-3 border-r border-[#3B382B]">Larger, open-plan, sometimes multi-level</td>
+          <td className="p-3">Compact, single-level</td>
+        </tr>
+        <tr>
+          <td className="p-3 font-medium text-white border-r border-[#3B382B]">Interior design cost per sq ft</td>
+          <td className="p-3 border-r border-[#3B382B]">Higher larger glazing packages and more bespoke joinery increase cost</td>
+          <td className="p-3">Lower smaller footprint and simpler layout typically reduce cost</td>
+        </tr>
+        <tr>
+          <td className="p-3 font-medium text-white border-r border-[#3B382B]">Joinery & custom furniture</td>
+          <td className="p-3 border-r border-[#3B382B]">Extensive bespoke joinery common</td>
+          <td className="p-3">Standard or semi-custom joinery common</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p className="text-xs text-[#C8B9A7] font-light leading-relaxed">
+    Understanding these differences up front helps set the right budget and timeline before design work begins. Casa Kraft can confirm exactly where your specific unit falls during a free consultation, rather than leaving you to estimate from general ranges alone.
+  </p>
+</div>
+
+
+
+       {/* Penthouse Design Styles We Specialize In */}
+
+<div className="max-w-4xl mx-auto bg-[#121312] border border-[#3B382B] rounded-none p-6 sm:p-10 space-y-6 mt-12">
+  <div className="space-y-2">
+    <h2 className="text-2xl md:text-3xl font-serif text-white">
+      Penthouse Design Styles <span className="text-[#B89D6A]">We Specialize In</span>
+    </h2>
+    <p className="text-[#C8B9A7] text-xs md:text-sm font-light leading-relaxed">
+      Palm Jumeirah penthouses vary significantly in architecture, and each layout requires a tailored design approach. Casa Kraft delivers bespoke interiors for waterfront, duplex, full-floor sky-palace, Arabic-modern fusion, and terrace-focused penthouses across the island.
+    </p>
+  </div>
+
+  {/* Waterfront Penthouse */}
+  <div className="space-y-1">
+    <h3 className="text-lg font-serif text-[#B89D6A]">Waterfront Penthouse Interior Design</h3>
+    <p className="text-xs md:text-sm text-[#C8B9A7] font-light leading-relaxed">
+      The waterfronts of all penthouses of Palm Jumeirah are designed in different ways, and thus, depending on the exposure and view from the window, Casa Kraft designs the interiors using UV-resistant materials and automated shades with careful positioning of furniture.
+    </p>
+  </div>
+
+  {/* Duplex Penthouses */}
+  <div className="space-y-1">
+    <h3 className="text-lg font-serif text-[#B89D6A]">Duplex Penthouses, Palm Jumeirah</h3>
+    <p className="text-xs md:text-sm text-[#C8B9A7] font-light leading-relaxed">
+      Duplex penthouses consist of two floors, where living quarters are on the lower level while bedrooms are placed on the upper level. Circulation, light, and stairs should be designed to link both levels and make one whole interior.
+    </p>
+  </div>
+
+  {/* Full Floor Sky-Palace */}
+  <div className="space-y-1">
+    <h3 className="text-lg font-serif text-[#B89D6A]">Full Floor Sky-Palace style Penthouses</h3>
+    <p className="text-xs md:text-sm text-[#C8B9A7] font-light leading-relaxed">
+      A full floor penthouse offers complete privacy, large spaces, and maximum impact of views. In such a type of penthouse, Casa Kraft focuses on structural planning, glazing and joinery.
+    </p>
+  </div>
+
+  {/* Arabic-Modern Fusion */}
+  <div className="space-y-1">
+    <h3 className="text-lg font-serif text-[#B89D6A]">Arabic-Modern Fusion Penthouse Design</h3>
+    <p className="text-xs md:text-sm text-[#C8B9A7] font-light leading-relaxed">
+      This style is a fusion of Arabic elements with a modern interior design concept. Casa Kraft usually incorporates mashrabiya screens, geometrical shapes, stones, and wood into the design to ensure that the style looks elegant rather than cluttered.
+    </p>
+  </div>
+
+  {/* Private Terrace Penthouses */}
+  <div className="space-y-1">
+    <h3 className="text-lg font-serif text-[#B89D6A]">Private Terrace Penthouses</h3>
+    <p className="text-xs md:text-sm text-[#C8B9A7] font-light leading-relaxed">
+      Some penthouses on Palm Jumeirah have only a small balcony, but others come with an entire terrace. Casa Kraft creates terrace designs which serve as exterior spaces for lounging that are compatible with the interior and climate conditions of Dubai.
+    </p>
+  </div>
+</div>
+
+       {/* Top Penthouse Interior Design Mistakes Homeowners Make */}
+<div className="max-w-4xl mx-auto bg-[#121312] border border-[#3B382B] rounded-none p-6 sm:p-10 space-y-6 mt-12">
+  <div className="space-y-2">
+    <h2 className="text-2xl md:text-3xl font-serif text-white">
+      Top Penthouse Interior Design  <span className="text-[#B89D6A]">Mistakes Homeowners Make</span>
+    </h2>
+    <p className="text-[#C8B9A7] text-xs md:text-sm font-light leading-relaxed">
+      Even well-funded penthouse  projects in Dubai run into avoidable problems. The most common penthouse interior design mistakes include:
+    </p>
+  </div>
+
+  {/*Skipping the Structural & Glazing Assessment */}
+  <div className="space-y-1">
+    <h3 className="text-lg font-serif text-[#B89D6A]">Skipping the Structural & Glazing Assessment</h3>
+    <p className="text-xs md:text-sm text-[#C8B9A7] font-light leading-relaxed">
+      Moving straight to furniture and finishes without first assessing ceiling height variance, glazing performance, and terrace load limits often leads to costly mid-project changes once the real constraints surface.
+    </p>
+  </div>
+
+  {/* Treating the Terrace as an Afterthought */}
+  <div className="space-y-1">
+    <h3 className="text-lg font-serif text-[#B89D6A]">Treating the Terrace as an Afterthought</h3>
+    <p className="text-xs md:text-sm text-[#C8B9A7] font-light leading-relaxed">
+      Leaving outdoor space to a separate "landscaping" phase instead of designing it alongside the interior from day one usually results in a terrace that looks disconnected from the rest of the unit.
+    </p>
+  </div>
+
+  {/* Ordering Furniture Before Finalizing Layout */}
+  <div className="space-y-1">
+    <h3 className="text-lg font-serif text-[#B89D6A]">Ordering Furniture Before Finalizing Layout</h3>
+    <p className="text-xs md:text-sm text-[#C8B9A7] font-light leading-relaxed">
+      Buying statement furniture before space planning and joinery drawings are locked often means custom pieces don't fit the final room dimensions, especially in double-height or irregular rooms.    </p>
+  </div>
+
+  {/* Underestimating Approval Timelines */}
+  <div className="space-y-1">
+    <h3 className="text-lg font-serif text-[#B89D6A]">Underestimating Approval Timelines</h3>
+    <p className="text-xs md:text-sm text-[#C8B9A7] font-light leading-relaxed">
+      Assuming Dubai Municipality, developer NOC, and Civil Defence sign-off will be quick, it can delay handover by weeks if approvals aren't planned into the schedule from the start.
+    </p>
+  </div>
+
+  {/* Splitting Design, Joinery, and Approvals Across Separate Contractors */}
+  <div className="space-y-1">
+    <h3 className="text-lg font-serif text-[#B89D6A]">Splitting Design, Joinery, and Approvals Across Separate Contractors</h3>
+    <p className="text-xs md:text-sm text-[#C8B9A7] font-light leading-relaxed">
+      Coordinating three or more vendors for one penthouse often creates conflicting timelines, mismatched finishes, and unclear accountability if something goes wrong on site.
+    </p>
+  </div>
+
+  {/* Retrofitting Smart-Home Automation After Construction */}
+  <div className="space-y-1">
+    <h3 className="text-lg font-serif text-[#B89D6A]">Retrofitting Smart-Home Automation After Construction</h3>
+    <p className="text-xs md:text-sm text-[#C8B9A7] font-light leading-relaxed">
+      Adding automation once walls and joinery are finished usually means exposed wiring or design compromises that specifying it during the design phase would have avoided entirely.
+    </p>
+  </div>
+</div>
 
         {/* Style, Materials & Trends of Apartment Interior Design in Dubai (H2) */}
         <div className="max-w-4xl mx-auto bg-[#121312] border border-[#3B382B] rounded-none p-6 sm:p-10 space-y-6">
           <h2 className="text-2xl md:text-3xl font-serif text-white">
-            Style, Materials & <span className="text-[#B89D6A]">Trends of Apartment Interior Design</span> in Dubai
+            Best Materials for Luxury  <span className="text-[#B89D6A]">Penthouse Interior Design</span> 
           </h2>
           <p className="text-[#C8B9A7] text-xs md:text-sm font-light leading-relaxed">
-            Style and material choices are where an apartment stops looking like a show-home template and starts looking like it belongs to the person living in it. Casa Kraft treats this as its own stage of the design process, not an afterthought layered on once the layout is finished.
+           Natural stone and Italian marble still top the list for flooring, kitchen islands, and bathroom vanities. Engineered marble does similar work in high traffic spots with less upkeep. Veneered wood and brushed metal add warmth against all that stone and glass. Sustainably sourced materials paired with real greenery, are turning up more often inside the unit and out on the terrace. Every material gets sourced through vetted suppliers, matched against budget before the project starts not after it's already underway.
           </p>
 
-          <div className="space-y-6">
-            <div className="border-l-2 border-[#B89D6A] pl-4">
-              <h3 className="text-lg font-serif text-white mb-2"> <a href="https://casakraftinteriors.ae/apartment-interior-design-dubai" className="font-bold hover:underline text-[#B89D6A]">
-Contemporary & Modern Apartment Interior Design </a></h3>
-              <p className="text-xs md:text-sm text-[#C8B9A7] font-light leading-relaxed">
-                Modern apartment interior design and contemporary apartment design both lean toward clean lines and function-first layouts, though the two aren't quite the same thing. Modern design follows a more fixed, historically rooted set of principles: clean geometry, limited ornamentation, and materials like steel and glass used honestly rather than disguised as something else. Contemporary design is looser and shifts with current taste, which is also why it tends to age faster than a true modern scheme. A minimalist approach with fewer, better-chosen pieces instead of filling every surface sits comfortably inside both directions, and it's often the easiest starting point in a Dubai apartment where floor space is already at a premium. Casa Kraft's dedicated modern apartment interior design guide goes deeper into this specific direction if it's the one you're leaning toward.
-              </p>
-            </div>
-
-            <div className="border-l-2 border-[#B89D6A] pl-4">
-              <h3 className="text-lg font-serif text-white mb-2">Majlis & Arabic-Style Apartment Interiors</h3>
-              <p className="text-xs md:text-sm text-[#C8B9A7] font-light leading-relaxed">
-                Majlis style apartment interior design remains a real, distinct request in Dubai rather than a niche one, particularly for clients who want a formal seating area that reflects regional tradition alongside the rest of a more contemporary apartment. A majlis influenced living space usually means low, generously proportioned seating arranged to face inward, richer textiles and a more layered material palette than a strictly minimalist scheme would use. Casa Kraft designs this as its own distinct zone within an otherwise modern apartment rather than forcing one style across the whole unit.
-              </p>
-            </div>
-          </div>
         </div>
 
         {/* Apartment Interior Design Trends in Dubai (2026) (H2) */}
         <div className="max-w-4xl mx-auto bg-[#121312] border border-[#3B382B] rounded-none p-6 sm:p-10 space-y-6">
           <h2 className="text-2xl md:text-3xl font-serif text-white">
-            Apartment Interior Design <span className="text-[#B89D6A]">Trends in Dubai (2026)</span>
+            Latest Penthouse  
+ <span className="text-[#B89D6A]"> Trends in Palm Jumeirah (2026)</span>
           </h2>
-          <p className="text-[#C8B9A7] text-xs md:text-sm font-light leading-relaxed">
-            Here's what's actually shaping apartment design trends in Dubai for 2026, rather than a generic "what's in style" list:
-          </p>
+          
           <ul className="space-y-3 text-xs md:text-sm text-[#C8B9A7] font-light list-disc pl-5">
-            <li><strong className="text-white font-normal">Warm minimalism:</strong> neutral bases (taupe, warm white and soft stone) built around one or two statement natural stone or wood elements replacing the flatter all white look that was popular a few years ago. It keeps the pared back feel most Dubai apartments favor without the room reading as cold.</li>
-            <li><strong className="text-white font-normal">The loft-style apartment interior touches:</strong> exposed textures, black metal frames and concrete-effect surfaces mixed with soft textiles so the finish reads warm rather than industrial cold. Casa Kraft is seeing more of these requests specifically in apartments with genuine architectural character worth showing off rather than covering up.</li>
-            <li><strong className="text-white font-normal">Biophilic detailing:</strong> Natural materials, real planting and layouts that maximize daylight reach into interior rooms rather than a single feature wall of plants treated as decoration. This ties into a broader push toward sustainable apartment interior design using responsibly sourced materials and generating less waste during fit-out.</li>
-            <li><strong className="text-white font-normal">Arabic-modern fusion:</strong> Geometric mashrabiya inspired screens and brass detailing paired with otherwise contemporary furniture giving an apartment a distinct regional identity without tipping into a fully traditional scheme.</li>
-            <li><strong className="text-white font-normal">Open-plan apartment layout ideas:</strong> living, dining, and a home office corner defined by furniture and lighting rather than walls which has become close to a standard request Casa Kraft sees as more residents work from home at least part of the week.</li>
-          </ul>
-          <p className="text-xs text-[#C8B9A7] font-light leading-relaxed">
-            Casa Kraft folds smart home apartment interior design, lighting scenes and climate control from a single panel into most of these trends by default rather than treating automation as a separate add on.
-          </p>
+            <li><strong className="text-white font-normal">Smart Home automation systems:</strong>  can no longer be considered a bonus because automated lighting, temperature regulation, and integrated audio are already included in any project.</li>
+            <li><strong className="text-white font-normal">Sustainable and biophilic designs:</strong> are becoming increasingly common as well; that includes sustainable materials and the use of plants inside the apartment and on the terrace, rather than the addition of them later.</li>
+            <li><strong className="text-white font-normal">Open plan living:</strong> is also a standard for such projects; lighting, flooring, and furniture now do the work that used to be done by walls. Casa Kraft incorporates these trends into every penthouse design, offering smart-home solutions and sustainable material options tailored to your lifestyle and budget.</li>
+                      </ul>
+         
         </div>
 
-        {/* Project Cost (H2) */}
-        <div className="max-w-4xl mx-auto bg-[#121312] border border-[#3B382B] rounded-none p-6 sm:p-10 space-y-6">
-          <h2 className="text-2xl md:text-3xl font-serif text-white">
-            Project <span className="text-[#B89D6A]">Cost</span>
-          </h2>
-          <p className="text-[#C8B9A7] text-xs md:text-sm font-light leading-relaxed">
-             <a href="https://casakraftinteriors.ae/apartment-renovation" className="font-bold hover:underline text-[#B89D6A]">
-Apartment interior design cost in Dubai </a> depends on the apartment's size, style of design, material choices, and how much fit-out work is included alongside the design. Casa Kraft provides a tailored apartment interior design quote after an initial site inspection rather than a fixed price list. For an apartment renovation cost breakdown specifically, see our dedicated apartment interior design cost page.
-          </p>
-
-          {/* Cost Factor Table */}
-          <div className="overflow-x-auto">
-            <table className="w-full text-left border-collapse border border-[#3B382B] text-xs md:text-sm text-[#C8B9A7]">
-              <thead>
-                <tr className="bg-[#0D0E0D] text-[#B89D6A] font-serif border-b border-[#3B382B]">
-                  <th className="p-3 border-r border-[#3B382B]">Cost Factor</th>
-                  <th className="p-3 border-r border-[#3B382B]">Tends Toward Lower Cost</th>
-                  <th className="p-3">Tends Toward Higher Cost</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-[#3B382B]">
-                <tr>
-                  <td className="p-3 font-medium text-white border-r border-[#3B382B]">Scope</td>
-                  <td className="p-3 border-r border-[#3B382B]">Design-only, no structural work</td>
-                  <td className="p-3">Full fit-out with structural/MEP changes</td>
-                </tr>
-                <tr>
-                  <td className="p-3 font-medium text-white border-r border-[#3B382B]">Finish level</td>
-                  <td className="p-3 border-r border-[#3B382B]">Standard materials and fixtures</td>
-                  <td className="p-3">Premium or bespoke materials and fixtures</td>
-                </tr>
-                <tr>
-                  <td className="p-3 font-medium text-white border-r border-[#3B382B]">Joinery volume</td>
-                  <td className="p-3 border-r border-[#3B382B]">Minimal built-in storage</td>
-                  <td className="p-3">Extensive custom joinery throughout</td>
-                </tr>
-                <tr>
-                  <td className="p-3 font-medium text-white border-r border-[#3B382B]">Unit size</td>
-                  <td className="p-3 border-r border-[#3B382B]">Studio or 1-bedroom</td>
-                  <td className="p-3">3+ bedroom apartment</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p className="text-xs text-[#C8B9A7]">
-            Approximate cost by unit size (general Dubai market range, not Casa Kraft's confirmed pricing):
-          </p>
-
-          {/* Unit Size Table */}
-          <div className="overflow-x-auto">
-            <table className="w-full text-left border-collapse border border-[#3B382B] text-xs md:text-sm text-[#C8B9A7]">
-              <thead>
-                <tr className="bg-[#0D0E0D] text-[#B89D6A] font-serif border-b border-[#3B382B]">
-                  <th className="p-3 border-r border-[#3B382B]">Unit Size</th>
-                  <th className="p-3">Estimated Cost (AED)</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-[#3B382B]">
-                <tr>
-                  <td className="p-3 font-medium text-white border-r border-[#3B382B]">Studio / 1-Bedroom</td>
-                  <td className="p-3">25,000 – 80,000</td>
-                </tr>
-                <tr>
-                  <td className="p-3 font-medium text-white border-r border-[#3B382B]">2-Bedroom</td>
-                  <td className="p-3">60,000 – 150,000</td>
-                </tr>
-                <tr>
-                  <td className="p-3 font-medium text-white border-r border-[#3B382B]">3+ Bedroom</td>
-                  <td className="p-3">100,000 – 250,000+</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p className="text-xs text-[#C8B9A7] font-light leading-relaxed">
-            These figures are drawn from current Dubai interior design market data across multiple sources, which vary fairly widely depending on finish level and scope; they're a planning reference, not a Casa Kraft rate card. Book a consultation for an apartment interior design in Dubai to get an exact figure for your unit.
-          </p>
-        </div>
+        
 
       </div>
 
@@ -687,7 +721,7 @@ Apartment interior design cost in Dubai </a> depends on the apartment's size, st
             SUPPORT
           </p>
           <h2 className="text-2xl md:text-4xl font-serif text-white font-normal">
-            Apartment Interior Design – <span className="text-[#B89D6A]">FAQs</span>
+             <span className="text-[#B89D6A]">FAQs</span>
           </h2>
         </div>
 
@@ -739,11 +773,15 @@ Apartment interior design cost in Dubai </a> depends on the apartment's size, st
       )}
       <div className="text-center max-w-3xl mx-auto space-y-3">
             <h2 className="text-2xl md:text-4xl font-serif font-normal text-white">
-              Ready To <span className="text-[#B89D6A]">Design</span> Your Apartment?
+             Design Your Luxury Penthouse <span className="text-[#B89D6A]">with Casa Kraft</span> 
             </h2>
             <p className="text-sm sm:text-base leading-relaxed text-[#C8B9A7] font-light">
-              Casa Kraft Interior Design & Renovation brings 8+ years of experience and 200+ residential projects to every apartment project in Dubai. Book a free consultation to get started. The Curve Building, Showroom G11, Sheikh Zayed Service Road, Dubai, UAE. Phone/WhatsApp: +971 58 602 3677. Landline: +971 4 420 8855. Email: info@casakraft.ae.
-Hire apartment interior designer in Dubai today with Casa Kraft and get a free quote after your site visit and 3D design walkthrough.
+              Casa Kraft Interior Design & Renovation designs, builds, and manages approvals for bespoke penthouse interiors across Dubai's premium communities. Visit our Sheikh Zayed Road showroom or browse our portfolio of 200+ residential projects, then <a href="https://casakraftinteriors.ae/contact-us" className="font-bold hover:underline text-[#B89D6A]">
+                book a free consultation
+              </a> to hire a penthouse interior designer in Dubai and get a detailed quote for your project.
+Call/WhatsApp: +971 58 602 3677 | Email: <a href="info@casakraft.ae" className="font-bold hover:underline text-[#B89D6A]">
+                 info@casakraft.ae
+              </a>
 
             </p>
           </div>

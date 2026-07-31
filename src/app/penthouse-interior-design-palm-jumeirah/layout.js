@@ -3,7 +3,7 @@ import '../globals.css';
 export const metadata = {
   title: "Luxury Penthouse Interior Design in Palm Jumeirah",
   description:
-    "Get expert penthouse interior design services in Palm Jumeirah, with costs, trends, and our proven process. Book a free consultation with Casa Kraft interiors.",
+    "Expert penthouse interior design in Palm Jumeirah. Explore costs, trends & our process. Book a free consultation with Casa Kraft Interiors today!",
   keywords: [
     "penthouse interior design Palm Jumeirah",
     "luxury penthouse design Palm Jumeirah Dubai",
@@ -18,9 +18,10 @@ export const metadata = {
     "contemporary penthouse design Palm Jumeirah",
     "penthouse interior fit out Palm Jumeirah",
     "high-end penthouse interiors Palm Jumeirah",
-    "Casa Kraft Interior design and renovation",
+    
   ],
   authors: [{ name: "Casa Kraft Interior design and renovation" }],
+  publisher: "Casa Kraft",
   metadataBase: new URL("https://casakraftinteriors.ae"),
   alternates: {
     canonical: "/penthouse-interior-design-palm-jumeirah",

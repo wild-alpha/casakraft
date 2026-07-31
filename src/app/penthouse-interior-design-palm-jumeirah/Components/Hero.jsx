@@ -34,7 +34,7 @@ const Hero = () => {
         name: `${formData.firstName} ${formData.lastName}`.trim(),
         email: formData.email,
         phone: formData.phone,
-        subject: "Kitchen Renovation Dubai Enquiry",
+        subject: "Penthouse Interior Design Palm Jumeirah Enquiry",
         message: formData.description,
       };
 
@@ -72,8 +72,8 @@ const Hero = () => {
   return (
     <div className="relative w-full h-auto md:h-[500px] lg:h-[550px] overflow-hidden bg-[#0A0A0A]">
       <Image
-        src="/images/gp-5.png"
-        alt="Villa interior design and Renovation Dubai"
+        src="/images/Penthouse.jpeg"
+        alt="Luxury Penthouse Interior Design in Palm Jumeirah Dubai"
         width={1920}
         height={1080}
         priority
@@ -85,17 +85,19 @@ const Hero = () => {
       <div className="relative z-20 mt-10 flex flex-col lg:flex-row items-center justify-between w-full h-full px-4 md:px-10 lg:px-20 py-10 gap-8">
         <div className="text-[#F3F1EC] max-w-xl">
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif leading-tight text-white">
-  Apartment Interior Design{" "}
-  <span className="text-[#B89D6A]">Dubai</span>
-</h1>
+            Penthouse Interior Design{" "}
+            <span className="text-[#B89D6A]">Palm Jumeirah</span>
+          </h1>
 
-<p className="text-xs md:text-sm font-play mt-4 mb-6 text-[#C8B9A7]">
-  Transform your apartment with Casa Kraft Interiors. We offer luxury apartment interior design, renovation, fit-out, custom furniture and space planning services across Dubai and the UAE.</p>
+          <p className="text-xs md:text-sm font-play mt-4 mb-6 text-[#C8B9A7]">
+            Transform your luxury penthouse with Casa Kraft Interiors. We deliver bespoke penthouse interior design, custom joinery, 3D visualization, and complete turnkey fit-out solutions in Palm Jumeirah, Dubai.
+          </p>
+
           <Link
             href="/contact-us"
             className="inline-flex items-center gap-2 bg-[#B89D6A] text-[#0A0A0A] px-5 py-3 text-xs md:text-sm font-semibold uppercase rounded-sm hover:bg-[#EADCC0] hover:text-[#0A0A0A] transition duration-300"
           >
-            Request a Call Back →
+            Book Free Consultation →
           </Link>
         </div>
 
@@ -168,7 +170,7 @@ const Hero = () => {
               value={formData.description}
               onChange={handleChange}
               rows={3}
-              placeholder="Write your message..."
+              placeholder="Tell us about your penthouse project..."
               className="w-full mt-1 p-2 text-xs bg-[#1A1C18] text-[#F3F1EC] rounded-sm outline-none border border-[#3B382B] focus:border-[#B89D6A] placeholder:text-[#C8B9A7]/30 transition"
             />
           </div>

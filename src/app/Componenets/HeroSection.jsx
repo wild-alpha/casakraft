@@ -3,168 +3,100 @@
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { motion, AnimatePresence } from "framer-motion";
-import {
-  ArrowRight,
-} from "lucide-react";
 
-const slides = [
-  {
-    image: "/images/apartment-interior-design.png",
-    title: "Luxury Apartment & Villa Interior Design in Dubai",
-    subtitle:
-      "Premium apartment interior design and renovation solutions crafted for modern luxury living in Dubai.",
-  },
-  {
-    image: "/images/aptt3.png",
-    title: "Home Renovation Services in Dubai – Luxury Fit-Out Specialists",
-    subtitle:
-      "Transforming apartments, villas, and interiors with bespoke craftsmanship and timeless aesthetics.",
-  },
-  {
-    image: "/images/bluewaters-2.png",
-    title: "Commercial Interior Design & Renovation Company in Dubai",
-    subtitle:
-      "Specialized in luxury renovation, fit-out, and interior design services tailored for sophisticated lifestyles.",
-  },
+const images = [
+  "/images/apartment-interior-design.png",
+  "/images/apartment living room Atlantis The Royal Residences Dubai.png",
+  "/images/apartment-interior-design.png",
+  "/images/apartment living room Atlantis The Royal Residences Dubai.png",
 ];
 
 const HeroSection = () => {
-  const [current, setCurrent] = useState(0);
+  const [currentIndex, setCurrentIndex] = useState(0);
 
-  // Auto Slide
   useEffect(() => {
-    const slider = setInterval(() => {
-      setCurrent((prev) => (prev + 1) % slides.length);
-    }, 6000);
+    const interval = setInterval(() => {
+      setCurrentIndex((previousIndex) =>
+        previousIndex === images.length - 1
+          ? 0
+          : previousIndex + 1
+      );
+    }, 5000);
 
-    return () => clearInterval(slider);
+    return () => clearInterval(interval);
   }, []);
 
-  const nextSlide = () => {
-    setCurrent((prev) => (prev + 1) % slides.length);
-  };
-
-  const prevSlide = () => {
-    setCurrent((prev) => (prev - 1 + slides.length) % slides.length);
-  };
-
   return (
-    <section className="relative w-full h-screen overflow-hidden">
-
-      {/* Background Slides */}
-      {slides.map((slide, index) => (
+    <section className="relative h-[620px] w-full overflow-hidden sm:h-[680px] lg:h-[665px]">
+      {/* BACKGROUND IMAGE SLIDER */}
+      {images.map((src, index) => (
         <div
-          key={index}
-          className={`absolute inset-0 transition-all duration-1000 ${
-            index === current
-              ? "opacity-100 scale-100 z-10"
-              : "opacity-0 scale-105 z-0"
+          key={`${src}-${index}`}
+          className={`absolute inset-0 transition-opacity duration-[1800ms] ease-in-out ${
+            index === currentIndex
+              ? "opacity-100"
+              : "opacity-0"
           }`}
         >
           <Image
-            src={slide.image}
-            alt={slide.title}
+            src={src}
+            alt={`Casa Kraft luxury interior design project ${
+              index + 1
+            }`}
             fill
             priority={index === 0}
-            className="object-cover"
             sizes="100vw"
+            className="object-cover object-center"
           />
-
-          {/* Dark Overlay */}
-          <div className="absolute inset-0 bg-black/55" />
         </div>
       ))}
 
-      {/* Main Content */}
-      <div className="relative z-20 h-full flex items-center">
-        <div className="max-w-7xl mx-auto w-full px-6 md:px-10">
+      {/* DARK OVERLAYS */}
+      <div className="absolute inset-0 z-10 bg-black/30" />
 
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={current}
-              initial={{ opacity: 0, y: 60 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -60 }}
-              transition={{ duration: 0.9 }}
-              className="max-w-4xl"
+      <div className="absolute inset-0 z-10 bg-gradient-to-r from-black/55 via-black/20 to-transparent" />
+
+      <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/35 via-transparent to-black/10" />
+
+      {/* HERO CONTENT */}
+      <div className="relative z-20 flex h-full w-full items-end px-5 pb-12 sm:px-8 sm:pb-16 lg:px-[54px] lg:pb-[60px]">
+        <div className="w-full max-w-[620px] text-left text-white">
+          {/* MAIN HEADING */}
+          <h1 className="font-play text-[38px] font-normal leading-[1.12] tracking-[-0.02em] text-white sm:text-[44px] lg:text-[46px]">
+            <span className="block">
+              Luxury Interior Design
+            </span>
+
+            <span className="block">
+              Company in Dubai
+            </span>
+          </h1>
+
+          {/* DESCRIPTION */}
+          <p className="mt-3 max-w-[550px] font-play text-[16px] font-normal leading-[1.45] text-white/95 sm:text-[18px] lg:text-[19px]">
+            Creating sophisticated residential and commercial
+            interiors through thoughtful design, premium
+            craftsmanship and complete fit-out solutions.
+          </p>
+
+          {/* CTA BUTTONS */}
+          <div className="mt-9 flex flex-wrap items-center gap-5">
+            <Link
+              href="/gallery"
+              className="inline-flex min-h-[41px] min-w-[175px] items-center justify-center border-2 border-white bg-transparent px-5 py-1.5 font-play text-[17px] font-normal text-white transition-all duration-300 hover:bg-white hover:text-black sm:text-[18px]"
             >
-              {/* Brand Label */}
-              <motion.p
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.1, duration: 0.6 }}
-                className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-5xl leading-tight font-conthrax"
-              >
-              
-              </motion.p>
+              Our Projects
+            </Link>
 
-              {/* SEO-Friendly Heading */}
-              {current === 0 ? (
-                <motion.h1
-                  initial={{ opacity: 0, y: 40 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.2, duration: 0.8 }}
-                  className="text-white text-3xl sm:text-4xl md:text-5xl font-semibold leading-tight"
-                >
-                  {slides[current].title}
-                </motion.h1>
-              ) : (
-                <motion.h2
-                  initial={{ opacity: 0, y: 40 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.2, duration: 0.8 }}
-                  className="text-white text-3xl sm:text-4xl md:text-5xl font-semibold leading-tight"
-                >
-                  {slides[current].title}
-                </motion.h2>
-              )}
-
-              {/* Subtitle */}
-              <motion.p
-                initial={{ opacity: 0, y: 40 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.4, duration: 0.8 }}
-                className="text-white/80 text-base sm:text-lg md:text-2xl mt-8 leading-relaxed max-w-3xl font-play"
-              >
-                {slides[current].subtitle}
-              </motion.p>
-
-              {/* CTA Buttons */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.6, duration: 0.8 }}
-                className="flex items-center gap-6 mt-12 flex-wrap"
-              >
-                <Link
-                  href="/renovation-dubai"
-                  className="bg-white text-black px-8 md:px-10 py-4 md:py-5 text-sm md:text-base uppercase tracking-[2px] font-conthrax hover:bg-[#193c38] hover:text-white transition-all duration-500 flex items-center gap-4"
-                >
-                  Our Services
-                  <ArrowRight size={18} />
-                </Link>
-
-                <Link
-                  href="/gallery"
-                  className="text-white text-sm md:text-lg font-play underline underline-offset-8 hover:text-gray-300 transition-all duration-300"
-                >
-                  View Our Portfolio
-                </Link>
-              </motion.div>
-            </motion.div>
-          </AnimatePresence>
-
+            <Link
+              href="/contact-us"
+              className="inline-flex min-h-[41px] min-w-[215px] items-center justify-center border-2 border-white bg-transparent px-5 py-1.5 font-play text-[17px] font-normal text-white transition-all duration-300 hover:bg-white hover:text-black sm:text-[18px]"
+            >
+              Free Consultation
+            </Link>
+          </div>
         </div>
       </div>
-
-      {/* Slide Counter */}
-      <div className="absolute bottom-8 right-6 md:right-10 z-30 text-white font-conthrax text-sm md:text-lg tracking-[3px]">
-        0{current + 1} / 0{slides.length}
-      </div>
-
-      {/* Bottom Gradient */}
-      <div className="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-black/60 to-transparent z-10" />
     </section>
   );
 };

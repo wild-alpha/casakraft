@@ -2,181 +2,68 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import React, { useState, useRef, useLayoutEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-gsap.registerPlugin(ScrollTrigger);
-
-const tabs = [
-  {
-    id: "awards",
-    title: "Free 3D Design",
-    heading: "Premium Interior Excellence",
-    text: `Before starting a project, we provide 3D designs to our clients without any cost which give you a clear and realistic view of your future space. Our interior designers in Dubai ensure every detail is perfected before execution.`,
-  },
-  {
-    id: "concept",
-    title: "Transparent Quotation",
-    heading: "Modern Design Philosophy",
-    text: `We don't add any hidden costs. Our interior design services in Dubai come with a detailed clear quotation which covers every aspect of the project.`,
-  },
-  {
-    id: "history",
-    title: "Project Management",
-    heading: "Experience & Trust",
-    text: `From the first inquiry to the final handover of your project, our team manages everything including NOC approvals, authority documentation and on-site execution.Choose us for the best interior design and renovation experience in Dubai with one team, one contract, zero stress.`,
-  },
-];
-
-const WhyChooseUs = () => {
-  const [activeTab, setActiveTab] = useState("awards");
-  const sectionRef = useRef(null);
-
-  const activeContent = tabs.find((tab) => tab.id === activeTab);
-
-  useLayoutEffect(() => {
-    const ctx = gsap.context(() => {
-      gsap.from(".wc-image", {
-        x: -60,
-        opacity: 0,
-        duration: 1,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: sectionRef.current,
-          start: "top 80%",
-        },
-      });
-
-      gsap.from(".wc-content", {
-        x: 60,
-        opacity: 0,
-        duration: 1,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: sectionRef.current,
-          start: "top 80%",
-        },
-      });
-    }, sectionRef);
-
-    return () => ctx.revert();
-  }, []);
-
+const WhatWeDo = () => {
   return (
-    <section
-      ref={sectionRef}
-      className="bg-black text-white overflow-hidden py-10 md:py-12"
-    >
-      <div className="container mx-auto px-4 md:px-10 lg:px-14">
+    <section className="w-full bg-[#000000] px-5 py-10 text-white sm:px-8 sm:py-12 lg:px-8 lg:py-11">
+      <div className="mx-auto grid w-full max-w-[1280px] grid-cols-1 gap-8 lg:grid-cols-[0.82fr_1fr] lg:gap-8">
+        {/* LEFT CONTENT PANEL */}
+        <div className="flex min-h-[430px] items-center bg-[#232323] px-7 py-8 sm:px-9 lg:px-7 xl:px-8">
+          <div className="w-full">
+            {/* HEADING */}
+            <h2 className="font-play text-[25px] font-semibold leading-[1.2] tracking-[0.01em] text-[#fffaf7] drop-shadow-[0_1px_1px_rgba(202,161,147,0.65)] sm:text-[29px] lg:text-[30px]">
+              Luxury Interior Design Company
+            </h2>
 
-        <div className="grid lg:grid-cols-2 gap-6 items-center">
-
-          {/* LEFT IMAGE WITH ANIMATION */}
-          <div className="wc-image relative h-[260px] md:h-[340px] lg:h-[400px] overflow-hidden">
-            <Image
-              src="/images/jbr-2.png"
-              alt="Casa Kraft Interior Design"
-              fill
-              className="object-cover"
-            />
-            <div className="absolute inset-0 bg-black/20" />
-          </div>
-
-          {/* RIGHT CONTENT */}
-          <div className="wc-content flex items-center">
-            <div className="max-w-xl w-full">
-
-              {/* LABEL */}
-              <p className="uppercase tracking-[4px] text-xs text-[#4eb5a9] mb-4">
-                WHY CHOOSE US
+            {/* DESCRIPTION */}
+            <div className="mt-6 max-w-[510px] space-y-4 font-play text-[16px] font-normal leading-[1.3] text-white/95 sm:text-[17px] lg:text-[18px]">
+              <p>
+                Creating sophisticated residential and commercial interiors
+                through thoughtful design, premium craftsmanship and complete
+                fit-out solutions.
               </p>
 
-              {/* HEADING ANIMATION (UNCHANGED) */}
-              <AnimatePresence mode="wait">
-                <motion.h2
-                  key={activeContent?.heading}
-                  initial={{ opacity: 0, y: 15 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -10 }}
-                  transition={{ duration: 0.4 }}
-                  className="text-2xl md:text-3xl font-light mb-5 leading-snug text-white"
-                >
-                  {activeContent?.heading}
-                </motion.h2>
-              </AnimatePresence>
+              <p>
+                Creating sophisticated residential and commercial interiors
+                through thoughtful design, premium craftsmanship and complete
+                fit-out solutions.
+              </p>
 
-              {/* TABS */}
-              <div className="flex gap-5 border-b border-white mb-5">
-                {tabs.map((tab) => (
-                  <button
-                    key={tab.id}
-                    onClick={() => setActiveTab(tab.id)}
-                    className={`pb-3 text-xs md:text-sm tracking-wide relative transition ${
-                      activeTab === tab.id
-                        ? "text-[#4eb5a9]"
-                        : "text-white hover:text-white"
-                    }`}
-                  >
-                    {tab.title}
-                    <span
-                      className={`absolute left-0 bottom-0 h-[2px] bg-[#4eb5a9] transition-all duration-300 ${
-                        activeTab === tab.id ? "w-full" : "w-0"
-                      }`}
-                    />
-                  </button>
-                ))}
-              </div>
+              <p>
+                Creating sophisticated residential and commercial interiors
+                through thoughtful design, premium craftsmanship and complete
+                fit-out solutions.
+              </p>
+            </div>
 
-              {/* TEXT ANIMATION (ONLY CHANGED HERE) */}
-              <AnimatePresence mode="wait">
-                <motion.p
-                  key={activeContent?.text}
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0 }}
-                  transition={{ duration: 0.4 }}
-                  className="text-white text-xs md:text-sm leading-relaxed mb-5"
-                >
-                  {activeContent?.text}
-                </motion.p>
-              </AnimatePresence>
-
-              {/* FEATURES */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-white text-xs md:text-sm mb-6">
-                <p>• Interior Renovation</p>
-                <p>• Sheikh Zayed Office</p>
-                <p>• Commercial & Residential</p>
-                <p>• Free 3D Design</p>
-              </div>
-
-              {/* BUTTONS */}
-              <div className="flex flex-col sm:flex-row gap-4">
-
-                <a
-                  href="/gallery"
-                  className="border border-white px-7 py-3 text-sm hover:bg-white hover:text-black transition text-center"
-                >
-                  See Projects
-                </a>
-
-                <a
-                  href="/contact-us"
-                  className="text-white px-7 py-3 text-sm bg-[#1f4a45] hover:bg-[#275f58] transition text-center"
-                >
-                  Free Consultation
-                </a>
-
-              </div>
-
+            {/* CTA */}
+            <div className="mt-7">
+              <Link
+                href="/contact-us"
+                className="inline-flex min-h-[42px] items-center justify-center border border-[#743e38] px-4 py-2 font-play text-[15px] text-white transition-all duration-300 hover:border-[#9a554e] hover:bg-[#743e38]"
+              >
+                Free Consultation
+              </Link>
             </div>
           </div>
+        </div>
 
+        {/* RIGHT IMAGE */}
+        <div className="relative min-h-[340px] overflow-hidden sm:min-h-[430px]">
+          <Image
+            src="/images/jbr-2.png"
+            alt="Luxury residential towers and waterfront in Dubai"
+            fill
+            priority
+            sizes="(max-width: 1024px) 100vw, 58vw"
+            className="object-cover object-center"
+          />
+
+          <div className="pointer-events-none absolute inset-0 bg-black/5" />
         </div>
       </div>
     </section>
   );
 };
 
-export default WhyChooseUs;
+export default WhatWeDo;

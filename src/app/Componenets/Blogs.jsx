@@ -65,7 +65,7 @@ const Blogs = () => {
   className="bg-black py-10 md:py-14 overflow-hidden"
 >
   <div className="max-w-[1250px] mx-auto px-4 md:px-6">
-<p className="text-center text-[#4eb5a9] mb-3 "> FROM OUR BLOG</p>
+<p className="text-center text-[#743e38] mb-3 "> FROM OUR BLOG</p>
  <h2 className=" text-center text-3xl md:text-4xl mb-5 font-semibold text-white">     
 
 Latest News & Updates
@@ -97,7 +97,7 @@ Latest News & Updates
             {post.date}
           </p>
 
-          <h3 className="text-[22px] leading-[1.3] font-semibold text-white group-hover:text-[#4eb5a9] transition-colors duration-300">
+          <h3 className="text-[22px] leading-[1.3] font-semibold text-white group-hover:text-[#743e38] transition-colors duration-300">
             {post.title}
           </h3>
 

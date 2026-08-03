@@ -2,7 +2,6 @@
 
 import React, { useLayoutEffect, useRef } from "react";
 import Link from "next/link";
-import { FaEnvelope, FaPhoneAlt, FaMapMarkerAlt } from "react-icons/fa";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -10,78 +9,58 @@ gsap.registerPlugin(ScrollTrigger);
 
 const GetInTouch = () => {
   const sectionRef = useRef(null);
-  const itemsRef = useRef([]);
-  const ctaRef = useRef(null);
+  const contentRef = useRef(null);
 
   useLayoutEffect(() => {
-    const ctx = gsap.context(() => {
-      // Section fade in
-      gsap.from(sectionRef.current, {
+    const context = gsap.context(() => {
+      gsap.from(contentRef.current, {
         opacity: 0,
-        y: 60,
-        duration: 1,
+        y: 35,
+        duration: 0.9,
         ease: "power3.out",
         scrollTrigger: {
           trigger: sectionRef.current,
-          start: "top 80%",
-        },
-      });
-
-      // 3 info blocks stagger animation
-      gsap.from(itemsRef.current, {
-        opacity: 0,
-        y: 40,
-        duration: 0.8,
-        stagger: 0.2,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: sectionRef.current,
-          start: "top 75%",
-        },
-      });
-
-      // CTA buttons animation
-      gsap.from(ctaRef.current, {
-        opacity: 0,
-        y: 30,
-        duration: 0.8,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: sectionRef.current,
-          start: "top 70%",
+          start: "top 82%",
         },
       });
     }, sectionRef);
 
-    return () => ctx.revert();
+    return () => context.revert();
   }, []);
 
   return (
     <section
       ref={sectionRef}
-      className="bg-[#111111] border-t border-b border-white/10"
+      className="border-y border-white/10 bg-[#171717] px-5 py-12 text-white sm:px-8 lg:py-16"
     >
-
-      {/* CTA SECTION */}
       <div
-        ref={ctaRef}
-        className="bg-[#111111] py-10 px-4 text-center"
-       >
-        <h2 className="text-[26px] sm:text-[25px] font-bold mb-2">
-          <span className="text-white">
-            GET IN TOUCH WITH CASA KRAFT
-          </span>
-        </h2>
-
-        <p className="text-white text-base mb-10">
-          Luxury Interior Design & Renovation Company in Dubai
+        ref={contentRef}
+        className="mx-auto max-w-[1200px] bg-[#232323] px-6 py-10 text-center sm:px-10 sm:py-12 lg:px-14"
+      >
+        {/* LABEL */}
+        <p className="font-play text-[11px] font-medium uppercase tracking-[0.22em] text-[#743e38] sm:text-xs">
+          Start Your Project
         </p>
 
-        <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
+        {/* HEADING */}
+        <h2 className="mt-3 font-play text-[27px] font-semibold leading-[1.2] tracking-[0.01em] text-white sm:text-[32px] lg:text-[38px]">
+          Get in Touch with Casa Kraft
+        </h2>
 
+        {/* BRAND LINE */}
+        <div className="mx-auto mt-4 h-[2px] w-20 bg-[#743e38]" />
+
+        {/* DESCRIPTION */}
+        <p className="mx-auto mt-5 max-w-[680px] font-play text-[14px] leading-6 text-white/70 sm:text-[16px]">
+          Discuss your interior design or renovation project with our team and
+          discover a tailored solution for your space in Dubai.
+        </p>
+
+        {/* CTA BUTTONS */}
+        <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <Link
             href="/gallery"
-            className="bg-[#1f4a45] hover:bg-[#275f58] text-white font-semibold py-3 px-10 transition"
+            className="inline-flex min-h-[46px] min-w-[180px] items-center justify-center border border-[#743e38] bg-[#743e38] px-7 font-play text-[13px] font-medium text-white transition-colors duration-300 hover:bg-[#63332f]"
           >
             See Our Projects
           </Link>
@@ -90,21 +69,19 @@ const GetInTouch = () => {
             href="https://wa.me/971586023677"
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-[#1a1a1a] border border-[#4eb5a9] hover:bg-[#b49a55] hover:text-black text-white font-semibold py-3 px-10 transition"
+            className="inline-flex min-h-[46px] min-w-[180px] items-center justify-center border border-[#743e38] bg-transparent px-7 font-play text-[13px] font-medium text-white transition-colors duration-300 hover:bg-[#743e38]"
           >
             WhatsApp Us
           </a>
 
           <a
             href="mailto:info@casakraftinteriors.ae"
-            className="bg-white hover:bg-[#b49a55] hover:text-black text-black font-semibold py-3 px-10  transition"
+            className="inline-flex min-h-[46px] min-w-[180px] items-center justify-center border border-white/20 bg-transparent px-7 font-play text-[13px] font-medium text-white transition-colors duration-300 hover:border-[#743e38] hover:text-white"
           >
             Request Quote
           </a>
-
         </div>
       </div>
-
     </section>
   );
 };

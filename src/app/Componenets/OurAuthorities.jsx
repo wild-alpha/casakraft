@@ -8,65 +8,94 @@ import "swiper/css";
 import "swiper/css/navigation";
 
 const logos = [
-  "/images/dm.png",
-  "/images/dcd.png",
-  "/images/nakheel.png",
-  "/images/emaar.png",
-  "/images/dm.png",
-  "/images/dcd.png",
-  "/images/nakheel.png",
-  "/images/emaar.png",
+  {
+    src: "/images/dm.png",
+    alt: "Dubai Municipality",
+  },
+  {
+    src: "/images/dcd.png",
+    alt: "Dubai Civil Defence",
+  },
+  {
+    src: "/images/nakheel.png",
+    alt: "Nakheel",
+  },
+  {
+    src: "/images/emaar.png",
+    alt: "Emaar",
+  },
+  {
+    src: "/images/dm.png",
+    alt: "Dubai Municipality",
+  },
+  {
+    src: "/images/dcd.png",
+    alt: "Dubai Civil Defence",
+  },
+  {
+    src: "/images/nakheel.png",
+    alt: "Nakheel",
+  },
+  {
+    src: "/images/emaar.png",
+    alt: "Emaar",
+  },
 ];
 
 const OurAuthorities = () => {
   return (
-    <section className="bg-[#f7f7f7] px-4 py-10 text-center text-white sm:px-8 lg:px-16">
-      
-      <div className="mb-8">
-        <h2 className="text-center text-[#4eb5a9] font-semibold text-2xl sm:text-3xl md:text-4xl mb-12">
-         Our Authorities
-        </h2>
-      </div>
+    <section className="overflow-hidden bg-white px-5 py-10 sm:px-8 lg:py-12">
+      {/* TITLE */}
+      <h2 className="text-center font-play text-[28px] font-semibold leading-tight text-[#171717] sm:text-[34px] lg:text-[38px]">
+        Our Authorities
+      </h2>
 
-      <div className="relative mx-auto max-w-6xl">
+      {/* LOGOS SLIDER */}
+      <div className="relative mx-auto mt-9 w-full max-w-[1400px]">
         <Swiper
           modules={[Autoplay, Navigation]}
-          loop={true}
-          navigation={true}
+          loop
+          navigation
+          speed={800}
           autoplay={{
             delay: 3500,
             disableOnInteraction: false,
+            pauseOnMouseEnter: true,
           }}
-          speed={800}
-          centeredSlides={true}
-          spaceBetween={12}
-          slidesPerView={3}
+          spaceBetween={35}
+          slidesPerView={2}
           breakpoints={{
+            480: {
+              slidesPerView: 2,
+              spaceBetween: 25,
+            },
             640: {
               slidesPerView: 3,
-              spaceBetween: 8,
+              spaceBetween: 30,
             },
             768: {
-              slidesPerView: 3,
-              spaceBetween: 12,
+              slidesPerView: 4,
+              spaceBetween: 35,
             },
             1024: {
-              slidesPerView: 3,
-              spaceBetween: 16,
+              slidesPerView: 5,
+              spaceBetween: 45,
             },
           }}
           className="our-authorities-swiper"
         >
           {logos.map((logo, index) => (
-            <SwiperSlide key={index}>
-              <div className="flex items-center justify-center">
-                <Image
-                  src={logo}
-                  alt={`Authority logo ${index + 1}`}
-                  width={160}
-                  height={100}
-                  className="h-16 w-auto object-contain sm:h-20"
-                />
+            <SwiperSlide key={`${logo.src}-${index}`}>
+              <div className="flex h-[130px] w-full items-center justify-center">
+                <div className="relative h-[90px] w-full max-w-[190px]">
+                  <Image
+                    src={logo.src}
+                    alt={logo.alt}
+                    fill
+                    sizes="190px"
+                    className="object-contain"
+                  />
+                </div>
               </div>
             </SwiperSlide>
           ))}
@@ -75,20 +104,27 @@ const OurAuthorities = () => {
 
       <style jsx global>{`
         .our-authorities-swiper {
-          padding: 0 36px;
+          padding: 0 55px;
+        }
+
+        .our-authorities-swiper .swiper-slide {
+          display: flex;
+          align-items: center;
+          justify-content: center;
         }
 
         .our-authorities-swiper .swiper-button-prev,
         .our-authorities-swiper .swiper-button-next {
-          color: #4eb5a9;
-          width: 40px;
-          height: 40px;
+          width: 38px;
+          height: 38px;
+          color: #743e38;
+          background: transparent;
         }
 
-        .our-authorities-swiper .swiper-button-prev:after,
-        .our-authorities-swiper .swiper-button-next:after {
-          font-size: 20px;
-          font-weight: 700;
+        .our-authorities-swiper .swiper-button-prev::after,
+        .our-authorities-swiper .swiper-button-next::after {
+          font-size: 27px;
+          font-weight: 400;
         }
 
         .our-authorities-swiper .swiper-button-prev {
@@ -97,6 +133,17 @@ const OurAuthorities = () => {
 
         .our-authorities-swiper .swiper-button-next {
           right: 0;
+        }
+
+        @media (max-width: 639px) {
+          .our-authorities-swiper {
+            padding: 0 38px;
+          }
+
+          .our-authorities-swiper .swiper-button-prev::after,
+          .our-authorities-swiper .swiper-button-next::after {
+            font-size: 20px;
+          }
         }
       `}</style>
     </section>

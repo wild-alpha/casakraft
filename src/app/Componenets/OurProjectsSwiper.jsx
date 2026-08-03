@@ -2,242 +2,192 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
-
-import React, { useLayoutEffect, useRef } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, Navigation } from "swiper/modules";
+import { Autoplay } from "swiper/modules";
 
 import "swiper/css";
-import "swiper/css/navigation";
-
-gsap.registerPlugin(ScrollTrigger);
 
 const projects = [
   {
     id: 1,
     src: "/images/acacia-2.png",
-    title: "Accacia 3 Bedroom Apartment",
-    category: "Apartment Interior",
+    location: "Business Bay",
+    title: "3 Bedroom Design",
+    category: "Residential",
     link: "/acacia-3-bedroom-apartment",
   },
   {
     id: 2,
     src: "/images/bluewaters-3.png",
-    title: "Bluewaters 3 Bedroom Design",
-    category: "Luxury Apartment",
+    location: "Bluewaters Island",
+    title: "Luxury Apartment",
+    category: "Residential",
     link: "/gallery",
   },
   {
     id: 3,
     src: "/images/boulevard-5.png",
-    title: "Boulevard Point Penthouse",
-    category: "Penthouse Interior",
+    location: "Boulevard Point",
+    title: "Penthouse",
+    category: "Commercial",
     link: "/gallery",
   },
   {
     id: 4,
     src: "/images/bulgari-4.png",
-    title: "Bulgari 2 Bedroom Apartment",
-    category: "Modern Living",
+    location: "Jumeirah",
+    title: "2 Bedroom Apartment",
+    category: "Residential",
     link: "/gallery",
   },
   {
     id: 5,
     src: "/images/citywalk-1.png",
-    title: "City Walk 3 Bedroom Apartment",
-    category: "Luxury Renovation",
+    location: "City Walk",
+    title: "3 Bedroom Apartment",
+    category: "Residential",
     link: "/gallery",
   },
   {
     id: 6,
     src: "/images/damac-9.png",
-    title: "Villa Damac Hills 5 Bedroom",
-    category: "Villa Renovation",
+    location: "Damac Hills",
+    title: "5 Bedroom Villa",
+    category: "Residential",
     link: "/gallery",
   },
   {
     id: 7,
     src: "/images/jbr-2.png",
-    title: "JBR Luxury Apartment",
-    category: "Interior Design",
+    location: "JBR",
+    title: "Luxury Apartment",
+    category: "Residential",
     link: "/gallery",
   },
   {
     id: 8,
     src: "/images/marina-3.png",
-    title: "Dubai Marina Residence",
-    category: "Modern Apartment",
+    location: "Dubai Marina",
+    title: "Modern Residence",
+    category: "Residential",
     link: "/gallery",
   },
 ];
 
 export default function OurProjectsSwiper() {
-  const sectionRef = useRef(null);
-
-  useLayoutEffect(() => {
-    const ctx = gsap.context(() => {
-
-      gsap.from(".projects-title", {
-        opacity: 0,
-        y: 30,
-        duration: 0.8,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: sectionRef.current,
-          start: "top 80%",
-        },
-      });
-
-      gsap.from(".project-slide", {
-        opacity: 0,
-        y: 40,
-        duration: 0.8,
-        stagger: 0.1,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: sectionRef.current,
-          start: "top 75%",
-        },
-      });
-
-    }, sectionRef);
-
-    return () => ctx.revert();
-  }, []);
-
   return (
-    <section
-      ref={sectionRef}
-      className="w-full bg-black overflow-hidden py-10"
-    >
+    <section className="w-full overflow-hidden bg-[#070806] py-10">
+      {/* Header */}
+      <div className="mx-auto mb-8 w-full max-w-[1800px] px-5 sm:px-8 lg:mb-10 lg:px-14 xl:px-16">
+        <div className="flex flex-col gap-7 lg:flex-row lg:items-end lg:justify-between">
+          <div className="max-w-[760px]">
+            <p className="mb-3 text-[11px] font-medium uppercase tracking-[0.22em] text-[#a88d52] sm:text-xs">
+              Our Projects
+            </p>
 
-      {/* HEADER */}
-      <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8 mb-8">
+            <div className="mb-5 h-px w-14 bg-[#a88d52]" />
 
-        <p className="projects-title text-[#367a72] uppercase tracking-[3px] text-xs mb-3">
-          Our Projects
-        </p>
+            <h2 className="text-[20px] font-medium leading-[1.18] tracking-[-0.02em] text-[#f2eee5] sm:text-xl lg:text-2xl xl:text-[31px]">
+              Recently Completed{" "}
+              <span className="text-[#a88d52]">Works</span>
+            </h2>
 
-        <div className="projects-title flex items-center justify-between gap-4">
-
-          <h2 className="text-white text-2xl md:text-3xl font-semibold leading-tight">
-            Recently Completed Works
-          </h2>
+            <p className="mt-5 max-w-[720px] text-base leading-6 text-[#d8d3c8] sm:text-[15px] sm:leading-6 lg:text-base xl:text-[14px]">
+              A showcase of our latest interior design and fit-out projects
+              across Dubai. Each space reflects our commitment to detail,
+              quality and timeless design.
+            </p>
+          </div>
 
           <Link
             href="/gallery"
-            className="flex items-center gap-2 text-white hover:text-[#5f6f52] transition text-sm md:text-base"
+            className="inline-flex w-fit items-center border-b border-[#806d3f] pb-3 text-[11px] font-medium uppercase tracking-[0.18em] text-[#a88d52] sm:text-xs"
           >
-            More
-            <ArrowRight size={18} />
+            View All Projects
           </Link>
-
         </div>
-
       </div>
 
-      {/* SWIPER */}
-      <Swiper
-        modules={[Autoplay, Navigation]}
-        loop={true}
-        navigation={true}
-        autoplay={{
-          delay: 3000,
-          disableOnInteraction: false,
-        }}
-        speed={900}
-        spaceBetween={10}
-        slidesPerView={1.1}
-        breakpoints={{
-          640: { slidesPerView: 1.4 },
-          768: { slidesPerView: 2.2 },
-          1024: { slidesPerView: 3.2 },
-          1280: { slidesPerView: 4 },
-        }}
-        className="our-projects-swiper"
-      >
+      {/* Swiper */}
+      <div className="mx-auto w-full max-w-[1800px] px-5 sm:px-8 lg:px-14 xl:px-16">
+        <Swiper
+          modules={[Autoplay]}
+          loop
+          grabCursor
+          speed={900}
+          autoplay={{
+            delay: 2500,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
+          }}
+          spaceBetween={12}
+          slidesPerView={1.08}
+          breakpoints={{
+            560: {
+              slidesPerView: 2,
+              spaceBetween: 12,
+            },
+            768: {
+              slidesPerView: 3,
+              spaceBetween: 12,
+            },
+            1024: {
+              slidesPerView: 4,
+              spaceBetween: 12,
+            },
+            1440: {
+              slidesPerView: 5,
+              spaceBetween: 12,
+            },
+          }}
+          className="casa-projects-swiper"
+        >
+          {projects.map((project) => (
+            <SwiperSlide key={project.id}>
+              <Link href={project.link} className="block">
+                <article className="relative h-[440px] overflow-hidden rounded-[4px] border border-[#34352f] bg-[#11120f] sm:h-[500px] md:h-[400px] lg:h-[340px]">
+                  <Image
+                    src={project.src}
+                    alt={`${project.location} ${project.title}`}
+                    fill
+                    sizes="(max-width: 560px) 92vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, (max-width: 1440px) 25vw, 20vw"
+                    className="object-cover"
+                  />
 
-        {projects.map((project) => (
-          <SwiperSlide key={project.id} className="project-slide">
+                  {/* Image overlays */}
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black via-black/15 to-black/5" />
 
-            <Link
-              href={project.link}
-              className="relative block h-[200px] sm:h-[240px] md:h-[260px] overflow-hidden group"
-            >
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[52%] bg-gradient-to-t from-black via-black/80 to-transparent" />
 
-              {/* IMAGE */}
-              <Image
-                src={project.src}
-                alt={project.title}
-                fill
-                className="object-cover group-hover:scale-110 transition duration-[2000ms]"
-              />
+                  {/* Card content */}
+                  <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
+                    <p className="mb-2 text-[10px] font-medium uppercase tracking-[0.18em] text-[#a88d52] sm:text-[11px]">
+                      {project.category}
+                    </p>
 
-              {/* OVERLAY */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
-
-              {/* CONTENT */}
-              <div className="absolute bottom-4 left-4 right-4 text-white">
-
-                <p className="text-[10px] uppercase tracking-[3px] text-white/70 mb-1">
-                  {project.category}
-                </p>
-
-                <h3 className="text-sm md:text-base font-semibold leading-snug">
-                  {project.title}
-                </h3>
-
-                <div className="flex items-center justify-between mt-4">
-
-                  <div className="w-10 h-[1px] bg-white/70 group-hover:w-16 transition-all duration-500" />
-
-                  <div className="w-9 h-9 border border-white/30 flex items-center justify-center group-hover:bg-white transition">
-
-                    <ArrowRight
-                      size={14}
-                      className="text-white group-hover:text-black"
-                    />
-
+                    <h3 className="text-[17px] font-medium leading-[1.3] text-[#f2eee5] sm:text-[18px] lg:text-[17px] xl:text-[18px]">
+                      <span className="block">{project.location}</span>
+                      <span className="mt-1 block">{project.title}</span>
+                    </h3>
                   </div>
+                </article>
+              </Link>
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
 
-                </div>
-
-              </div>
-
-            </Link>
-
-          </SwiperSlide>
-        ))}
-
-      </Swiper>
-
-      {/* SWIPER STYLE */}
       <style jsx global>{`
-        .our-projects-swiper {
-          padding-left: 12px;
+        .casa-projects-swiper {
+          width: 100%;
+          overflow: hidden;
         }
 
-        .our-projects-swiper .swiper-button-prev,
-        .our-projects-swiper .swiper-button-next {
-          width: 40px;
-          height: 40px;
-          background: rgba(255, 255, 255, 0.1);
-          border: 1px solid rgba(255, 255, 255, 0.15);
-          border-radius: 50%;
-          color: white;
-          backdrop-filter: blur(8px);
-        }
-
-        .our-projects-swiper .swiper-button-prev:after,
-        .our-projects-swiper .swiper-button-next:after {
-          font-size: 12px;
+        .casa-projects-swiper .swiper-slide {
+          height: auto;
         }
       `}</style>
-
     </section>
   );
 }

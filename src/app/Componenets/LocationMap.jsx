@@ -1,37 +1,33 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
-import { Plus, Minus } from "lucide-react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-
-gsap.registerPlugin(ScrollTrigger);
+import React, { useState } from "react";
+import { ArrowRight, Minus, Plus } from "lucide-react";
 
 const faqs = [
   {
     question: "What services do you provide?",
     answer:
-      "We provide complete interior design, renovation, fit-out, painting, ceiling, flooring, and custom furniture solutions.",
+      "We provide complete interior design, renovation, fit-out, painting, ceiling, flooring and custom furniture solutions.",
   },
   {
     question: "Do you handle approvals in Dubai?",
     answer:
-      "Yes, we assist with municipality approvals and permits across Dubai including Dubai Municipality, Nakheel, Emaar, Trakhees, and DDA.",
+      "Yes, we assist with municipality approvals and permits across Dubai, including Dubai Municipality, Nakheel, Emaar, Trakhees and DDA.",
   },
   {
     question: "How long does a project take?",
     answer:
-      "Most apartment renovations take 4 to 8 weeks. Full villa renovations take 8 to 16 weeks depending on size and scope of work.",
+      "Most apartment renovations take 4 to 8 weeks. Full villa renovations generally take 8 to 16 weeks, depending on the property size and scope of work.",
   },
   {
     question: "Do you offer custom design solutions?",
     answer:
-      "Yes, every project is tailored to client needs and budget. We offer bespoke interior design and renovation solutions for villas, apartments, penthouses, and offices.",
+      "Yes, every project is tailored to the client's requirements, property and budget. We create bespoke solutions for villas, apartments, penthouses, offices and commercial spaces.",
   },
   {
     question: "How much does villa renovation cost in Dubai?",
     answer:
-      "Villa renovation in Dubai typically costs between AED 150 to 400 per sqft depending on scope, materials, and community. A full 4-bedroom villa renovation averages AED 300,000 to 800,000.",
+      "Villa renovation costs depend on the project scope, property size, selected materials and level of customisation. We provide a detailed quotation after reviewing the requirements.",
   },
 ];
 
@@ -48,41 +44,56 @@ const faqSchema = {
   })),
 };
 
+function SectionDivider() {
+  return <div className="mt-4 h-[2px] w-20 bg-[#743e38]" />;
+}
+
 function FAQItem({ item, isOpen, onClick }) {
   return (
-    <div className="border-b border-black/5 pb-3">
+    <article
+      className={`border transition-colors duration-300 ${
+        isOpen
+          ? "border-[#743e38] bg-[#232323]"
+          : "border-white/10 bg-[#232323] hover:border-[#743e38]"
+      }`}
+    >
       <button
+        type="button"
         onClick={onClick}
-        className="w-full flex items-center justify-between text-left"
+        aria-expanded={isOpen}
+        className="group flex min-h-[62px] w-full items-center justify-between gap-5 px-5 py-4 text-left sm:px-6"
       >
-        <h3 className="text-[14px] md:text-[16px] font-normal text-[#111]">
+        <h3 className="font-play text-[14px] font-medium leading-6 text-white sm:text-[15px]">
           {item.question}
         </h3>
 
-        <div className="text-[#0d2f2c]">
-          {isOpen ? <Minus size={18} /> : <Plus size={18} />}
-        </div>
+        <span
+          className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border transition-colors duration-300 ${
+            isOpen
+              ? "border-[#743e38] bg-[#743e38] text-white"
+              : "border-white/25 text-white group-hover:border-[#743e38]"
+          }`}
+        >
+          {isOpen ? (
+            <Minus size={14} strokeWidth={1.5} />
+          ) : (
+            <Plus size={14} strokeWidth={1.5} />
+          )}
+        </span>
       </button>
 
-      <div
-        className={`grid transition-all duration-300 ease-in-out ${
-          isOpen
-            ? "grid-rows-[1fr] opacity-100 mt-2"
-            : "grid-rows-[0fr] opacity-0"
-        }`}
-      >
-        <div className="overflow-hidden">
-          <div className="text-white text-[12px] md:text-[13px] leading-5 pr-4 p-3 rounded-md bg-[#123c39]">
+      {isOpen && (
+        <div className="border-t border-white/10 px-5 py-5 sm:px-6">
+          <p className="max-w-[760px] font-play text-[13px] leading-6 text-white/70 sm:text-[14px]">
             {item.answer}
-          </div>
+          </p>
         </div>
-      </div>
-    </div>
+      )}
+    </article>
   );
 }
 
 export default function ContactFaqSection() {
-  const sectionRef = useRef(null);
   const [openIndex, setOpenIndex] = useState(0);
 
   const [formData, setFormData] = useState({
@@ -90,39 +101,24 @@ export default function ContactFaqSection() {
     company: "",
     email: "",
     phone: "",
-    service: "Interior Design",
+    service: "",
+    message: "",
   });
 
   const [loading, setLoading] = useState(false);
   const [status, setStatus] = useState("");
 
-  useEffect(() => {
-    const ctx = gsap.context(() => {
-      gsap.from(".fade-up", {
-        opacity: 0,
-        y: 25,
-        duration: 0.8,
-        stagger: 0.1,
-        ease: "power2.out",
-        scrollTrigger: {
-          trigger: sectionRef.current,
-          start: "top 85%",
-        },
-      });
-    }, sectionRef);
+  const handleChange = (event) => {
+    const { name, value } = event.target;
 
-    return () => ctx.revert();
-  }, []);
-
-  const handleChange = (e) => {
-    setFormData((prev) => ({
-      ...prev,
-      [e.target.name]: e.target.value,
+    setFormData((previous) => ({
+      ...previous,
+      [name]: value,
     }));
   };
 
-  const handleSubmit = async (e) => {
-    e.preventDefault();
+  const handleSubmit = async (event) => {
+    event.preventDefault();
 
     setLoading(true);
     setStatus("");
@@ -132,14 +128,16 @@ export default function ContactFaqSection() {
         name: formData.fullName,
         email: formData.email,
         phone: formData.phone,
-        subject: `Contact Form Enquiry - ${formData.service}`,
+        subject: `Contact Form Enquiry - ${
+          formData.service || "General Enquiry"
+        }`,
         message:
-          `Service: ${formData.service}\n` +
+          `Service: ${formData.service || "Not selected"}\n` +
           `Company: ${formData.company || "Not provided"}\n\n` +
-          `Message:\nNew enquiry from contact FAQ section.`,
+          `Message:\n${formData.message || "No message provided"}`,
       };
 
-      const res = await fetch("/api/send-email", {
+      const response = await fetch("/api/send-email", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -147,9 +145,9 @@ export default function ContactFaqSection() {
         body: JSON.stringify(payload),
       });
 
-      const data = await res.json();
+      const data = await response.json();
 
-      if (res.ok && data.ok) {
+      if (response.ok && data.ok) {
         setStatus("Message sent successfully.");
 
         setFormData({
@@ -157,7 +155,8 @@ export default function ContactFaqSection() {
           company: "",
           email: "",
           phone: "",
-          service: "Interior Design",
+          service: "",
+          message: "",
         });
       } else {
         setStatus(data.error || "Failed to send message.");
@@ -170,46 +169,41 @@ export default function ContactFaqSection() {
     }
   };
 
+  const inputClasses =
+    "h-12 border border-white/15 bg-[#232323] px-4 font-play text-[13px] text-white outline-none transition-colors placeholder:text-white/40 focus:border-[#743e38]";
+
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqSchema),
+        }}
       />
 
-      <section ref={sectionRef} className="bg-[#111111]">
-        <div className="max-w-[1100px] mx-auto px-4 md:px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-            <div className="fade-up bg-white p-4 md:p-6 shadow-sm">
-              <h2 className="text-[20px] md:text-[26px] font-medium text-[#0d2f2c] mb-5">
-                FAQs
-              </h2>
-
-              <div className="space-y-3">
-                {faqs.map((item, index) => (
-                  <FAQItem
-                    key={index}
-                    item={item}
-                    isOpen={openIndex === index}
-                    onClick={() =>
-                      setOpenIndex(openIndex === index ? null : index)
-                    }
-                  />
-                ))}
-              </div>
-            </div>
-
-            <div className="fade-up bg-[#123c39] p-4 md:p-6 text-white">
-              <h2 className="text-[20px] md:text-[28px] font-semibold uppercase">
-                Contact Us
-              </h2>
-
-              <p className="text-white/70 mt-2 text-[12px] md:text-[14px]">
-                Fill the form and we will contact you shortly.
+      <section className="relative overflow-hidden bg-[#171717] text-white">
+        {/* CONTACT FORM AND MAP */}
+        <div className="mx-auto grid w-full max-w-[1400px] gap-8 px-5 py-12 sm:px-8 lg:grid-cols-[0.72fr_1.28fr] lg:px-14 lg:py-16">
+          {/* CONTACT FORM */}
+          <div className="flex items-center">
+            <div className="w-full max-w-[540px]">
+              <p className="mb-3 font-play text-[11px] font-medium uppercase tracking-[0.22em] text-[#743e38] sm:text-xs">
+                Get in Touch
               </p>
 
-              <form onSubmit={handleSubmit} className="mt-4 space-y-3">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              <h2 className="font-play text-[26px] font-semibold leading-[1.2] tracking-[0.01em] text-white sm:text-[31px] lg:text-[34px]">
+                Let&apos;s Bring Your Vision to Life
+              </h2>
+
+              <SectionDivider />
+
+              <p className="mt-5 max-w-[440px] font-play text-[14px] leading-6 text-white/70 sm:text-[15px]">
+                Fill out the form and our team will contact you shortly to
+                discuss your interior design or renovation project.
+              </p>
+
+              <form onSubmit={handleSubmit} className="mt-7">
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   <input
                     type="text"
                     name="fullName"
@@ -217,7 +211,7 @@ export default function ContactFaqSection() {
                     onChange={handleChange}
                     required
                     placeholder="Full Name"
-                    className="h-[42px] rounded-lg px-3 text-sm bg-white text-black outline-none"
+                    className={inputClasses}
                   />
 
                   <input
@@ -226,19 +220,17 @@ export default function ContactFaqSection() {
                     value={formData.company}
                     onChange={handleChange}
                     placeholder="Company"
-                    className="h-[42px] rounded-lg px-3 text-sm bg-white text-black outline-none"
+                    className={inputClasses}
                   />
-                </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   <input
                     type="email"
                     name="email"
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    placeholder="Email"
-                    className="h-[42px] rounded-lg px-3 text-sm bg-white text-black outline-none"
+                    placeholder="Email Address"
+                    className={inputClasses}
                   />
 
                   <input
@@ -247,8 +239,8 @@ export default function ContactFaqSection() {
                     value={formData.phone}
                     onChange={handleChange}
                     required
-                    placeholder="Phone"
-                    className="h-[42px] rounded-lg px-3 text-sm bg-white text-black outline-none"
+                    placeholder="Phone Number"
+                    className={inputClasses}
                   />
                 </div>
 
@@ -256,46 +248,128 @@ export default function ContactFaqSection() {
                   name="service"
                   value={formData.service}
                   onChange={handleChange}
-                  className="w-full h-[42px] rounded-lg px-3 text-sm bg-white text-black outline-none"
+                  required
+                  className="mt-3 h-12 w-full appearance-none border border-white/15 bg-[#232323] px-4 font-play text-[13px] text-white/60 outline-none transition-colors focus:border-[#743e38]"
                 >
-                  <option>Interior Design</option>
-                  <option>Renovation</option>
-                  <option>Fit-Out</option>
-                  <option>Other</option>
+                  <option value="" disabled>
+                    Select Service
+                  </option>
+
+                  <option value="Interior Design">
+                    Interior Design
+                  </option>
+
+                  <option value="Renovation">
+                    Renovation
+                  </option>
+
+                  <option value="Fit-Out">
+                    Fit-Out
+                  </option>
+
+                  <option value="Custom Furniture and Joinery">
+                    Custom Furniture &amp; Joinery
+                  </option>
+
+                  <option value="Other">
+                    Other
+                  </option>
                 </select>
+
+                <textarea
+                  name="message"
+                  value={formData.message}
+                  onChange={handleChange}
+                  placeholder="Your Message"
+                  rows={4}
+                  className="mt-3 w-full resize-none border border-white/15 bg-[#232323] px-4 py-3 font-play text-[13px] text-white outline-none transition-colors placeholder:text-white/40 focus:border-[#743e38]"
+                />
 
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full h-[44px] border border-white rounded-lg text-sm hover:bg-white hover:text-[#123c39] transition disabled:opacity-70"
+                  className="group mt-3 flex min-h-[48px] w-full items-center justify-center gap-4 border border-[#743e38] bg-transparent px-6 font-play text-[12px] font-medium uppercase tracking-[0.14em] text-white transition-colors duration-300 hover:bg-[#743e38] disabled:cursor-not-allowed disabled:opacity-60"
                 >
-                  {loading ? "Sending..." : "Submit"}
+                  <span>
+                    {loading ? "Sending..." : "Send Message"}
+                  </span>
+
+                  <ArrowRight
+                    size={16}
+                    strokeWidth={1.5}
+                    className="transition-transform duration-300 group-hover:translate-x-1"
+                  />
                 </button>
 
                 {status && (
-                  <p
-                    className={`text-center text-sm ${
-                      status.includes("success")
-                        ? "text-green-300"
-                        : "text-red-300"
-                    }`}
-                  >
+                  <p className="mt-3 text-center font-play text-[12px] text-white/70">
                     {status}
                   </p>
                 )}
               </form>
             </div>
           </div>
+
+         {/* MAP */}
+<div className="relative min-h-[360px] overflow-hidden bg-[#232323] sm:min-h-[440px] lg:min-h-[520px]">
+  <iframe
+    title="Casa Kraft Interiors location in Al Quoz, Dubai"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3611.193365041701!2d55.232408974836254!3d25.162947933088116!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f694369e42fff%3A0x7d088a84ce75732a!2sInterior%20Design%20Company%20Dubai%20-%20Casa%20Kraft%20Interiors!5e0!3m2!1sen!2s!4v1779581674188!5m2!1sen!2s"
+    className="h-full min-h-[360px] w-full border-0 sm:min-h-[440px] lg:min-h-[520px]"
+    loading="lazy"
+    allowFullScreen
+    referrerPolicy="no-referrer-when-downgrade"
+  />
+</div>
+      
         </div>
 
-        <div className="w-full mt-10 h-[280px] md:h-[350px] lg:h-[420px]">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3611.193365041701!2d55.232408974836254!3d25.162947933088116!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f694369e42fff%3A0x7d088a84ce75732a!2sInterior%20Design%20Company%20Dubai%20-%20Casa%20Kraft%20Interiors!5e0!3m2!1sen!2s!4v1779581674188!5m2!1sen!2s"
-            className="w-full h-full border-0"
-            loading="lazy"
-            allowFullScreen
-            referrerPolicy="no-referrer-when-downgrade"
-          />
+        {/* SEPARATOR */}
+        <div className="h-px w-full bg-white/10" />
+
+        {/* FAQ SECTION */}
+        <div className="mx-auto grid w-full max-w-[1400px] gap-10 px-5 py-12 sm:px-8 lg:grid-cols-[0.72fr_1.28fr] lg:gap-14 lg:px-14 lg:py-16">
+          {/* FAQ INTRODUCTION */}
+          <div>
+            <div className="lg:sticky lg:top-32">
+              <p className="mb-3 font-play text-[11px] font-medium uppercase tracking-[0.22em] text-[#743e38] sm:text-xs">
+                FAQs
+              </p>
+
+              <h2 className="max-w-[480px] font-play text-[26px] font-semibold leading-[1.2] tracking-[0.01em] text-white sm:text-[31px] lg:text-[34px]">
+                Frequently Asked Questions
+              </h2>
+
+              <SectionDivider />
+
+              <p className="mt-6 max-w-[430px] font-play text-[14px] leading-7 text-white/70 sm:text-[15px]">
+                Find clear answers to common questions about our interior
+                design, renovation, fit-out and project management services in
+                Dubai.
+              </p>
+
+              <p className="mt-4 max-w-[430px] font-play text-[13px] leading-6 text-white/45">
+                Contact our team for questions specific to your property,
+                requirements or budget.
+              </p>
+            </div>
+          </div>
+
+          {/* FAQ ITEMS */}
+          <div className="space-y-3">
+            {faqs.map((item, index) => (
+              <FAQItem
+                key={item.question}
+                item={item}
+                isOpen={openIndex === index}
+                onClick={() =>
+                  setOpenIndex((current) =>
+                    current === index ? null : index
+                  )
+                }
+              />
+            ))}
+          </div>
         </div>
       </section>
     </>

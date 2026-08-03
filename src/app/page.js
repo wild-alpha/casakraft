@@ -2,16 +2,12 @@ import Navbar from "./Componenets/Navbar";
 import WhatsAppButton from "./Componenets/WhatsAppButton";
 import CallButton from "./Componenets/CallButton";
 import HeroSection from "./Componenets/HeroSection";
-import PartnersSwiper from "./Componenets/PartnersSwiper";
 import AboutSection from "./Componenets/AboutSection";
-import OurProjectsSwiper from "./Componenets/OurProjectsSwiper";
-import BodySection from "./Componenets/BodySection";
-import OurServices from "./Componenets/WhatWeDo";
-
-// ✅ NEW IMPORT ADDED
 import Services from "./Componenets/Services";
-
+import WhatWeDo from "./Componenets/WhatWeDo";
 import Areas from "./Componenets/Areas";
+
+
 import GetInTouch from "./Componenets/GetinTouch";
 import Blogs from "./Componenets/Blogs";
 import OurAuthorities from "./Componenets/OurAuthorities";
@@ -31,26 +27,21 @@ export default function Home() {
       {/* HERO */}
       <HeroSection />
 
-      {/* TRUST / BRANDS */}
-      <PartnersSwiper />
-
       {/* ABOUT */}
       <AboutSection />
-
-      {/* PROJECTS */}
-      <OurProjectsSwiper />
-
-      {/* BODY SECTION */}
-      <BodySection />
-
-      {/* SERVICES (EXISTING) */}
-      <OurServices />
-
       {/* ✅ NEW SERVICES SECTION */}
       <Services />
-
+      <WhatWeDo />
       {/* AREAS */}
       <Areas />
+
+
+     
+
+      
+      
+
+      
 
       {/* CTA */}
       <GetInTouch />

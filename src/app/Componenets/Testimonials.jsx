@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useRef, useEffect } from "react";
+import React, { useEffect, useRef } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Pagination } from "swiper/modules";
 import gsap from "gsap";
@@ -16,7 +16,10 @@ gsap.registerPlugin(ScrollTrigger);
 const Star = ({ filled }) => (
   <svg
     viewBox="0 0 24 24"
-    className={`h-4 w-4 ${filled ? "text-[#c8a96a]" : "text-gray-300"}`}
+    aria-hidden="true"
+    className={`h-4 w-4 ${
+      filled ? "text-[#743e38]" : "text-white/20"
+    }`}
   >
     <path
       d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27z"
@@ -27,9 +30,15 @@ const Star = ({ filled }) => (
 
 function Stars({ rating }) {
   return (
-    <div className="flex items-center gap-1">
-      {Array.from({ length: 5 }).map((_, i) => (
-        <Star key={i} filled={i < rating} />
+    <div
+      className="flex items-center gap-1"
+      aria-label={`${rating} out of 5 stars`}
+    >
+      {Array.from({ length: 5 }).map((_, index) => (
+        <Star
+          key={index}
+          filled={index < rating}
+        />
       ))}
     </div>
   );
@@ -37,7 +46,7 @@ function Stars({ rating }) {
 
 function Avatar({ name }) {
   return (
-    <div className="h-9 w-9 rounded-full bg-gradient-to-br from-[#c8a96a] to-[#8b6b2e] text-black flex items-center justify-center font-semibold text-sm">
+    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#743e38] font-play text-sm font-semibold uppercase text-white">
       {name?.charAt(0)}
     </div>
   );
@@ -76,53 +85,63 @@ const REVIEWS = [
   },
 ];
 
-/* ---------- CARD ---------- */
+/* ---------- REVIEW CARD ---------- */
 
 function ReviewCard({ review }) {
   return (
-    <div className="h-[210px] bg-white rounded-md p-5 shadow-sm border border-black/5 flex flex-col justify-between hover:shadow-md transition">
+    <article className="flex h-[230px] flex-col justify-between border border-white/10 bg-[#232323] p-5 transition-colors duration-300 hover:border-[#743e38] sm:p-6">
       <div>
-        <div className="flex items-center gap-3 mb-3">
+        {/* CLIENT DETAILS */}
+        <div className="mb-4 flex items-center gap-3">
           <Avatar name={review.name} />
 
           <div>
-            <h3 className="text-sm font-semibold text-gray-900">
+            <h3 className="font-play text-[15px] font-semibold text-white">
               {review.name}
             </h3>
-            <p className="text-[11px] text-gray-500">{review.subtitle}</p>
+
+            <p className="mt-0.5 font-play text-[11px] text-white/45">
+              {review.subtitle}
+            </p>
           </div>
         </div>
 
-        <div className="flex items-center justify-between mb-2">
+        {/* RATING AND DATE */}
+        <div className="mb-4 flex items-center justify-between gap-4">
           <Stars rating={review.rating} />
-          <span className="text-[11px] text-gray-400">{review.time}</span>
+
+          <span className="font-play text-[11px] text-white/35">
+            {review.time}
+          </span>
         </div>
 
-        <p className="text-sm text-gray-600 leading-relaxed line-clamp-3">
+        {/* REVIEW TEXT */}
+        <p className="line-clamp-4 font-play text-[13px] leading-6 text-white/70 sm:text-[14px]">
           {review.text}
         </p>
       </div>
 
-      <div className="flex items-center justify-between pt-3 border-t border-gray-100">
-        <span className="text-[11px] text-gray-400">
-          Verified Google Review
+      {/* CARD FOOTER */}
+      <div className="flex items-center justify-between border-t border-white/10 pt-4">
+        <span className="font-play text-[10px] uppercase tracking-[0.08em] text-white/35">
+          Verified Review
         </span>
 
-        <span className="text-[#c8a96a] text-[11px] font-medium">
-          ★ Google
+        <span className="font-play text-[11px] font-medium text-[#743e38]">
+          Google
         </span>
       </div>
-    </div>
+    </article>
   );
 }
 
-/* ---------- MAIN (ONLY ANIMATION ADDED) ---------- */
+/* ---------- MAIN COMPONENT ---------- */
 
 export default function TestimonialsWidget() {
   const sectionRef = useRef(null);
 
   useEffect(() => {
-    const ctx = gsap.context(() => {
+    const context = gsap.context(() => {
       gsap.from(".review-anim", {
         opacity: 0,
         y: 30,
@@ -136,45 +155,62 @@ export default function TestimonialsWidget() {
       });
     }, sectionRef);
 
-    return () => ctx.revert();
+    return () => context.revert();
   }, []);
 
   return (
     <section
       ref={sectionRef}
-      className="bg-black py-14 text-black overflow-hidden"
+      className="overflow-hidden bg-[#171717] py-12 text-white sm:py-14 lg:py-16"
     >
-      {/* HEADER */}
-      <div className="text-center mb-10 px-4">
-        <p className="text-[#4eb5a9] uppercase tracking-[4px] text-xs mb-2">
+      {/* SECTION HEADER */}
+      <div className="mx-auto max-w-[950px] px-5 text-center sm:px-8">
+        <p className="font-play text-[11px] font-medium uppercase tracking-[0.22em] text-[#743e38] sm:text-xs">
           Testimonials
         </p>
 
-        <h2 className="text-center text-white font-semibold text-2xl sm:text-3xl md:text-4xl ">
+        <h2 className="mt-3 font-play text-[28px] font-semibold leading-[1.2] tracking-[0.01em] text-white sm:text-[34px] lg:text-[38px]">
           What Our Clients Say
         </h2>
 
-        <p className="text-white mt-3 text-sm max-w-xl mx-auto">
-          Real feedback from our clients across Dubai luxury projects
+        <div className="mx-auto mt-4 h-[2px] w-20 bg-[#743e38]" />
+
+        <p className="mx-auto mt-5 max-w-[680px] font-play text-[14px] leading-6 text-white/70 sm:text-[15px]">
+          Read genuine feedback from clients who trusted Casa Kraft Interiors
+          with their homes, offices and renovation projects across Dubai.
         </p>
       </div>
 
-      {/* SWIPER */}
-      <div className="px-6 md:px-12 lg:px-20">
+      {/* REVIEWS SLIDER */}
+      <div className="mx-auto mt-10 w-full max-w-[1300px] px-5 sm:px-8 lg:px-12">
         <Swiper
           modules={[Autoplay, Pagination]}
-          spaceBetween={18}
+          spaceBetween={20}
           slidesPerView={1}
           loop
-          autoplay={{ delay: 3500, disableOnInteraction: false }}
-          pagination={{ clickable: true }}
-          breakpoints={{
-            768: { slidesPerView: 2 },
-            1280: { slidesPerView: 3 },
+          autoplay={{
+            delay: 3500,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
           }}
+          pagination={{
+            clickable: true,
+          }}
+          breakpoints={{
+            640: {
+              slidesPerView: 1,
+            },
+            768: {
+              slidesPerView: 2,
+            },
+            1100: {
+              slidesPerView: 3,
+            },
+          }}
+          className="casa-testimonials-swiper pb-12"
         >
-          {REVIEWS.map((review, i) => (
-            <SwiperSlide key={i}>
+          {REVIEWS.map((review) => (
+            <SwiperSlide key={`${review.name}-${review.time}`}>
               <div className="review-anim">
                 <ReviewCard review={review} />
               </div>
@@ -182,6 +218,30 @@ export default function TestimonialsWidget() {
           ))}
         </Swiper>
       </div>
+
+      {/* SWIPER PAGINATION BRANDING */}
+      <style jsx global>{`
+        .casa-testimonials-swiper .swiper-pagination {
+          bottom: 0 !important;
+        }
+
+        .casa-testimonials-swiper .swiper-pagination-bullet {
+          width: 7px;
+          height: 7px;
+          background: rgba(255, 255, 255, 0.3);
+          opacity: 1;
+          transition:
+            width 300ms ease,
+            background-color 300ms ease;
+        }
+
+        .casa-testimonials-swiper
+          .swiper-pagination-bullet-active {
+          width: 24px;
+          border-radius: 999px;
+          background: #743e38;
+        }
+      `}</style>
     </section>
   );
 }

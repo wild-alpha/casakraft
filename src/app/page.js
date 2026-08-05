@@ -7,7 +7,7 @@ import Services from "./Componenets/Services";
 import WhatWeDo from "./Componenets/WhatWeDo";
 import Areas from "./Componenets/Areas";
 
-
+import BodySection from "./Componenets/BodySection";
 import GetInTouch from "./Componenets/GetinTouch";
 import Blogs from "./Componenets/Blogs";
 import OurAuthorities from "./Componenets/OurAuthorities";
@@ -31,6 +31,8 @@ export default function Home() {
       <AboutSection />
       {/* ✅ NEW SERVICES SECTION */}
       <Services />
+      {/* BODY SECTION */}
+<BodySection />
       <WhatWeDo />
       {/* AREAS */}
       <Areas />

@@ -62,21 +62,13 @@ const HeroSection = () => {
       <div className="relative z-20 flex h-full w-full items-end px-5 pb-12 sm:px-8 sm:pb-16 lg:px-[54px] lg:pb-[60px]">
         <div className="w-full max-w-[620px] text-left text-white">
           {/* MAIN HEADING */}
-          <h1 className="font-play text-[38px] font-normal leading-[1.12] tracking-[-0.02em] text-white sm:text-[44px] lg:text-[46px]">
-            <span className="block">
-              Luxury Interior Design
-            </span>
-
-            <span className="block">
-              Company in Dubai
-            </span>
+          <h1 className="font-play text-[30px] font-normal leading-[1.12] tracking-[-0.02em] text-white sm:text-[44px] lg:text-[46px]">
+       Interior Design Dubai with 8+ Years of Experience
           </h1>
 
           {/* DESCRIPTION */}
-          <p className="mt-3 max-w-[550px] font-play text-[16px] font-normal leading-[1.45] text-white/95 sm:text-[18px] lg:text-[19px]">
-            Creating sophisticated residential and commercial
-            interiors through thoughtful design, premium
-            craftsmanship and complete fit-out solutions.
+        <p className="mt-3 max-w-[550px] font-play text-[14px] font-normal leading-[1.5] text-white/90 sm:text-[15px] lg:text-[16px]">
+          Looking for expert Interior Design Dubai services? We design beautiful residential and commercial interiors, including villas, apartments, offices, retail stores, and restaurants. Visit our Sheikh Zayed Road showroom for a free consultation.
           </p>
 
           {/* CTA BUTTONS */}

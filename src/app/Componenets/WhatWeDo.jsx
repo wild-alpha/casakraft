@@ -12,27 +12,15 @@ const WhatWeDo = () => {
           <div className="w-full">
             {/* HEADING */}
             <h2 className="font-play text-[25px] font-semibold leading-[1.2] tracking-[0.01em] text-[#fffaf7] drop-shadow-[0_1px_1px_rgba(202,161,147,0.65)] sm:text-[29px] lg:text-[30px]">
-              Luxury Interior Design Company
+           Why Homeowners Choose Casa Kraft Interiors?
             </h2>
 
             {/* DESCRIPTION */}
-            <div className="mt-6 max-w-[510px] space-y-4 font-play text-[16px] font-normal leading-[1.3] text-white/95 sm:text-[17px] lg:text-[18px]">
+            <div className="mx-auto mt-7 max-w-[1000px] font-play text-[13px] font-normal leading-[1.55] text-white/95 sm:text-[15px] lg:text-[16px]">
+          
               <p>
-                Creating sophisticated residential and commercial interiors
-                through thoughtful design, premium craftsmanship and complete
-                fit-out solutions.
-              </p>
+             At Casa Kraft, all interior design and renovation services are offered under one roof. This ensures that you have one team that will see your project from the consultation all the way to its completion. Unlike having multiple contractors and designers for each service, here you have only one team member responsible for all the steps in the renovation process. The services we offer include 3D designing, space planning, material sourcing, in-house joinery, fit-out, and project management. Through our experience with Dubai Municipality and DCD approvals, and delivery of projects on Nakheel and Emaar properties, we know what it takes to deliver successfully renovated spaces in Dubai. All projects start with a free consultation and site visit.
 
-              <p>
-                Creating sophisticated residential and commercial interiors
-                through thoughtful design, premium craftsmanship and complete
-                fit-out solutions.
-              </p>
-
-              <p>
-                Creating sophisticated residential and commercial interiors
-                through thoughtful design, premium craftsmanship and complete
-                fit-out solutions.
               </p>
             </div>
 
@@ -51,7 +39,7 @@ const WhatWeDo = () => {
         {/* RIGHT IMAGE */}
         <div className="relative min-h-[340px] overflow-hidden sm:min-h-[430px]">
           <Image
-            src="/images/jbr-2.png"
+            src="/images/aptt3.png"
             alt="Luxury residential towers and waterfront in Dubai"
             fill
             priority

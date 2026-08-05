@@ -8,7 +8,7 @@ const services = [
       "/images/fully renovated luxury Dubai villa interior.png",
     href: "/villa-interior-design-dubai",
     description:
-      "Bespoke villa interiors in Dubai designed around refined living, functionality and timeless architectural character.",
+      "Full interior concepts for private villa majlis and family living layouts, kitchen and bedroom design, and furniture selection sized for villa-scale rooms rather than apartment-scale ones.",
   },
   {
     title: "Apartment Interior Design",
@@ -16,21 +16,21 @@ const services = [
       "/images/apartment living room Atlantis The Royal Residences Dubai.png",
     href: "/apartment-interior-design-dubai",
     description:
-      "Elegant apartment interiors that maximise space, comfort and visual balance while reflecting your personal lifestyle.",
+      "Space planning and furnishing for apartments, focused on making a fixed floor plan work harder; storage, layout, and light are usually the starting point.",
   },
   {
     title: "Office Interior Design",
     image: "/images/CEO-office-interior-renovations.png",
     href: "/office-interior-design-dubai",
     description:
-      "Professional office interiors created to improve productivity, strengthen brand identity and support modern work culture.",
+      "Office interior setups based on open floor plans, meeting rooms, and reception areas with the fit-out services. The cabling, power, and sound insulation are planned.",
   },
   {
     title: "Retail Interior Design",
     image: "/images/Retail interior design DUbai.png",
     href: "/retail-interior-design-dubai",
     description:
-      "Distinctive retail environments that attract customers, enhance product presentation and create memorable brand experiences.",
+      "Retail interiors in Dubai are built according to the footfall and merchandising, not just how they look in pictures. Shelving, lighting, and layouts are planned.",
   },
   {
     title: "Custom Furniture & Joinery",
@@ -38,7 +38,7 @@ const services = [
       "/images/custom-furniture-and-joinery-dubai.png",
     href: "/custom-furniture-joinery-dubai",
     description:
-      "Tailor-made furniture and joinery crafted with premium materials, precise detailing and seamless integration.",
+      "Joinery work is carried out in-house for wardrobes, kitchen cabinets, and bespoke furniture that is made to size in accordance with the measurements of the room.",
   },
   {
     title: "Penthouse Interior Design",
@@ -46,21 +46,21 @@ const services = [
       "/images/penthouse living room Atlantis The Royal Dubai.png",
     href: "/penthouse-interior-design-dubai",
     description:
-      "Luxury penthouse interiors combining panoramic views, refined materials and sophisticated contemporary design.",
+      "Panoramic-view penthouse interiors for clients who want a higher level of luxury. Casa Kraft provides luxury penthouse interiors while also handling the complete renovation",
   },
   {
     title: "Restaurant Interior Design",
     image: "/images/restaurant interior design.png",
     href: "/restaurant-interior-design-dubai",
     description:
-      "Atmospheric restaurant interiors designed to elevate the dining experience and express a distinctive hospitality concept.",
+      "For Restaurants, Casa Kraft covers all the spaces, including dining room, bar, and back-of-house flow, with material and lighting according to the F&B licensing and ventilation requirements.",
   },
   {
     title: "Cafe Interior Design",
     image: "/images/cafe interior in downtown dubai.png",
     href: "/cafe-interior-design-dubai",
     description:
-      "Expert café interior design in Dubai, blending visual identity, guest comfort and practical operational planning.",
+      "Café interiors are sized for smaller footprints, seating layout, counter positioning, and finishes chosen for daily wear as much as first impressions. Counter workflow and queue positioning are planned.",
   },
 ];
 
@@ -80,16 +80,14 @@ const Services = () => {
       {/* SECTION HEADER */}
       <div className="relative z-10 mx-auto w-full max-w-[1150px] px-5 text-center sm:px-8">
         <h2 className="font-play text-[26px] font-semibold leading-tight tracking-[0.01em] text-white drop-shadow-[0_1px_1px_rgba(202,161,147,0.65)] sm:text-[31px] lg:text-[34px]">
-          Interior Design Services We Offer
+          Interior Design Services in Dubai
         </h2>
 
         <p className="mx-auto mt-7 max-w-[940px] font-play text-[13px] font-normal leading-[1.55] text-white/95 sm:text-[15px] lg:text-[16px]">
           Creating sophisticated residential and commercial
           interiors through thoughtful design, premium
-          craftsmanship and complete fit-out solutions. Creating
-          sophisticated residential and commercial interiors
-          through thoughtful design, premium craftsmanship and
-          complete fit-out solutions.
+          craftsmanship and complete fit-out solutions. Casa Kraft's interior design team covers concept development, space planning, 3D visualization, and full furnishing, matched to the property type and how the space is actually used.
+
         </p>
       </div>
 

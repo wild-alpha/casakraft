@@ -5,30 +5,49 @@ import { ArrowRight, Minus, Plus } from "lucide-react";
 
 const faqs = [
   {
-    question: "What services do you provide?",
+    question: "What services does Casa Kraft provide in Dubai?",
     answer:
-      "We provide complete interior design, renovation, fit-out, painting, ceiling, flooring and custom furniture solutions.",
+      "Casa Kraft provides interior design and renovation as one service: space planning, 3D concepts, and furniture selection, plus fit-out, structural and MEP work, painting, ceilings, and flooring.",
   },
   {
-    question: "Do you handle approvals in Dubai?",
+    question: "Who is the best interior design company in Dubai?",
     answer:
-      "Yes, we assist with municipality approvals and permits across Dubai, including Dubai Municipality, Nakheel, Emaar, Trakhees and DDA.",
+      "There is no single absolute best interior design company, but a company that handles both interior design and renovation, has clear pricing, and has experience in getting approvals by Dubai Municipality and Dubai Civil Defence. Casa Kraft covers all three and has a showroom located on Sheikh Zayed Service Road, and does projects in Palm Jumeirah, Downtown Dubai, Business Bay, and Dubai at large.",
   },
   {
-    question: "How long does a project take?",
+    question: "What's the difference between interior design and renovation?",
     answer:
-      "Most apartment renovations take 4 to 8 weeks. Full villa renovations generally take 8 to 16 weeks, depending on the property size and scope of work.",
+      "Interior design consists of concepts, space planning, 3D rendering, and furniture – the look and layout of a space. Renovation involves the actual physical work – structure, MEP services (electrical, plumbing, air conditioning), flooring, and fit-out. Most people living in Dubai need both these services, and Casa Kraft provides them both together.",
   },
   {
-    question: "Do you offer custom design solutions?",
+    question: "Does Casa Kraft handle interior design and renovation as one project?",
     answer:
-      "Yes, every project is tailored to the client's requirements, property and budget. We create bespoke solutions for villas, apartments, penthouses, offices and commercial spaces.",
+      "Yes. Design and renovation sit under one roof — the same team carries a project from initial concept through 3D visualization, approvals, fit-out, and handover. This avoids the handoff gap between a design studio and a separate construction contractor, which is usually where timelines and budgets slip on split projects.",
   },
   {
-    question: "How much does villa renovation cost in Dubai?",
+    question: "Do you handle government approvals in Dubai?",
     answer:
-      "Villa renovation costs depend on the project scope, property size, selected materials and level of customisation. We provide a detailed quotation after reviewing the requirements.",
+      "Yes. Renovation and fit-out work in Dubai typically needs Dubai Municipality approval, and Dubai Civil Defence sign-off for certain works. Casa Kraft manages this as part of the project rather than leaving it to the homeowner. Approval timelines vary by building and scope, and get confirmed during the initial consultation.",
   },
+
+  {
+    question: "How long does an interior design or renovation project take in Dubai?",
+    answer:
+      "Timelines depend on scope: a single-room refresh moves much faster than a full villa renovation involving structural or MEP work. Casa Kraft sets a confirmed timeline during the initial consultation, once the property and scope of work are assessed — so there's a fixed schedule before work begins rather than an open-ended estimate.",
+  },
+
+  {
+    question: "How much does interior design or renovation cost in Dubai?",
+    answer:
+      "Cost depends on property size, scope of work, and finish level — a design-only consultation costs less than a full villa renovation with structural work and premium materials. Casa Kraft provides a project-specific estimate after the initial consultation and site assessment, rather than a flat rate that doesn't reflect the actual property.",
+  },
+
+ {
+    question: "Can I get a free consultation?",
+    answer:
+      "Yes. Casa Kraft offers a free initial consultation by phone, WhatsApp, or in person at the Sheikh Zayed Service Road showroom, to discuss the property, scope, and rough budget before any commitment. Reach out on WhatsApp at +971 58 602 3677, or call +971 4 420 8855, to book one."
+  },
+
 ];
 
 const faqSchema = {

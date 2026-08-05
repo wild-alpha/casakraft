@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useMemo } from "react";import Image from "next/image";
-import { motion } from "framer-motion";
 import Link from "next/link";
 
 
@@ -26,33 +25,6 @@ const Container = ({ className = "", children }) => (
   </div>
 );
 
-// =========================
-// ANIMATION VARIANTS
-// =========================
-const containerVariants = {
-  hidden: {},
-  show: {
-    transition: {
-      staggerChildren: 0.12,
-    },
-  },
-};
-
-const itemVariants = {
-  hidden: {
-    opacity: 0,
-    y: 60,
-  },
-  show: {
-    opacity: 1,
-    y: 0,
-    transition: {
-      duration: 0.7,
-      ease: "easeOut",
-    },
-  },
-};
-
 
 // =========================
 // MAIN COMPONENT
@@ -68,72 +40,54 @@ export default function BodySection() {
   year: "01",
   date: "Step",
   icon: <FiUser className="text-lg" />,
-  title: "Inquiry",
-  desc: (
-    <>
-      Whether you're planning a{" "}
-      <Link
-        href="https://casakraftinteriors.ae/villa-interior-design-dubai"
-        className="text-[#4eb5a9] hover:underline"
-      >
-        villa interior design
-      </Link>{" "}
-      or an <Link
-        href="https://casakraftinteriors.ae/apartment-interior-design-dubai"
-        className="text-[#4eb5a9] hover:underline"
-      >
-        apartment interior design
-      </Link>{" "} in Dubai, just share your vision with us.
-      Our team listens and understands the lifestyle, preferences, goals, and
-      budget of our clients.
-    </>
-  ),
+  title: "Initial Consultation",
+   desc: "Every project starts with a consultation to understand your lifestyle, preferences, design ideas, functional requirements, timeline, and budget. ",
 },
 
       {
         year: "02",
         date: "Step",
         icon: <FiCalendar className="text-lg" />,
-        title: "Free Site Visit",
+        title: "Site Visit & Space Assessment",
         desc:
-          "Our interior designers in Dubai visit your property to provide a detailed consultation, take accurate measurements, and assess the best design solutions for your space.",
+          "Our designers visit your location to evaluate the existing layout, take accurate measurements, identify structural considerations, and other important things before starting the design work.",
       },
 
       {
         year: "03",
         date: "Step",
         icon: <FiShield className="text-lg" />,
-        title: "Free 3D Design",
+        title: "3D Design & Material Selection",
         desc:
-          "We bring life to your space before even a single wall is touched. Our team of Designers create 3D model designs of your space according to your taste. We Give you super realistic preview of your future home interior design in Dubai",
+          "Our team develops a personalized interior concept and converts your vision into realistic 3D visualizations. We also help you select flooring, lighting, furniture, fabrics, cabinetry, colors, and other finishes to create a cohesive and functional interior.",
       },
 
       {
         year: "04",
         date: "Step",
         icon: <FiDollarSign className="text-lg" />,
-        title: "Quotation",
+        title: "Approvals & Project Planning",
         desc:
-          "You will receive a fully transparent quotation which contains the details of materials, timelines and the scope of the project. No hidden costs, just honest pricing of your luxury interior design services and renovation services in Dubai.",
+          "We also manage Dubai Municipality, Dubai Civil Defence (DCD), developer, and community approvals to ensure smooth coordination throughout the project.",
           
       },
+
 
       {
         year: "05",
         date: "Step",
-        icon: <FiShield className="text-lg" />,
-        title: "NOC & Approvals",
+        icon: <FiGift className="text-lg" />,
+        title: "Interior Fit-Out & Project Execution",
         desc:
-          "We also manage all the important approvals and NOC documentation across Dubai, including Municipality, Emaar, Nakheel, and Trakhees. So, our clients don't need to be worried about any paper work.",
+          "We have an in-house team to manage civil works, MEP services, custom joinery, flooring, painting, ceiling works, lighting installation, furniture placement, and final finishing.",
       },
-
-      {
+       {
         year: "06",
         date: "Step",
         icon: <FiGift className="text-lg" />,
-        title: "Execution",
+        title: "Final Styling & Project Handover",
         desc:
-          "At the final step, our team works according to your design with precision and attention to details. We always deliver spaces on time and to the highest standards of residential interior design in Dubai.",
+          "Before the space is handed over, we ensure that every detail is well inspected, professionally cleaned, and styled according to your choice and meets your expectations.",
       },
     ],
     []
@@ -142,12 +96,13 @@ export default function BodySection() {
   // =========================
   // STATS
   // =========================
- const stats = useMemo(
+const stats = useMemo(
   () => [
-    { value: "8+", label: "Trusted Years" },
-    { value: "100+", label: "Employees" },
+    { value: "DCD & DM", label: "Approved Contractors" },
+    { value: "8+", label: "Years of Experience" },
     { value: "200+", label: "Residential Projects" },
     { value: "50+", label: "Commercial Fit-Outs" },
+    
   ],
   []
 );
@@ -158,8 +113,7 @@ export default function BodySection() {
       {/* =========================
           PROCESS SECTION
       ========================== */}
-      <Section className="relative bg-black py-14 overflow-hidden">
-
+<Section className="relative bg-black py-8 md:py-10 overflow-hidden">
         {/* Background */}
         <div className="absolute inset-0 opacity-10">
           <Image
@@ -173,100 +127,79 @@ export default function BodySection() {
         <Container className="relative z-10">
 
           {/* Heading */}
-          <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7 }}
-            viewport={{ once: true }}
-            className="text-center mb-12"
-          >
-            <p className="text-[#4eb5a9] uppercase tracking-[4px] text-sm mb-3">
+<div className="text-center mb-8">
+                  <p className="text-[#743e38] uppercase tracking-[4px] text-sm mb-3">
               How We Work
             </p>
 
             <h2 className="text-3xl md:text-4xl font-semibold text-white">
-              Our Interior Design Process
+              Our Interior Design Dubai Process
             </h2>
 
-            <p className="text-white/60 max-w-2xl mx-auto mt-4 text-sm md:text-base">
+<p className="text-white/60 max-w-2xl mx-auto mt-3 text-sm leading-6">
               At Casa Kraft Interior design & Renovation, we believe that every project begins with a clear and transparent process. We have aligned our work process in such a way that it ends up bringing a perfect, refined and liveable space.
 
             </p>
-          </motion.div>
+          </div>
 
-          {/* PROCESS GRID */}
-          <motion.div
-            variants={containerVariants}
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true, amount: 0.2 }}
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"
-          >
-            {promiseItems.map((item, index) => (
-              <motion.div
-                key={index}
-                variants={itemVariants}
-                whileHover={{
-                  y: -8,
-                  scale: 1.02,
-                }}
-                transition={{ duration: 0.3 }}
-                className="
-                  group
-                  relative
-                  bg-[#111]
-                  border
-                  border-white/10
-                  hover:border-[#4eb5a9]/40
-                  p-5
-                  min-h-[170px]
-                  flex
-                  items-center
-                  overflow-hidden
-                  transition-all
-                  duration-500
-                "
-              >
-                {/* Glow */}
-                <div className="absolute inset-0 bg-gradient-to-r from-[#4eb5a9]/10 to-transparent opacity-0 group-hover:opacity-100 transition duration-500" />
+       {/* PROCESS GRID */}
+<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+    {promiseItems.map((item, index) => (
+    <div
+      key={index}
+     className="
+  group
+  relative
+  bg-[#111]
+  border
+  border-white/10
+  hover:border-[#743e38]/40
+  p-4
+  min-h-[145px]
+  flex
+  items-center
+  overflow-hidden
+  transition-all
+  duration-500
+"
+    >
+      {/* Glow */}
+      <div className="absolute inset-0 bg-gradient-to-r from-[#743e38]/10 to-transparent opacity-0 group-hover:opacity-100 transition duration-500" />
 
-                <div className="relative z-10 flex gap-5">
+<div className="relative z-10 flex gap-4">
+          {/* STEP NUMBER */}
+        <div className="min-w-[60px] text-center">
+<h3 className="text-xl font-bold text-[#743e38]">
+              {item.year}
+          </h3>
 
-                  {/* STEP NUMBER */}
-                  <div className="min-w-[60px] text-center">
-                    <h3 className="text-2xl font-bold text-[#4eb5a9]">
-                      {item.year}
-                    </h3>
+          <div className="w-[1px] h-10 bg-white/20 mx-auto my-2" />
 
-                    <div className="w-[1px] h-10 bg-white/20 mx-auto my-2" />
+          <p className="text-[10px] uppercase tracking-[3px] text-white font-medium">
+            {item.date}
+          </p>
+        </div>
 
-                    <p className="text-[10px] uppercase tracking-[3px] text-white font-medium">
-                      {item.date}
-                    </p>
-                  </div>
+        {/* CONTENT */}
+        <div>
+          <div className="mb-3 text-[#743e38]">
+            {item.icon}
+          </div>
 
-                  {/* CONTENT */}
-                  <div>
-                    <div className="mb-3 text-[#4eb5a9]">
-                      {item.icon}
-                    </div>
+          <h3 className="text-base font-semibold text-white mb-1">
+            {item.title}
+          </h3>
 
-                    <h3 className="text-lg font-semibold text-white mb-2">
-                      {item.title}
-                    </h3>
-
-                    <p className="text-sm text-white/70 leading-relaxed">
-                      {item.desc}
-                    </p>
-                  </div>
-
-                </div>
-              </motion.div>
-            ))}
-          </motion.div>
-
-        </Container>
-      </Section>
+        <p className="text-[13px] text-white/70 leading-6">
+            {item.desc}
+          </p>
+        </div>
+      </div>
+    </div>
+  ))}
+</div>
+</Container>     
+ </Section>
 
       {/* =========================
           STATS SECTION
@@ -277,7 +210,7 @@ export default function BodySection() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
 
             {stats.map((s, i) => (
-              <motion.div
+           <div
                 key={i}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -289,7 +222,7 @@ export default function BodySection() {
 
                 <div className="relative z-10 py-6 border border-white/10 bg-[#111]">
 
-                 <p className="text-4xl font-semibold text-[#4eb5a9]">
+                 <p className="text-4xl font-semibold text-[#743e38]">
   {s.value}
 </p>
 
@@ -299,7 +232,7 @@ export default function BodySection() {
 
                 </div>
 
-              </motion.div>
+              </div>
             ))}
 
           </div>
@@ -308,5 +241,5 @@ export default function BodySection() {
       </Section>
 
     </main>
-  );
+      );
 }

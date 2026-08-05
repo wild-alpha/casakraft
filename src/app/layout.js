@@ -60,27 +60,49 @@ export default function RootLayout({ children }) {
           content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
         />
 
-        {/* ─── Schema 1: Organization / LocalBusiness (Global, single merged entity) ─── */}
+        {/* ─── Schema 1: Organization (Global) ─── */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "HomeAndConstructionBusiness",
+              "@type": "Organization",
               "@id": "https://casakraftinteriors.ae/#organization",
               name: "Casa Kraft Interiors",
-              image: "https://casakraftinteriors.ae/images/logo.svg",
               url: "https://casakraftinteriors.ae/",
-              description:
-                "Expert home renovation services in Dubai — residential renovations, landscape design & premium fit-out works. Trusted across the UAE.",
               logo: {
                 "@type": "ImageObject",
                 url: "https://casakraftinteriors.ae/images/logo.svg",
                 width: 600,
                 height: 60,
               },
-              telephone: "+971586023677",
-              email: "info@casakraftinteriors.ae",
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "Sheikh Zayed Road",
+                addressLocality: "Dubai",
+                addressCountry: "AE",
+              },
+              sameAs: [
+                "https://www.instagram.com/casakraftinteriors.ae/",
+                "https://share.google/K8jqiMFPrOSQ3Heaq",
+              ],
+            }),
+          }}
+        />
+
+        {/* ─── Schema 2: LocalBusiness (Global) ─── */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "LocalBusiness",
+              "@id": "https://casakraftinteriors.ae/#localbusiness",
+              name: "Casa Kraft Interiors",
+              image: "https://casakraftinteriors.ae/images/logo.svg",
+              url: "https://casakraftinteriors.ae/",
+              description:
+                "Expert home renovation services in Dubai — residential renovations, landscape design & premium fit-out works. Trusted across the UAE.",
               aggregateRating: {
                 "@type": "AggregateRating",
                 ratingValue: "5.0",
@@ -90,45 +112,21 @@ export default function RootLayout({ children }) {
               },
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "The Curve Building, Showroom G11, Sheikh Zayed Service Road",
+                streetAddress: "Sheikh Zayed Road",
                 addressLocality: "Dubai",
                 addressCountry: "AE",
               },
-              priceRange: "$$",
+              priceRange: "AED",
               openingHours: "Mo-Sa 09:00-18:00",
               sameAs: [
                 "https://www.instagram.com/casakraftinteriors.ae/",
-                "https://www.linkedin.com/company/110286081/",
-                "https://www.pinterest.com/casakraftinteriors/",
                 "https://share.google/K8jqiMFPrOSQ3Heaq",
               ],
             }),
           }}
         />
 
-        {/* ─── Schema 2: WebSite + SearchAction (Global, linked to the org entity) ─── */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "WebSite",
-              "@id": "https://casakraftinteriors.ae/#website",
-              url: "https://casakraftinteriors.ae/",
-              name: "Casa Kraft Interiors",
-              publisher: {
-                "@id": "https://casakraftinteriors.ae/#organization",
-              },
-              potentialAction: {
-                "@type": "SearchAction",
-                target: "https://casakraftinteriors.ae/search?q={search_term_string}",
-                "query-input": "required name=search_term_string",
-              },
-            }),
-          }}
-        />
-
-        {/* ─── Schema 4: SiteNavigation ItemList (Global) ─── */}
+        {/* ─── Schema 3: SiteNavigation ItemList (Global) ─── */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -182,6 +180,8 @@ export default function RootLayout({ children }) {
             }),
           }}
         />
+
+      
       </head>
       <body>{children}</body>
     </html>

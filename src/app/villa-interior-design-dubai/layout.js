@@ -1,9 +1,9 @@
 import '../globals.css';
 
 export const metadata = {
-  title: "Villa Interior Design in Dubai - Casa Kraft Interiors",
+  title: "Villa Interior Design in Dubai | Casa Kraft",
   description:
-    "Looking for expert villa interior designers in Dubai? Casa Kraft creates bespoke villa interiors, fit-outs, renovations, and custom furnitures. Visit Now",
+    "Luxury villa interior design in Dubai by Casa Kraft Interiors. Custom interiors, bespoke joinery & turnkey fit-outs. Call us now!",
   keywords: [
     "villa interior design Dubai",
     "luxury villa design Dubai",
@@ -13,6 +13,7 @@ export const metadata = {
     "Casa Kraft Interior design and renovation",
   ],
   authors: [{ name: "Casa Kraft Interior design and renovation" }],
+  publisher: "Casa Kraft",
   metadataBase: new URL("https://casakraftinteriors.ae"),
   alternates: {
     canonical: "/villa-interior-design-dubai",
@@ -20,7 +21,7 @@ export const metadata = {
 
   // ✅ OG Tags — page-specific
   openGraph: {
-    title: "Villa Interior Design in Dubai - Casa Kraft Interiors",
+    title: "Villa Interior Design in Dubai | Casa Kraft",
     description:
       "Looking for expert villa interior designers in Dubai? Casa Kraft creates bespoke villa interiors, fit-outs, renovations, and custom furniture in Dubai.",
     url: "https://casakraftinteriors.ae/villa-interior-design-dubai",
@@ -40,7 +41,7 @@ export const metadata = {
   // ✅ Twitter Card
   twitter: {
     card: "summary_large_image",
-    title: "Villa Interior Design in Dubai - Casa Kraft Interiors",
+    title: "Villa Interior Design in Dubai | Casa Kraft",
     description:
       "Looking for expert villa interior designers in Dubai? Casa Kraft creates bespoke villa interiors, fit-outs, renovations, and custom furniture in Dubai.",
     images: ["https://casakraftinteriors.ae/images/og-image.jpg"],
@@ -133,7 +134,7 @@ export default function RootLayout({ children }) {
           }}
         />
 
-        {/* ✅ Breadcrumb Schema — Correct path */}
+        {/* ✅ Breadcrumb Schema */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

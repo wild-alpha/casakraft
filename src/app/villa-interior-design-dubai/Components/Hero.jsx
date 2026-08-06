@@ -34,7 +34,7 @@ const Hero = () => {
         name: `${formData.firstName} ${formData.lastName}`.trim(),
         email: formData.email,
         phone: formData.phone,
-        subject: "Kitchen Renovation Dubai Enquiry",
+        subject: "Penthouse Interior Design Palm Jumeirah Enquiry",
         message: formData.description,
       };
 
@@ -70,43 +70,46 @@ const Hero = () => {
   };
 
   return (
-    <div className="relative w-full h-auto md:h-[500px] lg:h-[550px] overflow-hidden">
+    <div className="relative w-full h-auto md:h-[500px] lg:h-[550px] overflow-hidden bg-[#111111]">
       <Image
-        src="/images/mcv-7.png"
-        alt="Villa interior design and Renovation Dubai"
+        src="/images/villa.jpeg"
+        alt="Luxury Penthouse Interior Design in Palm Jumeirah Dubai"
         width={1920}
         height={1080}
         priority
         className="absolute inset-0 w-full h-full object-cover"
       />
 
-      <div className="absolute inset-0 bg-black/40" />
+      <div className="absolute inset-0 bg-black/60" />
 
       <div className="relative z-20 mt-10 flex flex-col lg:flex-row items-center justify-between w-full h-full px-4 md:px-10 lg:px-20 py-10 gap-8">
-        <div className="text-white/80 max-w-xl">
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-semibold leading-tight">
+        <div className="text-[#F3F1EC] max-w-xl">
+          <h1 className="font-play text-[38px] font-normal leading-[1.12] tracking-[-0.02em] text-white sm:text-[44px] lg:text-[46px]">
             Villa Interior Design Dubai
           </h1>
 
-          <p className="text-xs md:text-sm font-play mt-4 mb-6 opacity-90">
-          Luxury Villa Interior Design Company – Casa Kraft Interiors & Renovations. Casa Kraft Interiors creates bespoke luxury villa interiors, fit-outs, renovations, and custom furniture solutions across the UAE
+          <p className="mt-3 max-w-[550px] font-play text-[16px] font-normal leading-[1.45] text-white/95 sm:text-[18px] lg:text-[19px]">
+           Luxury Villa Interior Design Company – Casa Kraft Interiors & Renovations. Casa Kraft Interiors creates bespoke luxury villa interiors, fit-outs, renovations, and custom furniture solutions across the UAE
           </p>
-
-          <Link
-            href="/contact-us"
-            className="inline-flex items-center gap-2 bg-[#193c38] text-white px-5 py-3 text-xs md:text-sm font-semibold uppercase rounded-full hover:bg-white hover:text-black transition"
-          >
-            Request a Call Back →
-          </Link>
+          <div className="mt-9 flex flex-wrap items-center gap-5">
+            <Link
+              href="/contact-us"
+              className="inline-flex min-h-[41px] min-w-[215px] items-center justify-center border-2 border-white bg-transparent px-5 py-1.5 font-play text-[17px] font-normal text-white transition-all duration-300 hover:bg-white hover:text-black sm:text-[18px]"
+            >
+              Book Free Consultation →
+            </Link>
+          </div>
         </div>
 
         <form
           onSubmit={handleSubmit}
-          className="w-full max-w-sm mt-10 bg-white shadow-2xl p-4 md:p-10"
+          className="w-full max-w-sm mt-10 bg-[#181818]/95 backdrop-blur-lg border border-[#4e2825] shadow-2xl p-4 md:p-10 rounded-sm"
         >
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             <div>
-              <label className="text-[10px] font-medium">First Name</label>
+              <label className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
+                First Name
+              </label>
 
               <input
                 type="text"
@@ -115,12 +118,14 @@ const Hero = () => {
                 onChange={handleChange}
                 required
                 placeholder="First Name"
-                className="w-full mt-1 p-2 text-xs bg-gray-100 rounded-md outline-none border border-transparent focus:border-[#1f4a45]"
+                className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#4e2825] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
               />
             </div>
 
             <div>
-              <label className="text-[10px] font-medium">Last Name</label>
+              <label className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
+                Last Name
+              </label>
 
               <input
                 type="text"
@@ -128,12 +133,14 @@ const Hero = () => {
                 value={formData.lastName}
                 onChange={handleChange}
                 placeholder="Last Name"
-                className="w-full mt-1 p-2 text-xs bg-gray-100 rounded-md outline-none border border-transparent focus:border-[#1f4a45]"
+                className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#4e2825] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
               />
             </div>
 
             <div>
-              <label className="text-[10px] font-medium">Email</label>
+              <label className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
+                Email
+              </label>
 
               <input
                 type="email"
@@ -142,12 +149,14 @@ const Hero = () => {
                 onChange={handleChange}
                 required
                 placeholder="Email"
-                className="w-full mt-1 p-2 text-xs bg-gray-100 rounded-md outline-none border border-transparent focus:border-[#1f4a45]"
+                className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#4e2825] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
               />
             </div>
 
             <div>
-              <label className="text-[10px] font-medium">Phone</label>
+              <label className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
+                Phone
+              </label>
 
               <input
                 type="text"
@@ -156,38 +165,41 @@ const Hero = () => {
                 onChange={handleChange}
                 required
                 placeholder="Phone"
-                className="w-full mt-1 p-2 text-xs bg-gray-100 rounded-md outline-none border border-transparent focus:border-[#1f4a45]"
+                className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#4e2825] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
               />
             </div>
           </div>
 
           <div className="mt-3">
-            <label className="text-[10px] font-medium">Description</label>
+            <label className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
+              Description
+            </label>
 
             <textarea
               name="description"
               value={formData.description}
               onChange={handleChange}
               rows={3}
-              placeholder="Write your message..."
-              className="w-full mt-1 p-2 text-xs bg-gray-100 rounded-md outline-none border border-transparent focus:border-[#1f4a45]"
+              placeholder="Tell us about your penthouse project..."
+              className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#4e2825] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
             />
           </div>
 
+          {/* OUTLINED MAROON BUTTON (HOVER PAR MAROON FILL) */}
           <button
             type="submit"
             disabled={loading}
-            className="w-full mt-4 bg-[#1f4a45] hover:bg-[#275f58] text-white py-3 rounded-md font-semibold text-sm transition disabled:opacity-70"
+            className="w-full mt-4 bg-transparent hover:bg-[#4e2825] text-white border-2 border-[#4e2825] hover:border-[#743e38] py-3 rounded-sm font-semibold text-xs uppercase tracking-widest transition duration-300 disabled:opacity-70 cursor-pointer"
           >
             {loading ? "Sending..." : "Get Started"}
           </button>
 
           {status && (
             <p
-              className={`mt-4 text-center text-sm ${
+              className={`mt-4 text-center text-xs ${
                 status.includes("success")
-                  ? "text-green-600"
-                  : "text-red-600"
+                  ? "text-[#743e38]"
+                  : "text-red-400"
               }`}
             >
               {status}

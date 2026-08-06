@@ -1,42 +1,54 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 
 const DesignV = () => {
   return (
-    <div className="w-screen ml-[calc(50%-50vw)] bg-black/80 py-10">
+    <div className="w-screen ml-[calc(50%-50vw)] bg-[#111111] py-16 border-y border-[#4e2825]/40 font-play">
       <div className="max-w-4xl mx-auto px-4 text-center">
-        <h2 className="text-2xl md:text-3xl font-semibold text-white uppercase mb-2">
-          Get In Touch With Casa Kraft
+        {/* Top Sub-label */}
+        <p className="text-[11px] uppercase tracking-[2px] text-[#4e2825] font-medium mb-3">
+          GET IN TOUCH
+        </p>
+
+        {/* Main Serif Heading */}
+        <h2 className="text-[32px] sm:text-[38px] md:text-[44px] font-normal text-white mb-4 leading-[1.12] tracking-[-0.02em]">
+          Get In Touch With <span className="font-normal text-white">Casa Kraft</span>
         </h2>
 
-        <p className="text-white/80 text-sm md:text-base mb-8">
+        {/* Sub-text */}
+        <p className="text-[#CFCFCF] text-xs sm:text-[16px] mb-10 font-normal max-w-xl mx-auto leading-[1.45]">
           Villa Interior Design & Renovation Company in Dubai
         </p>
 
-        <div className="flex flex-col sm:flex-row justify-center gap-4">
-          <a
+        {/* Action Buttons */}
+        <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
+          {/* Main Outlined Maroon Button (Hover par solid fill) */}
+          <Link
             href="/gallery"
-            className="bg-[#1f5a53] hover:bg-[#276d64] text-white px-6 py-3 text-base transition min-w-[220px]"
+            className="w-full sm:w-auto bg-transparent hover:bg-[#4e2825] text-white border-2 border-[#4e2825] hover:border-[#743e38] px-8 py-3.5 text-xs uppercase tracking-widest font-semibold rounded-sm text-center min-w-[190px] transition duration-300"
           >
             See Our Projects
-          </a>
+          </Link>
 
+          {/* Secondary Dark Neutral Button */}
           <a
             href="https://wa.me/971586023677"
             target="_blank"
             rel="noopener noreferrer"
-            className="border border-[#4eb5a9] text-white hover:bg-[#4eb5a9] hover:text-black px-6 py-3 text-base transition min-w-[220px]"
+            className="w-full sm:w-auto bg-[#1C1C1C] text-[#F3F1EC] border border-[#3A3A3A] hover:border-[#743e38] hover:text-white px-8 py-3.5 text-xs uppercase tracking-widest font-semibold rounded-sm text-center min-w-[190px] transition duration-300"
           >
             WhatsApp Us
           </a>
 
-          <a
+          {/* White Border Outline Button */}
+          <Link
             href="/contact-us"
-            className="bg-white text-black hover:bg-gray-200 px-6 py-3 text-base transition min-w-[220px]"
+            className="w-full sm:w-auto border-2 border-white text-white bg-transparent hover:bg-white hover:text-black px-8 py-3.5 text-xs uppercase tracking-widest font-semibold rounded-sm text-center min-w-[190px] transition duration-300"
           >
             Request Quote
-          </a>
+          </Link>
         </div>
       </div>
     </div>

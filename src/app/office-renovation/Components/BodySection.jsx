@@ -50,7 +50,7 @@ export default function BodySection() {
               </h1>
 
               <p className="mt-4 text-[15px] leading-7 text-[#6a6a6a] max-w-[680px] mx-auto lg:mx-0">
-                WE DO Interior Design &amp; Fit-Out provides expert Apartment Renovation
+                Casa Kraft Interior Design &amp; Renovation provides expert Apartment Renovation
                 Services in Dubai, including AC upgrades, electrical and plumbing work,
                 carpentry, tiling, and flooring — all tailored to transform your living
                 space with quality and care.
@@ -154,7 +154,7 @@ export default function BodySection() {
               <p>
                 At{" "}
                 <span className="font-semibold text-black">
-                  WE DO Interior Design &amp; Fit-Out
+                 Casa Kraft Interior Design &amp; Renovation
                 </span>
                 , we focus on delivering premium apartment renovation results that match
                 your expectations — with a practical scope, clean workmanship, and clear
@@ -195,8 +195,8 @@ export default function BodySection() {
 
               <p className="mt-8 text-[15px] leading-7" style={{ color: MUTED }}>
                 Don&apos;t settle for anything less than the best when it comes to
-                renovating your apartment in Dubai. Trust WE DO Interior Design &amp;
-                Fit-Out to bring your vision to life and transform your space into a
+                renovating your apartment in Dubai. Trust Casa Kraft Interior Design &amp;
+                Renovaiton to bring your vision to life and transform your space into a
                 place you&apos;ll love to call home.
               </p>
 

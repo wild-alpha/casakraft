@@ -52,7 +52,7 @@ const DesignProjects = () => {
                   INTERIOR DESIGN
                 </h2>
                 <p className="text-[8px] sm:text-[12px] leading-relaxed text-gray-300 font-play overflow-hidden max-h-30 md:max-h-none transition-all duration-300 ease-in-out">
-                  WE DO Interior Design & Fit-Out specializes in residential interior design Dubai. As a trusted interior design company in Dubai, our expert residential interior designers deliver bespoke solutions for villa designs, modern apartments, and penthouse interiors. Whether you're renovating or building from scratch, WE DO transform your vision into elegant, functional spaces.
+                  Casa Kraft Interior Design & Renovation specializes in residential interior design Dubai. As a trusted interior design company in Dubai, our expert residential interior designers deliver bespoke solutions for villa designs, modern apartments, and penthouse interiors. Whether you're renovating or building from scratch, Casa Kraft transform your vision into elegant, functional spaces.
                 </p>
               </div>
             </div>
@@ -82,7 +82,7 @@ const DesignProjects = () => {
                   INTERIOR DESIGN
                 </h2>
                 <p className="text-[8px] sm:text-[12px] leading-relaxed text-gray-300 font-play overflow-hidden max-h-30 md:max-h-none transition-all duration-300 ease-in-out">
-                 WE DO Interior Design & Fit-Out is a leading commercial interior design company in Dubai, delivering tailored solutions for offices, retail stores, showrooms, cafes, and restaurants. Our commercial interior design services in Dubai blend functionality with aesthetics—ensuring each space supports business growth while reflecting your brand. From concept to execution, WE DO transforms commercial spaces into impactful, professional environments.
+                 Casa Kraft Interior Design & Renovation is a leading commercial interior design company in Dubai, delivering tailored solutions for offices, retail stores, showrooms, cafes, and restaurants. Our commercial interior design services in Dubai blend functionality with aesthetics—ensuring each space supports business growth while reflecting your brand. From concept to execution, Casa Kraft transforms commercial spaces into impactful, professional environments.
                 </p>
               </div>
             </div>

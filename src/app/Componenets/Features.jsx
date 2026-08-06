@@ -8,7 +8,7 @@ const cardData = [
   {
     title: "VILLA INTERIOR DESIGN",
     img: "/images/serv1.webp",
-    desc: "Luxury villa interior design in Dubai tailored to your lifestyle by experts at WE DO interior design and fitout.",
+    desc: "Luxury villa interior design in Dubai tailored to your lifestyle by experts at Casa Kraft interior design and Renovation.",
     link: "/villa-interior-design-dubai",
   },
   {
@@ -44,13 +44,13 @@ const cardData = [
   {
     title: "CAFE INTERIOR DESIGN",
     img: "/images/serv6.webp",
-    desc: "Expert in café interior design in Dubai, WE DO ranks among the top cafe interior designers in the UAE, blending style, comfort, and brand identity.",
+    desc: "Expert in café interior design in Dubai, Casa Kraft ranks among the top cafe interior designers in the UAE, blending style, comfort, and brand identity.",
     link: "/cafe-interior-design-dubai",
   },
   {
     title: "CLINICS INTERIOR DESIGN",
     img: "/images/serv7.webp",
-    desc: "WE DO offers clinic interior design in Dubai that is both stylish & functional, creating healing spaces with comfort and  hygiene.",
+    desc: "Casa Kraft offers clinic interior design in Dubai that is both stylish & functional, creating healing spaces with comfort and  hygiene.",
     link: "/clinic-interior-design-dubai",
   },
   {

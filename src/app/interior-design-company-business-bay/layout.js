@@ -1,7 +1,7 @@
 import '../globals.css';
 
 export const metadata = {
-  title: "Best Interior Design Company in Business Bay, Dubai - WE DO interiors",
+  title: "Best Interior Design Company in Business Bay, Dubai - Casa Kraft interiors",
   description:
     "Luxury interior design company in Business Bay delivering office, apartment & turnkey fit-outs. Schedule your free consultation today.",
   keywords:[
@@ -18,9 +18,9 @@ export const metadata = {
   ],
   metadataBase: new URL('https://casakraftinteriors.ae/'),
   openGraph: {
-    title: 'Interior Design Projects Dubai | We Do Interior Design & Fit-Out',
+    title: 'Interior Design Projects Dubai | Casa Kraft Interiors',
     description:
-      'Explore luxury interior design and fit-out projects in Dubai by We Do Interior. Discover our residential, commercial, and hospitality portfolio.',
+      'Explore luxury interior design and fit-out projects in Dubai by Casa Kraft Interior. Discover our residential, commercial, and hospitality portfolio.',
     url: 'https://casakraftinteriors.ae/interior-design-company-business-bay',
     siteName: 'Casa kraft Interior Design & Renovation',
     images: [
@@ -35,9 +35,9 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Interior Design Projects Dubai | We Do Interior Design & Fit-Out',
+    title: 'Interior Design Projects Dubai | Casa Kraft Interior',
     description:
-      'Explore luxury interior design and fit-out projects in Dubai by We Do Interior. Discover our residential, commercial, and hospitality portfolio.',
+      'Explore luxury interior design and fit-out projects in Dubai by Casa Kraft Interior. Discover our residential, commercial, and hospitality portfolio.',
     images: ['/og-image.jpg'],
   },
   alternates: {
@@ -66,12 +66,12 @@ export default function RootLayout({ children }) {
                 "url": "https://casakraftinteriors.ae/logo-s-Black.png"
               },
               "sameAs": [
-                "https://www.instagram.com/we.do.uae",
-                "https://www.facebook.com/wedointerior"
+                "https://www.instagram.com/casakraftinteriors.ae",
+                "https://www.facebook.com/p/Casa-Kraft-61575617962028/"
               ],
               "contactPoint": {
                 "@type": "ContactPoint",
-                "telephone": "+971 058 807 5603",
+                "telephone": "+971 58 602 3677",
                 "contactType": "Customer Service",
                 "areaServed": "AE",
                 "availableLanguage": ["English", "Arabic"]
@@ -112,7 +112,7 @@ export default function RootLayout({ children }) {
               "name": "Casa kraft Interior Design & Renovation",
               "image": "https://casakraftinteriors.ae/og-image.jpg",
               "url": "https://casakraftinteriors.ae/interior-design-company-business-bay",
-              "telephone": "+971 058 807 5603",
+              "telephone": "+971 58 602 3677",
               "priceRange": "$$$",
               "address": {
                 "@type": "PostalAddress",

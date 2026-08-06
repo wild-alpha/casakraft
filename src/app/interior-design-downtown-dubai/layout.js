@@ -86,12 +86,12 @@ export default function RootLayout({ children }) {
         url: "https://casakraftinteriors.ae/logo-s-Black.png",
       },
       sameAs: [
-        "https://www.instagram.com/we.do.uae",
-        "https://www.facebook.com/wedointerior",
+        "https://www.instagram.com/casakraftinteriors.ae",
+        "https://www.facebook.com/p/Casa-Kraft-61575617962028/",
       ],
       contactPoint: {
         "@type": "ContactPoint",
-        telephone: "+971 058 807 5603",
+        telephone: "+971 58 602 3677",
         contactType: "Customer Service",
         areaServed: "AE",
         availableLanguage: ["English", "Arabic"],
@@ -131,7 +131,7 @@ export default function RootLayout({ children }) {
       url:
         "https://casakraftinteriors.ae/interior-design-downtown-dubai",
 
-      telephone: "+971 058 807 5603",
+      telephone: "+971 58 602 3677",
 
       priceRange: "$$$",
 

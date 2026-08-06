@@ -1,7 +1,7 @@
 import '../globals.css';
 
 export const metadata = {
-  title: "Best Interior Design Company in Damac Hills, Dubai - WE DO interiors",
+  title: "Best Interior Design Company in Damac Hills, Dubai - Casa Kraft interiors",
   description:
     "Luxury interior design company in Damac Hills delivering office, apartment & turnkey fit-outs. Schedule your free consultation today.",
   keywords:[
@@ -18,11 +18,11 @@ export const metadata = {
   ],
   metadataBase: new URL('https://casakraftinteriors.ae/'),
   openGraph: {
-    title: 'Interior Design Projects Dubai | We Do Interior Design & Fit-Out',
+    title: 'Interior Design Projects Dubai | Casa Kraft Interior Design & Renovation',
     description:
-      'Explore luxury interior design and fit-out projects in Dubai by We Do Interior. Discover our residential, commercial, and hospitality portfolio.',
+      'Explore luxury interior design and fit-out projects in Dubai by Casa Kraft Interior. Discover our residential, commercial, and hospitality portfolio.',
     url: 'https://casakraftinteriors.ae/interior-design-company-damac-hills',
-    siteName: 'WE DO Interior Design & Fitout',
+    siteName: 'Casa Kraft Interior Design & Renovation',
     images: [
       {
         url: '/og-image.jpg',
@@ -35,9 +35,9 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Interior Design Projects Dubai | We Do Interior Design & Fit-Out',
+    title: 'Interior Design Projects Dubai | Casa Kraft Interior Design & Renovation',
     description:
-      'Explore luxury interior design and fit-out projects in Dubai by We Do Interior. Discover our residential, commercial, and hospitality portfolio.',
+      'Explore luxury interior design and fit-out projects in Dubai by Casa Kraft Interior. Discover our residential, commercial, and hospitality portfolio.',
     images: ['/og-image.jpg'],
   },
   alternates: {
@@ -59,19 +59,19 @@ export default function RootLayout({ children }) {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              "name": "WE DO Interior Design & Fitout",
+              "name": "Casa Kraft Interior Design & Renovation",
               "url": "https://casakraftinteriors.ae/",
               "logo": {
                 "@type": "ImageObject",
                 "url": "https://casakraftinteriors.ae/logo-s-Black.png"
               },
               "sameAs": [
-                "https://www.instagram.com/we.do.uae",
-                "https://www.facebook.com/wedointerior"
+                "https://www.instagram.com/casakraftinteriors.ae",
+                "https://www.facebook.com/p/Casa-Kraft-61575617962028/"
               ],
               "contactPoint": {
                 "@type": "ContactPoint",
-                "telephone": "+971 058 807 5603",
+                "telephone": "+971 58 602 3677",
                 "contactType": "Customer Service",
                 "areaServed": "AE",
                 "availableLanguage": ["English", "Arabic"]
@@ -109,10 +109,10 @@ export default function RootLayout({ children }) {
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
               "@id": "https://casakraftinteriors.ae/interior-design-company-damac-hills",
-              "name": "WE DO Interior Design & Fitout",
+              "name": "Casa Kraft Interior Design & Renovation",
               "image": "https://casakraftinteriors.ae/og-image.jpg",
               "url": "https://casakraftinteriors.ae/interior-design-company-damac-hills",
-              "telephone": "+971 058 807 5603",
+              "telephone": "+971 58 602 3677",
               "priceRange": "$$$",
               "address": {
                 "@type": "PostalAddress",
@@ -179,7 +179,7 @@ export default function RootLayout({ children }) {
                   "name": "Are you a leading interior design company in Damac Hills?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "WE DO Interior Design & Fitout is recognized for delivering high-quality residential and commercial interior design and fit-out projects in Damac Hills."
+                    "text": "Casa Kraft Interior Design & Renovation is recognized for delivering high-quality residential and commercial interior design and fit-out projects in Damac Hills."
                   }
                 }
               ]
@@ -196,7 +196,7 @@ export default function RootLayout({ children }) {
               "@type": "CollectionPage",
               "name": "Damac Hills Interior Design Projects",
               "url": "https://casakraftinteriors.ae/interior-design-company-damac-hills",
-              "description": "A curated collection of luxury interior design and fit-out projects in Damac Hills by WE DO Interior Design & Fitout.",
+              "description": "A curated collection of luxury interior design and fit-out projects in Damac Hills by Casa Kraft Interior Design & Renovation.",
               "mainEntity": {
                 "@type": "ItemList",
                 "itemListElement": [

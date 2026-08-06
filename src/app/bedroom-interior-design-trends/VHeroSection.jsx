@@ -43,7 +43,7 @@ const VHeroSection = () => {
            Bedroom Interior Design Trends In Dubai
           </h1>
          <div className=" text-sm leading-relaxed font-play">
-             <p> Dubai, which is famous for innovation, sophistication and architectural excellence , bedroom interior design is changing at a rapid pace. Residents are no longer content with basic designs and common furniture in their bedrooms .The <b className="text-[#b49a55]"><a href="https://www.casakraftinteriors.ae/bedroom-interior-design-trends">latest bedroom interior design trends</a></b> for 2026 are a mix of style and practicality. The luxury homes in Dubai are now adopting unique bedroom interior designs in Dubai that emphasize modern style, quality and sophistication.The luxury bedroom interior design is characterized by elegance, smart technology, sustainability and bespoke design elements.</p> <br />
+             <p> Dubai, which is famous for innovation, sophistication and architectural excellence , bedroom interior design is changing at a rapid pace. Residents are no longer content with basic designs and common furniture in their bedrooms .The <b className="text-[#b49a55]"><a href="https://casakraftinteriors.ae/bedroom-interior-design-trends">latest bedroom interior design trends</a></b> for 2026 are a mix of style and practicality. The luxury homes in Dubai are now adopting unique bedroom interior designs in Dubai that emphasize modern style, quality and sophistication.The luxury bedroom interior design is characterized by elegance, smart technology, sustainability and bespoke design elements.</p> <br />
           </div>
           <div className="space-y-6">
             <Image
@@ -56,7 +56,7 @@ const VHeroSection = () => {
             />
             <div className=" text-sm leading-relaxed font-play">
             <p>
-             Whether it is a modern bedroom , master bedroom in Dubai  or small modern luxury bedroom design, the trends for 2026 are centered on developing private retreats that are luxurious and functional.The best interior designers in Dubai such as <b className="text-[#b49a55]"><a href="https://www.casakraftinteriors.ae/">Casa Kraft Interior Design & renovation </a></b>are experts in designing modern bedroom interiors that feature natural finishes, warm colors and a well planned layout to convert a master bedroom into a beautiful space.
+             Whether it is a modern bedroom , master bedroom in Dubai  or small modern luxury bedroom design, the trends for 2026 are centered on developing private retreats that are luxurious and functional.The best interior designers in Dubai such as <b className="text-[#b49a55]"><a href="https://casakraftinteriors.ae/">Casa Kraft Interior Design & renovation </a></b>are experts in designing modern bedroom interiors that feature natural finishes, warm colors and a well planned layout to convert a master bedroom into a beautiful space.
             </p>
             <h2 class="text-[#b49a55] text-2xl font-conthrax leading-tight py-5">Modern Bedroom Interior Design Trends</h2>
             <p> The Modern bedroom is no longer a sleeping space. It is a personal retreat that is designed for relaxation, privacy and self expression. Luxury bedroom interiors are a combination of luxury bedroom design elements, smart technology and sustainable bedroom interiors and luxurious materials with premium finishes that create spaces that are both elegant and functional.

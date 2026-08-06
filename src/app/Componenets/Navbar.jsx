@@ -221,7 +221,7 @@ const Navbar = () => {
 
               <a
                 href="tel:+97144208855"
-                aria-label="Call Casa Kraft Interiors at +971 4 420 8855"
+                aria-label="Call Casa Kraft Interiors at +971 58 602 3677"
                 className="flex items-center gap-1 text-white/80 transition-colors hover:text-[#caa193]"
               >
                 <FaPhoneAlt
@@ -421,12 +421,12 @@ const Navbar = () => {
                   className="text-xs"
                 />
 
-                <span>+971 58 602 3677</span>
+                <span>+971 58 602 36cf77</span>
               </a>
 
               <a
                 href="tel:+97144208855"
-                aria-label="Call Casa Kraft Interiors at +971 4 420 8855"
+                aria-label="Call Casa Kraft Interiors at +971 58 602 3677"
                 className="flex items-center gap-2 text-sm text-white"
               >
                 <FaPhoneAlt
@@ -435,7 +435,7 @@ const Navbar = () => {
                   className="text-xs"
                 />
 
-                <span>+971 4 420 8855</span>
+                <span>+971 58 602 3677</span>
               </a>
 
               {/* MOBILE SOCIAL LINKS */}

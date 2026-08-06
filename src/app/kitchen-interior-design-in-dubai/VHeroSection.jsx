@@ -42,7 +42,7 @@ const VHeroSection = () => {
 
           <div className="text-sm leading-relaxed font-play">
             <p>
-              A kitchen interior design in Dubai is considered the heart of any apartment or villa. A luxury kitchen can add comfort and enhance working experience. Various kitchen styles, ranging from modern to luxury designs are in high demand and homeowners in Dubai are looking for expert  kitchen design services. At <b className="text-[#b49a55]"><a href="https://www.casakraftinteriors.ae/">Casa Kraft Interior Design and Renovation</a></b>, we offer modern luxury kitchen designs in Dubai, and our expert team of interior designers provide individualized design services. 
+              A kitchen interior design in Dubai is considered the heart of any apartment or villa. A luxury kitchen can add comfort and enhance working experience. Various kitchen styles, ranging from modern to luxury designs are in high demand and homeowners in Dubai are looking for expert  kitchen design services. At <b className="text-[#b49a55]"><a href="https://casakraftinteriors.ae/">Casa Kraft Interior Design and Renovation</a></b>, we offer modern luxury kitchen designs in Dubai, and our expert team of interior designers provide individualized design services. 
             </p> <br />
           </div>
 
@@ -239,7 +239,7 @@ const VHeroSection = () => {
               <h3 className="text-[#b49a55] text-sm font-conthrax leading-tight py-5">
                 How long does a kitchen renovation take in Dubai?
               </h3>
-              <p>The <b className="text-[#b49a55]"><a href="https://www.casakraftinteriors.ae/kitchen-renovation">renovation of a kitchen in Dubai</a></b> usually takes 6 to 12 weeks.</p>
+              <p>The <b className="text-[#b49a55]"><a href="https://casakraftinteriors.ae/kitchen-renovation">renovation of a kitchen in Dubai</a></b> usually takes 6 to 12 weeks.</p>
 
               <h3 className="text-[#b49a55] text-sm font-conthrax leading-tight py-5">
                 Can I get a fully customized kitchen design?

@@ -45,7 +45,7 @@ const faqs = [
  {
     question: "Can I get a free consultation?",
     answer:
-      "Yes. Casa Kraft offers a free initial consultation by phone, WhatsApp, or in person at the Sheikh Zayed Service Road showroom, to discuss the property, scope, and rough budget before any commitment. Reach out on WhatsApp at +971 58 602 3677, or call +971 4 420 8855, to book one."
+      "Yes. Casa Kraft offers a free initial consultation by phone, WhatsApp, or in person at the Sheikh Zayed Service Road showroom, to discuss the property, scope, and rough budget before any commitment. Reach out on WhatsApp at +971 58 602 3677, or call +971 58 602 3677, to book one."
   },
 
 ];

@@ -44,7 +44,7 @@ const VHeroSection = () => {
           </h1>
          <div className=" text-sm leading-relaxed font-play">
              <p> Dubai is the home  of the best and most luxurious residential properties in the world and residents  continually seek to upgrade to match the modern living standards. A top <b className="text-[#b49a55]"
-             ><a href="https://www.casakraftinteriors.ae/villa-renovation">villa renovation company in Dubai</a></b> is vital to attain the best standards of work and materials. Casa kraft interior design and renovation is known for providing best renovation services, as it handles every villa renovation project in Dubai accurately and professionally.
+             ><a href="https://casakraftinteriors.ae/villa-renovation">villa renovation company in Dubai</a></b> is vital to attain the best standards of work and materials. Casa kraft interior design and renovation is known for providing best renovation services, as it handles every villa renovation project in Dubai accurately and professionally.
           </p> <br />
           </div>
           <div className="space-y-6">
@@ -58,11 +58,11 @@ const VHeroSection = () => {
             />
             <div className=" text-sm leading-relaxed font-play">
             <p>
-             As a respected brand for  turnkey villa renovation Dubai, they specialize in complete solutions for renovating and transforming villas. From planning to delivery, every <b className="text-[#b49a55]"><a href="https://www.casakraftinteriors.ae/renovation-dubai">modern renovation Dubai</a></b> project is carried out under quality control and supervision.
+             As a respected brand for  turnkey villa renovation Dubai, they specialize in complete solutions for renovating and transforming villas. From planning to delivery, every <b className="text-[#b49a55]"><a href="https://casakraftinteriors.ae/renovation-dubai">modern renovation Dubai</a></b> project is carried out under quality control and supervision.
             </p>
             <h2 class="text-[#b49a55] text-2xl font-conthrax leading-tight py-5">
               Complete Turnkey Villa Renovation and Fitout Solutions </h2>
-            <p>Homeowners who need best villa renovation Dubai and turnkey fitout services reap the rewards of working with experts who can take care of the entire process from conception to construction, without the need for complex approvals. As one of the <b className="text-[#b49a55]"><a href="https://www.casakraftinteriors.ae/">leading villa renovation firms in Dubai</a></b>, the corporation prides itself on top notch villa renovation dubai services through meticulous planning, upscale materials, and high-quality workmanship. </p>
+            <p>Homeowners who need best villa renovation Dubai and turnkey fitout services reap the rewards of working with experts who can take care of the entire process from conception to construction, without the need for complex approvals. As one of the <b className="text-[#b49a55]"><a href="https://casakraftinteriors.ae/">leading villa renovation firms in Dubai</a></b>, the corporation prides itself on top notch villa renovation dubai services through meticulous planning, upscale materials, and high-quality workmanship. </p>
           </div>
             <Image
               src="/images/complete-turnkey-villa-renovation-and-fitout-solutions.png"
@@ -87,7 +87,7 @@ const VHeroSection = () => {
               height={600}
               className="rounded-md w-full object-cover"
             /> <br />
-            <p>Indeed, by offering such solutions as part of  <b className="text-[#b49a55]"><a href="https://www.casakraftinteriors.ae/villa-interior-design-dubai">villa interior design in Dubai</a></b>, villa fitouts in Dubai, and luxury villa renovations Dubai, Casa Kraft ensures that the result of villa renovations in Dubai meets the day to day routines, lifestyle and design requirements of homeowners, making it a leading Villa Renovation Company in Dubai.</p>
+            <p>Indeed, by offering such solutions as part of  <b className="text-[#b49a55]"><a href="https://casakraftinteriors.ae/villa-interior-design-dubai">villa interior design in Dubai</a></b>, villa fitouts in Dubai, and luxury villa renovations Dubai, Casa Kraft ensures that the result of villa renovations in Dubai meets the day to day routines, lifestyle and design requirements of homeowners, making it a leading Villa Renovation Company in Dubai.</p>
           </div>
            
              <div className=" text-sm leading-relaxed font-play">
@@ -103,7 +103,7 @@ const VHeroSection = () => {
               height={600}
               className="rounded-md w-full object-cover"
             /> <br />
-            <p>This includes heat-resistant materials for external use, moisture-resistance qualities for bathrooms, <b className="text-[#b49a55]"><a href="https://www.casakraftinteriors.ae/flooring-dubai">top-notch quality flooring materials</a></b>, durable materials for kitchens, and windows, etc.Casa kraft interior design and renovation selects materials that balance luxury appearance with long-term durability and performance.</p>
+            <p>This includes heat-resistant materials for external use, moisture-resistance qualities for bathrooms, <b className="text-[#b49a55]"><a href="https://casakraftinteriors.ae/flooring-dubai">top-notch quality flooring materials</a></b>, durable materials for kitchens, and windows, etc.Casa kraft interior design and renovation selects materials that balance luxury appearance with long-term durability and performance.</p>
           </div>
            <div className=" text-sm leading-relaxed font-play">
           
@@ -118,7 +118,7 @@ const VHeroSection = () => {
               height={600}
               className="rounded-md w-full object-cover"
             /> <br />
-            <p>Villa renovation services in Dubai, including landscape, outdoor seating, renovation of pools, outdoor decks, outdoor lights, pergolas, etc., result in complete villa renovation dubai solutions to create harmonious, functional, and beautiful spaces for both interior and <b className="text-[#b49a55]"><a href="https://www.casakraftinteriors.ae/landscape-dubai">outdoor villa design</a></b> , which can be achieved with the services of Casa kraft interior design renovation.</p>
+            <p>Villa renovation services in Dubai, including landscape, outdoor seating, renovation of pools, outdoor decks, outdoor lights, pergolas, etc., result in complete villa renovation dubai solutions to create harmonious, functional, and beautiful spaces for both interior and <b className="text-[#b49a55]"><a href="https://casakraftinteriors.ae/landscape-dubai">outdoor villa design</a></b> , which can be achieved with the services of Casa kraft interior design renovation.</p>
           </div>
           
           <div className=" text-sm leading-relaxed font-play">

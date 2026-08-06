@@ -393,7 +393,7 @@ const AboutSection = () => {
              3- Can you design luxury apartments in Bluewaters Dubai?
             </h3>
             <p>
-             Yes, we can. At WEDO, we are experts in apartment interior design in Bluewaters Dubai and luxury residential projects, designing homes that are both beautiful and functional.
+             Yes, we can. At Casa Kraft, we are experts in apartment interior design in Bluewaters Dubai and luxury residential projects, designing homes that are both beautiful and functional.
             </p>
 
             <h3 class="text-[#b98877] text-md font-conthrax leading-tight py-5">

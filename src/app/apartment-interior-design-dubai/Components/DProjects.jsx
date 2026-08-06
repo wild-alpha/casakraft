@@ -742,7 +742,7 @@ Apartment interior design cost in Dubai </a> depends on the apartment's size, st
               Ready To <span className="text-[#B89D6A]">Design</span> Your Apartment?
             </h2>
             <p className="text-sm sm:text-base leading-relaxed text-[#C8B9A7] font-light">
-              Casa Kraft Interior Design & Renovation brings 8+ years of experience and 200+ residential projects to every apartment project in Dubai. Book a free consultation to get started. The Curve Building, Showroom G11, Sheikh Zayed Service Road, Dubai, UAE. Phone/WhatsApp: +971 58 602 3677. Landline: +971 4 420 8855. Email: info@casakraft.ae.
+              Casa Kraft Interior Design & Renovation brings 8+ years of experience and 200+ residential projects to every apartment project in Dubai. Book a free consultation to get started. The Curve Building, Showroom G11, Sheikh Zayed Service Road, Dubai, UAE. Phone/WhatsApp: +971 58 602 3677. Landline: +971 58 602 3677. Email: info@casakraft.ae.
 Hire apartment interior designer in Dubai today with Casa Kraft and get a free quote after your site visit and 3D design walkthrough.
 
             </p>

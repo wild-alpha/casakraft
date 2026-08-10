@@ -5,63 +5,111 @@ const services = [
   {
     title: "Villa Interior Design",
     image:
-      "/images/fully renovated luxury Dubai villa interior.png",
+      "/images/luxury-villa-interior-design-dubai.webp",
+    alt: "Villa living room interior design by Casa Kraft, Dubai",
     href: "/villa-interior-design-dubai",
     description:
-      "Full interior concepts for private villa majlis and family living layouts, kitchen and bedroom design, and furniture selection sized for villa-scale rooms rather than apartment-scale ones.",
+      "Full interior concepts for villa majlis and family living layouts, kitchen and bedroom design, and furniture for villa-scale.",
   },
-  {
+    {
     title: "Apartment Interior Design",
     image:
-      "/images/apartment living room Atlantis The Royal Residences Dubai.png",
+      "/images/modern-apartment-interior-design-dubai.webp",
+    alt: "Modern apartment interior design, Dubai",
     href: "/apartment-interior-design-dubai",
     description:
-      "Space planning and furnishing for apartments, focused on making a fixed floor plan work harder; storage, layout, and light are usually the starting point.",
+      "Space planning and furnishing for apartments, focused on making a fixed floor plan from the beginning.",
   },
-  {
+   {
+    title: "Restaurant Interior Design",
+    image: "/images/luxury-restaurant-interior-design-dubai.webp",
+    alt: "Restaurant interior design with dining and bar area, Dubai",
+    href: "/restaurant-interior-design-dubai",
+    description:
+      "Restaurant interiors are designed to create the perfect atmosphere for diners, lighting, acoustics, and spatial flow are focused.",
+  },
+    {
     title: "Office Interior Design",
-    image: "/images/CEO-office-interior-renovations.png",
+    image: "/images/modern-office-interior-design-dubai.webp",
+    alt: "Office interior design with reception and workstations, Dubai",
     href: "/office-interior-design-dubai",
     description:
-      "Office interior setups based on open floor plans, meeting rooms, and reception areas with the fit-out services. The cabling, power, and sound insulation are planned.",
+      "Open floor plans, meeting rooms and reception areas with the fit-out included. Cabling, power and acoustic separation.",
   },
-  {
+    {
     title: "Retail Interior Design",
-    image: "/images/Retail interior design DUbai.png",
+    image: "/images/luxury-retail-interior-design-dubai.webp",
+    alt: "Retail store interior design with display shelving, Dubai",
     href: "/retail-interior-design-dubai",
     description:
-      "Retail interiors in Dubai are built according to the footfall and merchandising, not just how they look in pictures. Shelving, lighting, and layouts are planned.",
+      "Retail interiors in Dubai are built according to the footfall and merchandising, not just how they look in pictures.",
   },
+
+   {
+    title: "Villa Renovation",
+    image:
+      "/images/luxury-villa-renovation-emirates-hills-dubai.webp",
+    alt: "Villa renovation in Emirates Hills, Dubai",
+    href: "/villa-renovation",
+    description:
+      "	Structural and cosmetic villa work including layout changes, MEP replacement, joinery and finishes.",
+  },
+
+   {
+    title: "Apartment Renovation",
+    image:
+      "/images/luxury-apartment-renovation-downtown-dubai.webp",
+    alt: "Apartment renovation in Downtown Dubai",
+    href: "/apartment-renovation",
+    description:
+      "	Full apartment renovation including kitchens, bathrooms, flooring, ceilings and MEP, with building management NOCs.",
+  },
+
+    {
+    title: "Office Fit Out",
+    image: "/images/modern-office-fit-out-dubai.webp",
+    alt: "Office fit-out and renovation, Dubai",
+    href: "/office-renovation-dubai",
+    description:
+      "Cat A and Cat B fit-out for Dubai commercial towers, including building-management NOC, DM fit-out permit.",
+  },
+
   {
     title: "Custom Furniture & Joinery",
     image:
-      "/images/custom-furniture-and-joinery-dubai.png",
+      "/images/custom-furniture-and-joinery-dubai.webp",
+    alt: "Custom furniture and joinery workshop pieces, Dubai",
     href: "/custom-furniture-joinery-dubai",
     description:
-      "Joinery work is carried out in-house for wardrobes, kitchen cabinets, and bespoke furniture that is made to size in accordance with the measurements of the room.",
+      "Joinery produced in-house wardrobes, kitchen cabinets, wall panelling and TV units, made to the measurements.",
   },
   {
-    title: "Penthouse Interior Design",
+    title: "Kitchen Renovation",
     image:
-      "/images/penthouse living room Atlantis The Royal Dubai.png",
-    href: "/penthouse-interior-design-dubai",
+      "/images/modern-kitchen-renovation-dubai.webp",
+    alt: "Modern kitchen renovation with island, Dubai",
+    href: "/kitchen-renovation",
     description:
-      "Panoramic-view penthouse interiors for clients who want a higher level of luxury. Casa Kraft provides luxury penthouse interiors while also handling the complete renovation",
+      "Full kitchen design and replacement, including waterproofing, tiling, plumbing and cabinetry, with wet-area work.",
+  },
+    {
+    title: "Bathroom Renovation",
+    image:
+      "/images/luxury-bathroom-renovation-dubai.webp",
+    alt: "Bathroom renovation with vanity and walk-in shower, Dubai",
+    href: "/bathroom-renovation",
+    description:
+      "Full bathroom renovation, from design to build including waterproofing, tiling, plumbing carried out to DM standards.",
   },
   {
-    title: "Restaurant Interior Design",
-    image: "/images/restaurant interior design.png",
-    href: "/restaurant-interior-design-dubai",
+    title: "Landscape & Swimming Pools",
+    image: "/images/luxury-landscaping-swimming-pools-dubai.webp",
+    alt: "Landscaping and swimming pool design, Dubai",
+    href: "/landscape-dubai",
     description:
-      "For Restaurants, Casa Kraft covers all the spaces, including dining room, bar, and back-of-house flow, with material and lighting according to the F&B licensing and ventilation requirements.",
+      "Gardens, pergolas, outdoor kitchens and pools, designed alongside the interior. Above-parapet and external structures.",
   },
-  {
-    title: "Cafe Interior Design",
-    image: "/images/cafe interior in downtown dubai.png",
-    href: "/cafe-interior-design-dubai",
-    description:
-      "Café interiors are sized for smaller footprints, seating layout, counter positioning, and finishes chosen for daily wear as much as first impressions. Counter workflow and queue positioning are planned.",
-  },
+ 
 ];
 
 const Services = () => {
@@ -79,20 +127,18 @@ const Services = () => {
     >
       {/* SECTION HEADER */}
       <div className="relative z-10 mx-auto w-full max-w-[1150px] px-5 text-center sm:px-8">
-        <h2 className="font-play text-[26px] font-semibold leading-tight tracking-[0.01em] text-white drop-shadow-[0_1px_1px_rgba(202,161,147,0.65)] sm:text-[31px] lg:text-[34px]">
+        <h2 className=" text-[26px] font-semibold leading-tight tracking-[0.01em] text-white drop-shadow-[0_1px_1px_rgba(202,161,147,0.65)] sm:text-[31px] lg:text-[40px]">
           Interior Design Services in Dubai
         </h2>
 
         <p className="mx-auto mt-7 max-w-[940px] font-play text-[13px] font-normal leading-[1.55] text-white/95 sm:text-[15px] lg:text-[16px]">
-          Creating sophisticated residential and commercial
-          interiors through thoughtful design, premium
-          craftsmanship and complete fit-out solutions. Casa Kraft's interior design team covers concept development, space planning, 3D visualization, and full furnishing, matched to the property type and how the space is actually used.
+          Interior design service delivered by in-house teams rather than subcontracted out. Every project includes 3D visualisation, a written estimate, and a single timeline covering the design and the build together.
 
         </p>
       </div>
 
       {/* SERVICES GRID */}
-      <div className="relative z-10 mx-auto mt-12 grid w-full max-w-[1150px] grid-cols-1 gap-x-7 gap-y-10 px-5 sm:px-8 md:grid-cols-2 lg:grid-cols-3">
+      <div className="relative z-10 mx-auto mt-12 grid w-full max-w-[1150px] grid-cols-1 gap-x-7 gap-y-10 px-5 sm:px-8 md:grid-cols-2 lg:grid-cols-4">
         {services.map((service) => (
           <article
             key={service.href}
@@ -102,9 +148,7 @@ const Services = () => {
             <h3 className="font-play text-[14px] font-medium uppercase leading-[1.25] text-white sm:text-[15px]">
               {service.title}
             </h3>
-
-            {/* CASA KRAFT GRADIENT LINE */}
-            <div className="mt-2 h-[2px] w-[78%] bg-gradient-to-r from-[#4e2825] to-[#743e38]" />
+            
 
             {/* CARD IMAGE */}
             <Link
@@ -114,7 +158,7 @@ const Services = () => {
             >
               <Image
                 src={service.image}
-                alt={service.title}
+                alt={service.alt}
                 fill
                 sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
                 className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"

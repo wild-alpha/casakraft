@@ -4,15 +4,15 @@ import Script from "next/script";
 const GA_MEASUREMENT_ID = "G-WXLLXZ9HRM";
 
 export const metadata = {
-  title: "Interior Design Dubai | DCD & DM Approved | Casa Kraft",
+  title: "Interior Design Company in Dubai | Casa Kraft Interiors",
   description:
-    "Interior Design Dubai by DCD & DM approved experts with 8+ years of experience, 200+ projects, and in-house teams. Book a free consultation.",
+    "Design, fit-out and approvals under one contract. Villa, apartment and office interiors across Dubai — DCD & DM approved, 4.9★ on Google. Free consultation.",
   metadataBase: new URL("https://casakraftinteriors.ae"),
   alternates: { canonical: "https://casakraftinteriors.ae/" },
   openGraph: {
     title: "Interior Design Company in Dubai | Casa Kraft Interiors",
     description:
-      "Expert home renovation services in Dubai — residential renovations, landscape design & premium fit-out works. Trusted across the UAE.",
+      "Design, fit-out and approvals under one contract. Villa, apartment and office interiors across Dubai — DCD & DM approved, 4.9★ on Google. Free consultation.",
     url: "https://casakraftinteriors.ae/",
     siteName: "Casa Kraft Interiors",
     images: [
@@ -29,7 +29,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Interior Design Company in Dubai | Casa Kraft Interiors",
     description:
-      "Expert home renovation services in Dubai — residential renovations, landscape design & premium fit-out works. Trusted across the UAE.",
+      "Design, fit-out and approvals under one contract. Villa, apartment and office interiors across Dubai — DCD & DM approved, 4.9★ on Google. Free consultation.",
     images: ["https://casakraftinteriors.ae/images/og-image.jpg"],
   },
 };
@@ -38,12 +38,12 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        {/* ─── Google Analytics ─── */}
+        {/* ─── Google Analytics — deferred to idle time so it never competes with LCP (§7.2) ─── */}
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
-        <Script id="ga4-init" strategy="afterInteractive">
+        <Script id="ga4-init" strategy="lazyOnload">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
@@ -60,128 +60,115 @@ export default function RootLayout({ children }) {
           content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
         />
 
-        {/* ─── Schema 1: Organization (Global) ─── */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Organization",
-              "@id": "https://casakraftinteriors.ae/#organization",
-              name: "Casa Kraft Interiors",
-              url: "https://casakraftinteriors.ae/",
-              logo: {
-                "@type": "ImageObject",
-                url: "https://casakraftinteriors.ae/images/logo.svg",
-                width: 600,
-                height: 60,
-              },
-              address: {
-                "@type": "PostalAddress",
-                streetAddress: "Sheikh Zayed Road",
-                addressLocality: "Dubai",
-                addressCountry: "AE",
-              },
-              sameAs: [
-                "https://www.instagram.com/casakraftinteriors.ae/",
-                "https://share.google/K8jqiMFPrOSQ3Heaq",
-              ],
-            }),
-          }}
-        />
+        {/*
+          ─── Schema: Organization/LocalBusiness + WebSite (Global, §5) ───
+          Organization and LocalBusiness merged into one node — they were
+          duplicate entities with no relationship before. SiteNavigationElement
+          ItemList removed entirely — Google doesn't consume it, it was pure payload.
 
-        {/* ─── Schema 2: LocalBusiness (Global) ─── */}
+          NOTE: the WebPage node from §5 of the audit is intentionally NOT here.
+          This layout renders on every route. A hardcoded WebPage node with the
+          homepage's url/@id would make every single page on the site claim to
+          BE the homepage. WebPage has to be emitted per-page (its own url,
+          @id, name, dateModified) — add it in app/page.js for the homepage,
+          and the equivalent for every other route.
+        */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "LocalBusiness",
-              "@id": "https://casakraftinteriors.ae/#localbusiness",
-              name: "Casa Kraft Interiors",
-              image: "https://casakraftinteriors.ae/images/logo.svg",
-              url: "https://casakraftinteriors.ae/",
-              description:
-                "Expert home renovation services in Dubai — residential renovations, landscape design & premium fit-out works. Trusted across the UAE.",
-              aggregateRating: {
-                "@type": "AggregateRating",
-                ratingValue: "5.0",
-                reviewCount: "17",
-                bestRating: "5",
-                worstRating: "1",
-              },
-              address: {
-                "@type": "PostalAddress",
-                streetAddress: "Sheikh Zayed Road",
-                addressLocality: "Dubai",
-                addressCountry: "AE",
-              },
-              priceRange: "AED",
-              openingHours: "Mo-Sa 09:00-18:00",
-              sameAs: [
-                "https://www.instagram.com/casakraftinteriors.ae/",
-                "https://share.google/K8jqiMFPrOSQ3Heaq",
-              ],
-            }),
-          }}
-        />
-
-        {/* ─── Schema 3: SiteNavigation ItemList (Global) ─── */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "ItemList",
-              itemListElement: [
+              "@graph": [
                 {
-                  "@type": "SiteNavigationElement",
-                  position: 1,
-                  name: "Home",
+                  "@type": ["LocalBusiness", "HomeAndConstructionBusiness", "GeneralContractor"],
+                  "@id": "https://casakraftinteriors.ae/#organization",
+                  name: "Casa Kraft Interiors",
                   url: "https://casakraftinteriors.ae/",
+                  logo: {
+                    "@type": "ImageObject",
+                    // TODO [NEED]: confirm this square PNG exists — logo.svg (600×60) is banner-shaped and SVG isn't valid for this field
+                    url: "https://casakraftinteriors.ae/images/logo-512.png",
+                    width: 512,
+                    height: 512,
+                  },
+                  // TODO [NEED]: confirm this real photo exists at this path
+                  image: "https://casakraftinteriors.ae/images/showroom-exterior-al-quoz-dubai.jpg",
+                  description:
+                    "Interior design and renovation company in Dubai delivering design, fit-out, MEP and government approvals under a single contract for villas, apartments, offices and commercial spaces.",
+                  // foundingDate — TODO [NEED]: add once confirmed, e.g. "2016-01-01".
+                  // Omitted rather than shipping a placeholder string, since an invalid
+                  // date value would fail Rich Results validation.
+                  telephone: "+971586023677",
+                  email: "info@casakraftinteriors.ae",
+                  address: {
+                    "@type": "PostalAddress",
+                    streetAddress: "The Curve Building, Showroom G11, Sheikh Zayed Service Road, Al Quoz 3",
+                    addressLocality: "Dubai",
+                    addressRegion: "Dubai",
+                    addressCountry: "AE",
+                  },
+                  geo: {
+                    "@type": "GeoCoordinates",
+                    latitude: 25.1629431,
+                    longitude: 55.2349839,
+                  },
+                  hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJ_y_kaUNpXz4RKnN1zoSKCH0",
+                  openingHoursSpecification: [
+                    {
+                      "@type": "OpeningHoursSpecification",
+                      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                      opens: "10:00",
+                      closes: "19:00",
+                    },
+                  ],
+                  priceRange: "AED 200,000 - AED 5,000,000",
+                  currenciesAccepted: "AED",
+                  areaServed: [
+                    { "@type": "City", name: "Dubai" },
+                    { "@type": "Place", name: "Palm Jumeirah" },
+                    { "@type": "Place", name: "Downtown Dubai" },
+                    { "@type": "Place", name: "Dubai Marina" },
+                    { "@type": "Place", name: "Business Bay" },
+                    { "@type": "Place", name: "Bluewaters Island" },
+                  ],
+                  knowsAbout: [
+                    "Interior design",
+                    "Interior fit-out",
+                    "Villa renovation",
+                    "Dubai Municipality approvals",
+                    "Dubai Civil Defence approvals",
+                    "MEP coordination",
+                    "Bespoke joinery",
+                  ],
+                  sameAs: [
+                    "https://www.instagram.com/casakraftinteriors.ae/",
+                    "https://www.linkedin.com/company/110286081/",
+                    "https://www.pinterest.com/casakraftinteriors/",
+                    // TODO [NEED]: add real Facebook page URL once confirmed — do not use facebook.com root
+                  ],
+                  hasOfferCatalog: {
+                    "@type": "OfferCatalog",
+                    name: "Interior Design & Renovation Services",
+                    itemListElement: [
+                      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Villa Interior Design", url: "https://casakraftinteriors.ae/villa-interior-design-dubai" } },
+                      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Apartment Interior Design", url: "https://casakraftinteriors.ae/apartment-interior-design-dubai" } },
+                      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Office Interior Design", url: "https://casakraftinteriors.ae/office-interior-design-dubai" } },
+                      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Custom Furniture & Joinery", url: "https://casakraftinteriors.ae/custom-furniture-joinery-dubai" } },
+                    ],
+                  },
                 },
                 {
-                  "@type": "SiteNavigationElement",
-                  position: 2,
-                  name: "About Us",
-                  url: "https://casakraftinteriors.ae/about-us",
-                },
-                {
-                  "@type": "SiteNavigationElement",
-                  position: 3,
-                  name: "Renovation",
-                  url: "https://casakraftinteriors.ae/renovation-dubai",
-                },
-                {
-                  "@type": "SiteNavigationElement",
-                  position: 4,
-                  name: "Interior Design",
-                  url: "https://casakraftinteriors.ae/interior-design-dubai",
-                },
-                {
-                  "@type": "SiteNavigationElement",
-                  position: 5,
-                  name: "Gallery",
-                  url: "https://casakraftinteriors.ae/gallery",
-                },
-                {
-                  "@type": "SiteNavigationElement",
-                  position: 6,
-                  name: "Our Blogs",
-                  url: "https://casakraftinteriors.ae/blogs",
-                },
-                {
-                  "@type": "SiteNavigationElement",
-                  position: 7,
-                  name: "Contact Us",
-                  url: "https://casakraftinteriors.ae/contact-us",
+                  "@type": "WebSite",
+                  "@id": "https://casakraftinteriors.ae/#website",
+                  url: "https://casakraftinteriors.ae/",
+                  name: "Casa Kraft Interiors",
+                  publisher: { "@id": "https://casakraftinteriors.ae/#organization" },
+                  inLanguage: "en",
                 },
               ],
             }),
           }}
         />
-
-      
       </head>
       <body>{children}</body>
     </html>

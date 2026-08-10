@@ -58,7 +58,7 @@ const Areas = () => {
         </h2>
 
         <p className="mx-auto mt-7 max-w-[1000px] font-play text-[13px] font-normal leading-[1.55] text-white/95 sm:text-[15px] lg:text-[16px]">
-          Casa Kraft provides residential and commercial interior design dubai services in different communities across Dubai.Our team provides customized services according to the location, style and project requirements.
+          Casa Kraft provides residential and commercial interior design services in communities across Dubai — our primary market — and we also take on projects in other Emirates. Our team customizes every project according to location, style and requirements.
         </p>
       </div>
 

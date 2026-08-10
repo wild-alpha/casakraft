@@ -11,13 +11,11 @@ const CallButton = () => {
       event_category: "conversion",
       event_label: "floating_call_button",
     });
-
-    window.location.href = `tel:${phoneNumber}`;
   };
 
   return (
-    <button
-      type="button"
+    <a
+      href={`tel:${phoneNumber}`}
       onClick={handleClick}
       aria-label="Call Casa Kraft Interiors"
       className="
@@ -48,7 +46,7 @@ const CallButton = () => {
         aria-hidden="true"
         className="text-xl"
       />
-    </button>
+    </a>
   );
 };
 

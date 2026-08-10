@@ -1,23 +1,38 @@
-"use client";
-
-import React, { useEffect, useRef } from "react";
+import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+
 import {
   FaInstagram,
   FaLinkedin,
   FaPinterest,
 } from "react-icons/fa";
 
-import gsap from "gsap";
-
+// =========================
+// FOOTER LINKS
+// =========================
 const footerLinks = [
-  { label: "About Us", href: "/about-us" },
-  { label: "Gallery", href: "/gallery" },
-  { label: "Contact Us", href: "/contact-us" },
-  { label: "Our Blogs", href: "/blogs" },
+  {
+    label: "About Us",
+    href: "/about-us",
+  },
+  {
+    label: "Gallery",
+    href: "/gallery",
+  },
+  {
+    label: "Contact Us",
+    href: "/contact-us",
+  },
+  {
+    label: "Our Blogs",
+    href: "/blogs",
+  },
 ];
 
+// =========================
+// SERVICE LINKS
+// =========================
 const serviceLinks = [
   {
     label: "Renovation Dubai",
@@ -49,6 +64,27 @@ const serviceLinks = [
   },
 ];
 
+// =========================
+// LEGAL LINKS
+// =========================
+const legalLinks = [
+  {
+    label: "Privacy Policy",
+    href: "/privacy-policy",
+  },
+  {
+    label: "Terms & Conditions",
+    href: "/terms-and-conditions",
+  },
+  {
+    label: "Cookie Policy",
+    href: "/cookie-policy",
+  },
+];
+
+// =========================
+// SOCIAL LINKS
+// =========================
 const socialLinks = [
   {
     label: "Instagram",
@@ -67,75 +103,57 @@ const socialLinks = [
   },
 ];
 
+// =========================
+// FOOTER HEADING
+// =========================
 const FooterHeading = ({ children }) => {
   return (
-    <div className="mb-5">
-      <h3 className="font-play text-[17px] font-semibold tracking-[0.02em] text-white">
+    <div>
+      <h2 className="font-conthrax text-sm font-semibold uppercase tracking-[0.12em] text-white">
         {children}
-      </h3>
+      </h2>
 
-      <div className="mt-3 h-[2px] w-12 bg-[#743e38]" />
+      <div
+        aria-hidden="true"
+        className="mt-3 h-[2px] w-12 bg-gradient-to-r from-[#4e2825] to-[#743e38]"
+      />
     </div>
   );
 };
 
+// =========================
+// FOOTER
+// =========================
 const Footer = () => {
-  const footerRef = useRef(null);
-
-  useEffect(() => {
-    const context = gsap.context(() => {
-      gsap.from(".footer-animate", {
-        opacity: 0,
-        y: 30,
-        duration: 0.8,
-        stagger: 0.12,
-        ease: "power3.out",
-      });
-
-      gsap.from(".footer-link", {
-        opacity: 0,
-        x: -12,
-        duration: 0.6,
-        stagger: 0.04,
-        delay: 0.2,
-        ease: "power2.out",
-      });
-    }, footerRef);
-
-    return () => context.revert();
-  }, []);
+  const currentYear = new Date().getFullYear();
 
   return (
-    <footer
-      ref={footerRef}
-      className="overflow-hidden border-t border-white/10 bg-[#171717] text-white"
-    >
-      <div className="mx-auto w-full max-w-[1400px] px-5 py-12 sm:px-8 lg:px-14 lg:py-16">
-        {/* TOP GRID */}
-        <div className="grid grid-cols-1 gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_0.7fr_1fr_0.9fr]">
-          {/* ABOUT */}
-          <div className="footer-animate">
+    <footer className="relative w-full overflow-hidden bg-[#151515]">
+      <div className="mx-auto w-full max-w-7xl px-5 py-10 sm:px-6 md:py-8 lg:px-8 lg:py-10">
+        {/* =========================
+            TOP GRID
+        ========================== */}
+        <div className="grid grid-cols-1  sm:grid-cols-4 lg:grid-cols-[1.5fr_0.8fr_1fr_1fr] lg:gap-12">
+          {/* =========================
+              ABOUT
+          ========================== */}
+          <div>
             <FooterHeading>About Us</FooterHeading>
 
             <p className="max-w-[430px] font-play text-[13px] leading-7 text-white/65 sm:text-[14px]">
-              Casa Kraft Interiors is a luxury interior design and renovation
-              company in Dubai, delivering premium villa, apartment, office and
-              commercial transformations. We specialise in bespoke interior
-              design, turnkey fit-out solutions and high-end renovations across
-              the UAE.
+              Casa Kraft Interiors is a luxury interior design and renovation company based in Dubai, delivering premium villa, apartment, office and commercial transformations across the UAE. We specialise in bespoke interior design, turnkey fit-out solutions and high-end renovations, with Dubai as our primary focus.
             </p>
           </div>
 
-          {/* LINKS */}
-          <div className="footer-animate">
+          {/* =========================
+              LINKS
+          ========================== */}
+          <div>
             <FooterHeading>Links</FooterHeading>
 
             <ul className="space-y-3">
               {footerLinks.map((item) => (
-                <li
-                  key={item.href}
-                  className="footer-link"
-                >
+                <li key={item.href}>
                   <Link
                     href={item.href}
                     className="inline-block font-play text-[13px] text-white/65 transition-all duration-300 hover:translate-x-1 hover:text-[#743e38] sm:text-[14px]"
@@ -147,16 +165,15 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* SERVICES */}
-          <div className="footer-animate">
+          {/* =========================
+              SERVICES
+          ========================== */}
+          <div>
             <FooterHeading>Services</FooterHeading>
 
             <ul className="space-y-3">
               {serviceLinks.map((item) => (
-                <li
-                  key={item.href}
-                  className="footer-link"
-                >
+                <li key={item.href}>
                   <Link
                     href={item.href}
                     className="inline-block font-play text-[13px] text-white/65 transition-all duration-300 hover:translate-x-1 hover:text-[#743e38] sm:text-[14px]"
@@ -168,47 +185,56 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* CONTACT */}
-          <div className="footer-animate">
+          {/* =========================
+              CONTACT
+          ========================== */}
+          <div>
             <FooterHeading>Contact Us</FooterHeading>
 
-            <ul className="space-y-3 font-play text-[13px] text-white/65 sm:text-[14px]">
-              <li className="footer-link">
-                Dubai, UAE
+            <ul className="space-y-3 font-play text-[13px] leading-6 text-white/65 sm:text-[14px]">
+              <li>
+                The Curve Building, Showroom G11,
+                <br />
+                Sheikh Zayed Service Road,
+                <br />
+                Al Quoz 3, Dubai, UAE
               </li>
 
-              <li className="footer-link">
+              <li>
                 <a
                   href="tel:+971586023677"
+                  aria-label="Call Casa Kraft Interiors at +971 58 602 3677"
                   className="transition-colors duration-300 hover:text-[#743e38]"
                 >
                   +971 58 602 3677
                 </a>
               </li>
 
-              <li className="footer-link">
+              <li>
                 <a
                   href="tel:+97144208855"
+                  aria-label="Call Casa Kraft Interiors at +971 4 420 8855"
                   className="transition-colors duration-300 hover:text-[#743e38]"
                 >
                   +971 4 420 8855
                 </a>
               </li>
 
-              <li className="footer-link">
+              <li>
                 <a
-                  href="mailto:info@casakraft.ae"
+                  href="mailto:info@casakraftinteriors.ae"
                   className="break-all transition-colors duration-300 hover:text-[#743e38]"
                 >
-                  info@casakraft.ae
+                  info@casakraftinteriors.ae
                 </a>
               </li>
 
-              <li className="footer-link">
+              <li>
                 <a
                   href="https://wa.me/971586023677"
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="Contact Casa Kraft Interiors on WhatsApp"
                   className="transition-colors duration-300 hover:text-[#743e38]"
                 >
                   WhatsApp
@@ -219,7 +245,7 @@ const Footer = () => {
             {/* SOCIAL ICONS */}
             <div
               className="mt-6 flex items-center gap-3"
-              aria-label="Casa Kraft social media links"
+              aria-label="Casa Kraft Interiors social media links"
             >
               {socialLinks.map((social) => {
                 const Icon = social.icon;
@@ -244,8 +270,25 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* BOTTOM BAR */}
-        <div className="footer-animate mt-12 flex flex-col items-center justify-between gap-6 border-t border-white/10 pt-8 text-center lg:flex-row lg:text-left">
+        {/* =========================
+            LEGAL LINKS
+        ========================== */}
+        <div className="mt-12 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 border-t border-white/10 pt-7 lg:justify-start">
+          {legalLinks.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="font-play text-[12px] text-white/45 transition-colors duration-300 hover:text-[#743e38] sm:text-[13px]"
+            >
+              {item.label}
+            </Link>
+          ))}
+        </div>
+
+        {/* =========================
+            BOTTOM BAR
+        ========================== */}
+        <div className="mt-7 flex flex-col items-center justify-between gap-6 border-t border-white/10 pt-8 text-center lg:flex-row lg:text-left">
           {/* LOGO */}
           <Link
             href="/"
@@ -257,19 +300,19 @@ const Footer = () => {
               alt="Casa Kraft Interiors"
               width={150}
               height={55}
-              className="h-auto w-32 brightness-0 invert"
+              className="h-auto w-16 brightness-0 invert"
             />
           </Link>
 
           {/* ADDRESS */}
-          <p className="max-w-[440px] font-play text-[12px] leading-6 text-white/45 sm:text-[13px]">
+          <p className="max-w-[470px] font-play text-[12px] leading-6 text-white/45 sm:text-[13px]">
             The Curve Building, Showroom G11, Sheikh Zayed Service Road,
-            Dubai, UAE
+            Al Quoz 3, Dubai, UAE
           </p>
 
           {/* COPYRIGHT */}
           <p className="font-play text-[12px] text-white/45 sm:text-[13px]">
-            © 2002–{new Date().getFullYear()} Casa Kraft Interiors
+            © {currentYear} Casa Kraft Interiors. All rights reserved.
           </p>
         </div>
       </div>

@@ -4,10 +4,12 @@ import CallButton from "./Componenets/CallButton";
 import HeroSection from "./Componenets/HeroSection";
 import AboutSection from "./Componenets/AboutSection";
 import Services from "./Componenets/Services";
-import WhatWeDo from "./Componenets/WhatWeDo";
+import Projects from "./Componenets/Projects";
+import Process from "./Componenets/Process";
+import CostGuide from "./Componenets/CostGuide";
 import Areas from "./Componenets/Areas";
 
-import BodySection from "./Componenets/BodySection";
+
 import GetInTouch from "./Componenets/GetinTouch";
 import Blogs from "./Componenets/Blogs";
 import OurAuthorities from "./Componenets/OurAuthorities";
@@ -31,9 +33,11 @@ export default function Home() {
       <AboutSection />
       {/* ✅ NEW SERVICES SECTION */}
       <Services />
+      <Projects />
+      <Process />
+      <CostGuide />
       {/* BODY SECTION */}
-<BodySection />
-      <WhatWeDo />
+      
       {/* AREAS */}
       <Areas />
 

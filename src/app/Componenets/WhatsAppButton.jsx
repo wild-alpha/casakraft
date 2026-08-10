@@ -1,11 +1,10 @@
 'use client';
 
-import { useState } from 'react';
 import { FaWhatsapp } from 'react-icons/fa';
 import { gaEvent } from '../lib/ga';
 
 const WhatsAppButton = () => {
-  const [whatsappNumber] = useState('+971586023677');
+  const whatsappNumber = '971586023677';
 
   const handleClick = () => {
     // Fire GA4 conversion event
@@ -14,19 +13,19 @@ const WhatsAppButton = () => {
       event_label: 'floating_whatsapp_button',
     });
 
-    // Format the WhatsApp URL with your number
-    const whatsappUrl = `https://wa.me/${whatsappNumber.replace('+', '')}`;
-
-    // Small delay so the GA4 event can send before opening a new tab
-    setTimeout(() => {
-      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
-    }, 200);
+    // Navigation now happens natively via href below — no setTimeout needed.
+    // window.open() called asynchronously (as it was before) is treated by
+    // most browsers as no longer tied to the user's click, so it was likely
+    // getting popup-blocked on a meaningful share of mobile browsers.
   };
 
   return (
-    <button
+    <a
+      href={`https://wa.me/${whatsappNumber}`}
+      target="_blank"
+      rel="noopener noreferrer"
       onClick={handleClick}
-      className="bg-green-500 hover:bg-green-600 text-white font-bold py-6 px-6 rounded-full flex items-center space-x-2 sm:py-4 sm:px-4 animate-pulse"
+      className="bg-green-500 hover:bg-green-600 text-white font-bold py-6 px-6 rounded-full flex items-center space-x-2 sm:py-4 sm:px-4"
       style={{
         position: 'fixed',
         bottom: '60px',
@@ -36,7 +35,7 @@ const WhatsAppButton = () => {
       aria-label="WhatsApp Casa Kraft Interiors"
     >
       <FaWhatsapp className="text-xl" />
-    </button>
+    </a>
   );
 };
 

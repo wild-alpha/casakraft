@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useId, useState } from "react";
 import { ArrowRight, Minus, Plus } from "lucide-react";
 
 const faqs = [
@@ -29,30 +29,32 @@ const faqs = [
     answer:
       "Yes. Renovation and fit-out work in Dubai typically needs Dubai Municipality approval, and Dubai Civil Defence sign-off for certain works. Casa Kraft manages this as part of the project rather than leaving it to the homeowner. Approval timelines vary by building and scope, and get confirmed during the initial consultation.",
   },
-
   {
     question: "How long does an interior design or renovation project take in Dubai?",
     answer:
       "Timelines depend on scope: a single-room refresh moves much faster than a full villa renovation involving structural or MEP work. Casa Kraft sets a confirmed timeline during the initial consultation, once the property and scope of work are assessed — so there's a fixed schedule before work begins rather than an open-ended estimate.",
   },
-
   {
+    // Range below mirrors the cost table already published on this page.
+    // TODO: confirm both come from the project archive before this indexes —
+    // the FAQ answer and the table must never disagree.
     question: "How much does interior design or renovation cost in Dubai?",
     answer:
-      "Cost depends on property size, scope of work, and finish level — a design-only consultation costs less than a full villa renovation with structural work and premium materials. Casa Kraft provides a project-specific estimate after the initial consultation and site assessment, rather than a flat rate that doesn't reflect the actual property.",
+      "Interior design and renovation in Dubai typically runs AED 150 to 800 per sq ft, depending on scope and finish level. Apartment design and finishes start around AED 150 per sq ft; a full villa design-and-build runs AED 500 to 800 per sq ft; office fit-out sits at AED 200 to 350 per sq ft. Casa Kraft issues a project-specific written estimate after the consultation and site assessment, rather than a flat rate that doesn't reflect the actual property.",
   },
-
- {
+  {
     question: "Can I get a free consultation?",
     answer:
-      "Yes. Casa Kraft offers a free initial consultation by phone, WhatsApp, or in person at the Sheikh Zayed Service Road showroom, to discuss the property, scope, and rough budget before any commitment. Reach out on WhatsApp at +971 58 602 3677, or call +971 58 602 3677, to book one."
+      "Yes. Casa Kraft offers a free initial consultation by phone, WhatsApp, or in person at the Sheikh Zayed Service Road showroom, to discuss the property, scope, and rough budget before any commitment. Reach out on WhatsApp at +971 58 602 3677, or call +971 4 420 8855, to book one.",
   },
-
 ];
 
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  // Once the WebPage node exists in app/page.js, add:
+  //   "@id": "https://casakraftinteriors.ae/#faq",
+  //   isPartOf: { "@id": "https://casakraftinteriors.ae/#webpage" },
   mainEntity: faqs.map(({ question, answer }) => ({
     "@type": "Question",
     name: question,
@@ -63,11 +65,23 @@ const faqSchema = {
   })),
 };
 
+const services = [
+  "Interior Design",
+  "Renovation",
+  "Fit-Out",
+  "Custom Furniture and Joinery",
+  "Other",
+];
+
 function SectionDivider() {
-  return <div className="mt-4 h-[2px] w-20 bg-[#743e38]" />;
+  return <div aria-hidden="true" className="mt-4 h-[2px] w-20 bg-[#743e38]" />;
 }
 
-function FAQItem({ item, isOpen, onClick }) {
+function FAQItem({ item, isOpen, onClick, index }) {
+  const uid = useId();
+  const buttonId = `faq-trigger-${uid}-${index}`;
+  const panelId = `faq-panel-${uid}-${index}`;
+
   return (
     <article
       className={`border transition-colors duration-300 ${
@@ -76,38 +90,59 @@ function FAQItem({ item, isOpen, onClick }) {
           : "border-white/10 bg-[#232323] hover:border-[#743e38]"
       }`}
     >
-      <button
-        type="button"
-        onClick={onClick}
-        aria-expanded={isOpen}
-        className="group flex min-h-[62px] w-full items-center justify-between gap-5 px-5 py-4 text-left sm:px-6"
-      >
-        <h3 className="font-play text-[14px] font-medium leading-6 text-white sm:text-[15px]">
-          {item.question}
-        </h3>
-
-        <span
-          className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border transition-colors duration-300 ${
-            isOpen
-              ? "border-[#743e38] bg-[#743e38] text-white"
-              : "border-white/25 text-white group-hover:border-[#743e38]"
-          }`}
+      {/*
+        The heading wraps the button, not the other way round.
+        <button> only accepts phrasing content, so an <h3> inside it was
+        invalid HTML — and it removed the question from the outline.
+      */}
+      <h3 className="m-0">
+        <button
+          type="button"
+          id={buttonId}
+          onClick={onClick}
+          aria-expanded={isOpen}
+          aria-controls={panelId}
+          className="group flex min-h-[62px] w-full items-center justify-between gap-5 px-5 py-4 text-left font-play text-[14px] font-medium leading-6 text-white sm:px-6 sm:text-[15px]"
         >
-          {isOpen ? (
-            <Minus size={14} strokeWidth={1.5} />
-          ) : (
-            <Plus size={14} strokeWidth={1.5} />
-          )}
-        </span>
-      </button>
+          <span>{item.question}</span>
 
-      {isOpen && (
-        <div className="border-t border-white/10 px-5 py-5 sm:px-6">
-          <p className="max-w-[760px] font-play text-[13px] leading-6 text-white/70 sm:text-[14px]">
-            {item.answer}
-          </p>
+          <span
+            aria-hidden="true"
+            className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border transition-colors duration-300 ${
+              isOpen
+                ? "border-[#743e38] bg-[#743e38] text-white"
+                : "border-white/25 text-white group-hover:border-[#743e38]"
+            }`}
+          >
+            {isOpen ? (
+              <Minus size={14} strokeWidth={1.5} />
+            ) : (
+              <Plus size={14} strokeWidth={1.5} />
+            )}
+          </span>
+        </button>
+      </h3>
+
+      {/*
+        Answer is ALWAYS in the DOM — collapsed with CSS grid rows, never
+        unmounted. Google permits accordion-hidden content; it does not index
+        content that only exists after a click. Verify with View Source:
+        all eight answers must appear in the raw server response.
+      */}
+      <div
+        id={panelId}
+        aria-labelledby={buttonId}
+        className="grid transition-[grid-template-rows] duration-300 ease-out motion-reduce:transition-none"
+        style={{ gridTemplateRows: isOpen ? "1fr" : "0fr" }}
+      >
+        <div className="overflow-hidden">
+          <div className="border-t border-white/10 px-5 py-5 sm:px-6">
+            <p className="max-w-[760px] font-play text-[13px] leading-6 text-white/70 sm:text-[14px]">
+              {item.answer}
+            </p>
+          </div>
         </div>
-      )}
+      </div>
     </article>
   );
 }
@@ -125,7 +160,7 @@ export default function ContactFaqSection() {
   });
 
   const [loading, setLoading] = useState(false);
-  const [status, setStatus] = useState("");
+  const [status, setStatus] = useState(null); // { ok: boolean, message: string }
 
   const handleChange = (event) => {
     const { name, value } = event.target;
@@ -140,7 +175,7 @@ export default function ContactFaqSection() {
     event.preventDefault();
 
     setLoading(true);
-    setStatus("");
+    setStatus(null);
 
     try {
       const payload = {
@@ -167,7 +202,7 @@ export default function ContactFaqSection() {
       const data = await response.json();
 
       if (response.ok && data.ok) {
-        setStatus("Message sent successfully.");
+        setStatus({ ok: true, message: "Message sent successfully." });
 
         setFormData({
           fullName: "",
@@ -178,18 +213,28 @@ export default function ContactFaqSection() {
           message: "",
         });
       } else {
-        setStatus(data.error || "Failed to send message.");
+        setStatus({
+          ok: false,
+          message: data.error || "Failed to send message.",
+        });
       }
     } catch (error) {
       console.error("Contact form error:", error);
-      setStatus("Failed to send message. Please try again.");
+      setStatus({
+        ok: false,
+        message: "Failed to send message. Please try again.",
+      });
     } finally {
       setLoading(false);
     }
   };
 
   const inputClasses =
-    "h-12 border border-white/15 bg-[#232323] px-4 font-play text-[13px] text-white outline-none transition-colors placeholder:text-white/40 focus:border-[#743e38]";
+    "h-12 w-full border border-white/15 bg-[#232323] px-4 font-play text-[13px] text-white outline-none transition-colors placeholder:text-white/40 focus:border-[#743e38]";
+
+  // Visually hidden but announced by screen readers. Placeholders alone fail
+  // WCAG 1.3.1 / 3.3.2 — they disappear on focus and aren't reliably announced.
+  const labelClasses = "sr-only";
 
   return (
     <>
@@ -223,79 +268,107 @@ export default function ContactFaqSection() {
 
               <form onSubmit={handleSubmit} className="mt-7">
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                  <input
-                    type="text"
-                    name="fullName"
-                    value={formData.fullName}
-                    onChange={handleChange}
-                    required
-                    placeholder="Full Name"
-                    className={inputClasses}
-                  />
+                  <div>
+                    <label htmlFor="contact-full-name" className={labelClasses}>
+                      Full name
+                    </label>
+                    <input
+                      id="contact-full-name"
+                      type="text"
+                      name="fullName"
+                      autoComplete="name"
+                      value={formData.fullName}
+                      onChange={handleChange}
+                      required
+                      placeholder="Full Name"
+                      className={inputClasses}
+                    />
+                  </div>
 
-                  <input
-                    type="text"
-                    name="company"
-                    value={formData.company}
-                    onChange={handleChange}
-                    placeholder="Company"
-                    className={inputClasses}
-                  />
+                  <div>
+                    <label htmlFor="contact-company" className={labelClasses}>
+                      Company (optional)
+                    </label>
+                    <input
+                      id="contact-company"
+                      type="text"
+                      name="company"
+                      autoComplete="organization"
+                      value={formData.company}
+                      onChange={handleChange}
+                      placeholder="Company"
+                      className={inputClasses}
+                    />
+                  </div>
 
-                  <input
-                    type="email"
-                    name="email"
-                    value={formData.email}
-                    onChange={handleChange}
-                    required
-                    placeholder="Email Address"
-                    className={inputClasses}
-                  />
+                  <div>
+                    <label htmlFor="contact-email" className={labelClasses}>
+                      Email address
+                    </label>
+                    <input
+                      id="contact-email"
+                      type="email"
+                      name="email"
+                      autoComplete="email"
+                      inputMode="email"
+                      value={formData.email}
+                      onChange={handleChange}
+                      required
+                      placeholder="Email Address"
+                      className={inputClasses}
+                    />
+                  </div>
 
-                  <input
-                    type="tel"
-                    name="phone"
-                    value={formData.phone}
-                    onChange={handleChange}
-                    required
-                    placeholder="Phone Number"
-                    className={inputClasses}
-                  />
+                  <div>
+                    <label htmlFor="contact-phone" className={labelClasses}>
+                      Phone number
+                    </label>
+                    <input
+                      id="contact-phone"
+                      type="tel"
+                      name="phone"
+                      autoComplete="tel"
+                      inputMode="tel"
+                      value={formData.phone}
+                      onChange={handleChange}
+                      required
+                      placeholder="Phone Number"
+                      className={inputClasses}
+                    />
+                  </div>
                 </div>
 
+                <label htmlFor="contact-service" className={labelClasses}>
+                  Service required
+                </label>
                 <select
+                  id="contact-service"
                   name="service"
                   value={formData.service}
                   onChange={handleChange}
                   required
-                  className="mt-3 h-12 w-full appearance-none border border-white/15 bg-[#232323] px-4 font-play text-[13px] text-white/60 outline-none transition-colors focus:border-[#743e38]"
+                  className={`mt-3 h-12 w-full appearance-none border border-white/15 bg-[#232323] px-4 font-play text-[13px] outline-none transition-colors focus:border-[#743e38] ${
+                    formData.service ? "text-white" : "text-white/60"
+                  }`}
                 >
                   <option value="" disabled>
                     Select Service
                   </option>
 
-                  <option value="Interior Design">
-                    Interior Design
-                  </option>
-
-                  <option value="Renovation">
-                    Renovation
-                  </option>
-
-                  <option value="Fit-Out">
-                    Fit-Out
-                  </option>
-
-                  <option value="Custom Furniture and Joinery">
-                    Custom Furniture &amp; Joinery
-                  </option>
-
-                  <option value="Other">
-                    Other
-                  </option>
+                  {services.map((service) => (
+                    <option key={service} value={service}>
+                      {service === "Custom Furniture and Joinery"
+                        ? "Custom Furniture & Joinery"
+                        : service}
+                    </option>
+                  ))}
                 </select>
 
+                <label htmlFor="contact-message" className={labelClasses}>
+                  Your message (optional)
+                </label>
                 <textarea
+                  id="contact-message"
                   name="message"
                   value={formData.message}
                   onChange={handleChange}
@@ -307,44 +380,55 @@ export default function ContactFaqSection() {
                 <button
                   type="submit"
                   disabled={loading}
+                  aria-describedby="contact-form-status"
                   className="group mt-3 flex min-h-[48px] w-full items-center justify-center gap-4 border border-[#743e38] bg-transparent px-6 font-play text-[12px] font-medium uppercase tracking-[0.14em] text-white transition-colors duration-300 hover:bg-[#743e38] disabled:cursor-not-allowed disabled:opacity-60"
                 >
-                  <span>
-                    {loading ? "Sending..." : "Send Message"}
-                  </span>
+                  <span>{loading ? "Sending..." : "Send Message"}</span>
 
                   <ArrowRight
                     size={16}
                     strokeWidth={1.5}
+                    aria-hidden="true"
                     className="transition-transform duration-300 group-hover:translate-x-1"
                   />
                 </button>
 
-                {status && (
-                  <p className="mt-3 text-center font-play text-[12px] text-white/70">
-                    {status}
-                  </p>
-                )}
+                {/* Live region is always present so submit results are announced. */}
+                <p
+                  id="contact-form-status"
+                  role="status"
+                  aria-live="polite"
+                  className={`mt-3 min-h-[18px] text-center font-play text-[12px] ${
+                    status && !status.ok ? "text-[#e29a90]" : "text-white/70"
+                  }`}
+                >
+                  {status ? status.message : ""}
+                </p>
               </form>
             </div>
           </div>
 
-         {/* MAP */}
-<div className="relative min-h-[360px] overflow-hidden bg-[#232323] sm:min-h-[440px] lg:min-h-[520px]">
-  <iframe
-    title="Casa Kraft Interiors location in Al Quoz, Dubai"
-    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3611.193365041701!2d55.232408974836254!3d25.162947933088116!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f694369e42fff%3A0x7d088a84ce75732a!2sInterior%20Design%20Company%20Dubai%20-%20Casa%20Kraft%20Interiors!5e0!3m2!1sen!2s!4v1779581674188!5m2!1sen!2s"
-    className="h-full min-h-[360px] w-full border-0 sm:min-h-[440px] lg:min-h-[520px]"
-    loading="lazy"
-    allowFullScreen
-    referrerPolicy="no-referrer-when-downgrade"
-  />
-</div>
-      
+          {/* MAP */}
+          <div className="relative min-h-[360px] overflow-hidden bg-[#232323] sm:min-h-[440px] lg:min-h-[520px]">
+            {/*
+              Display label in the !2s parameter now matches the current GBP name.
+              It previously carried the old keyword-stuffed listing name.
+              Confirm this still renders the correct pin after deploy — if the
+              embed breaks, regenerate it from Google Maps > Share > Embed a map.
+            */}
+            <iframe
+              title="Casa Kraft Interiors location in Al Quoz, Dubai"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3611.193365041701!2d55.232408974836254!3d25.162947933088116!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f694369e42fff%3A0x7d088a84ce75732a!2sCasa%20Kraft%20Interiors!5e0!3m2!1sen!2s!4v1779581674188!5m2!1sen!2s"
+              className="h-full min-h-[360px] w-full border-0 sm:min-h-[440px] lg:min-h-[520px]"
+              loading="lazy"
+              allowFullScreen
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
         </div>
 
         {/* SEPARATOR */}
-        <div className="h-px w-full bg-white/10" />
+        <div aria-hidden="true" className="h-px w-full bg-white/10" />
 
         {/* FAQ SECTION */}
         <div className="mx-auto grid w-full max-w-[1400px] gap-10 px-5 py-12 sm:px-8 lg:grid-cols-[0.72fr_1.28fr] lg:gap-14 lg:px-14 lg:py-16">
@@ -380,11 +464,10 @@ export default function ContactFaqSection() {
               <FAQItem
                 key={item.question}
                 item={item}
+                index={index}
                 isOpen={openIndex === index}
                 onClick={() =>
-                  setOpenIndex((current) =>
-                    current === index ? null : index
-                  )
+                  setOpenIndex((current) => (current === index ? null : index))
                 }
               />
             ))}

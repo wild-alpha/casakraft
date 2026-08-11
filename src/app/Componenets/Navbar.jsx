@@ -15,15 +15,15 @@ const navLinks = [
   },
   {
     label: "SERVICES",
-    href: "/services",
+    href: "/",
     dropdown: [
       {
         label: "Interior Design",
-        href: "/services/interior-design",
+        href: "/interior-design-dubai",
       },
       {
         label: "Renovation",
-        href: "/services/renovation",
+        href: "/renovation-dubai",
       },
     ],
   },

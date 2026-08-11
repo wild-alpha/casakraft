@@ -1,7 +1,13 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
-import React from 'react';
+import React, { useState } from 'react';
+
+// Swiper Component اور Styles (Pagination اور Navigation دونوں کو ہٹا دیا گیا ہے)
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Autoplay } from 'swiper/modules';
+import 'swiper/css';
 
 const stats = [
   { value: "8+", label: "Trusted Years" },
@@ -12,182 +18,410 @@ const stats = [
 
 const services = [
   {
-    title: "→ Living Room Interior Design",
+    title: "Living Room Interior Design",
+    image: "/images/livingI.jpeg",
     desc: "The interior designs of living rooms involve creating a well-balanced interior by planning their layout, natural light flow, and use of materials consistent throughout the house. Casa Kraft designs layouts for seating, walls, and ceilings according to the individual floor plan of each villa and not based on templates. Contemporary, modern, or classic interior design direction can be chosen based on the client's brief.",
   },
   {
-  title: "→ Bedroom Design",
-  desc: (
-    <>
-      <a 
-        href="https://casakraftinteriors.ae/bedroom-interior-design-trends" 
-        className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
-      >
-        Bedroom interior design
-      </a>{" "}
-      includes making wardrobes and headboards from scratch and providing them with proper lighting. The layout of ensuite bathrooms, walk-in closets, and ensuring consistent materials and finishes used in the bedroom and bathroom is done at once.
-    </>
-  ),
-},
+    title: "Bedroom Design",
+    image: "/images/bedroomI.jpeg",
+    desc: (
+      <>
+        <a 
+          href="https://casakraftinteriors.ae/bedroom-interior-design-trends" 
+          className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
+        >
+          Bedroom interior design
+        </a>{" "}
+        includes making wardrobes and headboards from scratch and providing them with proper lighting. The layout of ensuite bathrooms, walk-in closets, and ensuring consistent materials and finishes used in the bedroom and bathroom is done at once.
+      </>
+    ),
+  },
   {
-     title: "→ Majlis Interior Design",
+    title: "Majlis Interior Design",
+    image: "/images/majlisI.jpeg",
     desc: "The interior design of a majlis is created in such a way that it becomes an elegant reception area where you receive your family and guests, usually with Arabic/classic style and custom seating and guest entrance, which is usually asked for by most people in Dubai.",
   },
   {
-    title: "→ Kitchen Interior Design",
+    title: "Kitchen Interior Design",
+    image: "/images/kitchenI.jpeg",
     desc: (
-    <>
-      <a 
-        href="https://casakraftinteriors.ae/kitchen-interior-design-in-dubai" 
-        className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
-      >
-        Interior designs of kitchens
-      </a>{" "}
-      combine aesthetically pleasing features with utility. Custom cabinetry, spacious islands, premium countertops, and integrated appliances made in our in-house joinery shop give the perfect finish to the kitchens of the villas.
-    </>
-  ),
+      <>
+        <a 
+          href="https://casakraftinteriors.ae/kitchen-interior-design-in-dubai" 
+          className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
+        >
+          Interior designs of kitchens
+        </a>{" "}
+        combine aesthetically pleasing features with utility. Custom cabinetry, spacious islands, premium countertops, and integrated appliances made in our in-house joinery shop give the perfect finish to the kitchens of the villas.
+      </>
+    ),
   },
   {
-    title: "→ Dining Room, Outdoor Living & Home Theatre Design",
+    title: "Dining Room, Outdoor Living & Home Theatre Design",
+    image: "/images/diningI.jpeg",
     desc: "We provide the design of dining rooms that are made for both family life and parties. Our outdoor and terrace design is an extension of interior style to gardens, terraces, and lounges around the swimming pool, while the home theatre design of our villa offers optimal layout, finishes that have good acoustics, lighting, and comfortable seating for entertainment.",
   },
   {
-    title: "→ Guest Rooms & Kids’ Rooms Design",
+    title: "Guest Rooms & Kids’ Rooms Design",
+    image: "/images/kidsI.jpeg",
     desc: "Our interior design of the guest rooms creates cozy spaces with a luxurious hotel-like look. If you have a growing family, then we can provide modern interior design of the kids' rooms in Dubai with the use of safe materials, flexible layout, storage solutions, a study area, and fun design.",
   },
   {
-    title: "→ Bathroom interior design",
+    title: "Bathroom interior design",
+    image: "/images/bathroomI.jpeg",
     desc: "The bathroom interiors of our villas are a creation of luxurious spa-like spaces with high-quality tiles, vanity, sanitary fixtures, storage space, and waterproofing. Every bathroom design is coordinated with adjacent spaces of the house.",
   },
   {
-    title: "→ Swimming Pool Interior Design",
+    title: "Swimming Pool Interior Design",
+    image: "/images/poolI.jpeg",
     desc: (
-    <>
-      
-     The swimming pool interior design is all about making poolside living more enjoyable with superior decking, attractive outdoor furniture, shady sitting areas, stylish lighting, and landscaping elements. The outdoor space will match the overall interior design concept of your home, while the structural pool building can be entrusted to our{" "}
-     <a 
-        href="https://casakraftinteriors.ae/landscape-dubai" 
-        className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
-      >
-        landscaping and swimming pool departments.
-      </a>
-    </>
-  ),
+      <>
+        The swimming pool interior design is all about making poolside living more enjoyable with superior decking, attractive outdoor furniture, shady sitting areas, stylish lighting, and landscaping elements. The outdoor space will match the overall interior design concept of your home, while the structural pool building can be entrusted to our{" "}
+        <a 
+          href="https://casakraftinteriors.ae/landscape-dubai" 
+          className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
+        >
+          landscaping and swimming pool departments.
+        </a>
+      </>
+    ),
   },
   {
-    title: "→ Custom Furniture, Joinery & Lighting Design",
+    title: "Custom Furniture, Joinery & Lighting Design",
+    image: "/images/customI.jpeg",
     desc: (
-    <>
-      
-    We have our own craftsmen who design and create{" "}
-     <a 
-        href="https://casakraftinteriors.ae/custom-furniture-joinery-dubai" 
-        className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
-      >
-       custom furniture pieces
-      </a>{" "}
-      , joinery, and even cabinets that will fit perfectly in each room according to its size. Added to the professional design of the villa lighting, which involves ambient, task, and accent lighting, everything comes together into a perfect interior design solution.
-    </>
-  ),
+      <>
+        We have our own craftsmen who design and create{" "}
+        <a 
+          href="https://casakraftinteriors.ae/custom-furniture-joinery-dubai" 
+          className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
+        >
+          custom furniture pieces
+        </a>{" "}
+        , joinery, and even cabinets that will fit perfectly in each room according to its size. Added to the professional design of the villa lighting, which involves ambient, task, and accent lighting, everything comes together into a perfect interior design solution.
+      </>
+    ),
   },
   {
-    title: "→ 3D Rendering, Visualization & Villa Space Planning",
+    title: "3D Rendering, Visualization & Villa Space Planning",
+    image: "/images/renderI.jpeg",
     desc: "Before beginning implementation, we offer you our detailed 3D rendering, visualization, and space planning for your villa. Through this process, you can see each room before starting the building work and make sure every aspect is approved by you.",
   },
-  
 ];
 
 const PenthouseId = () => {
-  return (
-    <section className="bg-[#111111] text-[#CFCFCF] px-4 sm:px-10 md:px-16 lg:px-20 py-16 font-play">
-      <div className="mx-auto flex flex-col gap-16 max-w-7xl">
+  const [selectedService, setSelectedService] = useState(null);
 
-        {/* TRUST BAR */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+  return (
+    <section className="bg-[#111111] text-[#CFCFCF] px-4 sm:px-8 md:px-14 lg:px-20 py-16 font-play space-y-20">
+      <div className="mx-auto flex flex-col gap-20 max-w-7xl">
+
+        {/* 1. TOP STATS BAR */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 border-b border-[#2E2E2E] pb-10">
           {stats.map((item, i) => (
             <div
               key={i}
-              className="text-center border border-[#4e2825] bg-[#181818]/95 backdrop-blur-lg py-6 px-4 rounded-sm shadow-xl transition-all duration-300 hover:border-[#743e38]"
+              className={`text-center py-4 px-2 ${
+                i !== stats.length - 1 ? "md:border-r border-[#2E2E2E]" : ""
+              }`}
             >
-              <p className="font-play text-3xl md:text-4xl font-normal text-white tracking-wide">
+              <p className="font-play text-2xl md:text-3xl font-semibold text-white tracking-wide">
                 {item.value}
               </p>
-              <p className="text-[10px] text-[#CFCFCF]/80 mt-2 uppercase tracking-[0.2em] font-normal">
+              <p className="text-[10px] sm:text-xs text-[#CFCFCF]/70 mt-1 uppercase tracking-widest font-normal">
                 {item.label}
               </p>
             </div>
           ))}
         </div>
 
-        {/* MAIN HEADING & INTRO */}
-        <div className="space-y-8 max-w-4xl mx-auto text-left">
-          <h2 className="font-play text-[32px] sm:text-[38px] md:text-[44px] font-normal text-white text-center leading-[1.15] tracking-[-0.02em]">
-            Villa Interior Design in Dubai
-          </h2>
-
-          <div className="text-sm sm:text-[16px] leading-[1.6] text-white/90 space-y-4 font-normal text-center">
-            <p>
-             Planning a luxurious villa in Dubai? Our expert villa interior design in Dubai service can assist you in creating an elegant and functional living space by making sure that your lifestyle is captured in those designs, along with maximum comfort and aesthetics. <a 
-                href="https://casakraftinteriors.ae/" 
-                className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
-              >
-                Casa Kraft Interior Design & Renovation
-              </a> is a Dubai-based interior design and renovation company offering bespoke villa interior design and comprehensive services such as space planning, joinery, furniture and accessories, lighting, and interior fit-out. With 8+ years of experience and completion of 200+ residential projects, we provide luxurious villa interiors in unparalleled perfection.
-            </p>
+        {/* 2. MAIN INTRO SECTION */}
+        <div className="space-y-12">
+          <div className="text-center max-w-3xl mx-auto space-y-3">
+            <h2 className="font-play text-3xl md:text-4xl text-white font-normal tracking-wide">
+              Villa Interior Design in Dubai
+            </h2>
           </div>
 
-          {/* KEY FACTS SECTION */}
-          <div className="bg-[#181818]/95 backdrop-blur-lg border border-[#4e2825] p-6 md:p-10 rounded-sm shadow-xl mt-12">
-            <h3 className="font-play text-xl md:text-2xl text-white mb-6 font-normal border-b border-[#4e2825] pb-4 tracking-wide">
-              Key Facts
-            </h3>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            
+            {/* Left Content */}
+            <div className="lg:col-span-6 space-y-6">
+              <p className="text-xs sm:text-sm leading-relaxed text-[#CFCFCF]/90">
+                Planning a luxurious villa in Dubai? Our expert villa interior design in Dubai service can assist you in creating an elegant and functional living space by making sure that your lifestyle is captured in those designs, along with maximum comfort and aesthetics.{" "}
+                <a 
+                  href="https://casakraftinteriors.ae/" 
+                  className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
+                >
+                  Casa Kraft Interior Design & Renovation
+                </a>{" "}
+                is a Dubai-based interior design and renovation company offering bespoke villa interior design and comprehensive services such as space planning, joinery, furniture and accessories, lighting, and interior fit-out. With 8+ years of experience and completion of 200+ residential projects, we provide luxurious villa interiors in unparalleled perfection.
+              </p>
 
-            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-5 text-xs md:text-sm text-[#CFCFCF] font-normal">
-              {[
-                { bold: "8+ Years", text: "of designing luxury villas across Dubai" },
-                { bold: "200+ residential projects", text: "completed across Dubai" },
-                { bold: "100+ in-house designers,", text: " engineers, and craftsmen" },
-             { bold: "Dedicated project", text: " manager from consultation to turnkey handover" },
-             { bold: "Showroom located at The Curve Building", text: "Showroom G11, Sheikh Zayed Service Road, Dubai" },
-             { bold: "Complete interior design", text: "fit-out, and custom joinery under one company In-house approvals for Dubai Municipality, Dubai Civil Defence, Trakhees, DDA, Nakheel, and Emaar" },
-              ].map((fact, index) => (
-                <li key={index} className="flex items-start gap-3">
-                  <span className="text-[#743e38] font-semibold mt-0.5">✓</span>
-                  <span>
-                    <b className="text-white font-medium">{fact.bold}</b> {fact.text}
-                  </span>
-                </li>
-              ))}
-            </ul>
+              {/* Key Facts List */}
+              <div className="bg-[#181818]/95 border border-[#2E2E2E] p-6 rounded-sm shadow-xl">
+                <h3 className="font-play text-lg text-white mb-4 font-normal border-b border-[#2E2E2E] pb-2">
+                  Key Facts
+                </h3>
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-3 text-xs text-[#CFCFCF]">
+                  {[
+                    { bold: "8+ Years", text: "of designing luxury villas across Dubai" },
+                    { bold: "200+ residential projects", text: "completed across Dubai" },
+                    { bold: "100+ in-house designers,", text: "engineers, and craftsmen" },
+                    { bold: "Dedicated project", text: " manager from consultation to turnkey handover" },
+                    { bold: "Showroom located at The Curve Building", text: "Showroom G11, Sheikh Zayed Service Road, Dubai" },
+                    { bold: "Complete interior design,", text: " fit-out, and custom joinery under one company" },
+                    { bold: "In-house approvals for Dubai Municipality,", text: " Dubai Civil Defence, Trakhees, DDA, Nakheel, and Emaar" },
+                  ].map((fact, index) => (
+                    <li key={index} className="flex items-start gap-2">
+                      <span className="text-[#743e38]">✓</span>
+                      <span>
+                        <b className="text-white font-medium">{fact.bold}</b> {fact.text}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="pt-2">
+                <a
+                  href="/contact-us"
+                  className="inline-block bg-[#743e38] text-white text-xs uppercase tracking-widest px-8 py-3.5 font-medium rounded-xs hover:bg-[#4e2825] transition-colors duration-300 shadow-lg"
+                >
+                  Contact Us
+                </a>
+              </div>
+            </div>
+
+            {/* Right Side Bento Grid Collage */}
+           <div className="lg:col-span-6 grid grid-cols-12 gap-4 h-[420px]">
+  <div className="col-span-7 relative h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
+    <Image
+      src="/images/villa-master-bedroom-dubai.jpeg"
+      alt="Bespoke master bedroom interior design with warm lighting and walk-in wardrobe in Dubai"
+      fill
+      className="object-cover"
+    />
+  </div>
+
+  <div className="col-span-5 grid grid-rows-2 gap-4 h-full">
+    <div className="relative h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
+      <Image
+        src="/images/villa-dining-room-dubai.jpeg"
+        alt="Luxury marble dining table and custom joinery in Dubai villa interior"
+        fill
+        className="object-cover"
+      />
+    </div>
+    <div className="relative h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
+      <Image
+        src="/images/villa-living-room-dubai.jpeg"
+        alt="Modern luxury villa living room interior design in Dubai with double height glass windows"
+        fill
+        className="object-cover"
+      />
+    </div>
+  </div>
+</div>
+
           </div>
         </div>
 
-        {/* SERVICES SECTION */}
-        <div className="space-y-12">
-          <div className="text-center max-w-3xl mx-auto space-y-3">
-            <h2 className="font-play text-2xl md:text-[36px] font-normal text-white tracking-[-0.01em]">
+        {/* 3. SERVICES SLIDER SECTION */}
+        <div className="space-y-10">
+          <div className="text-center max-w-2xl mx-auto space-y-3">
+            <h2 className="font-play text-2xl sm:text-3xl md:text-4xl text-white font-normal">
               Villa Interior Design Services in Dubai
             </h2>
-            <p className="text-xs sm:text-sm leading-[1.6] text-[#CFCFCF]/90 font-normal">
+            <p className="text-xs sm:text-sm text-[#CFCFCF]/80">
               Luxury Dubai villa interior design is the whole procedure of designing the modern villa interior. From the stage of conception all the way to final delivery, Casa Kraft Interior Design & Renovation will take care of it all in order to make it easy for you.
             </p>
           </div>
 
-          {/* SERVICES GRID */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {/* Swiper Slider without Arrows and Dots */}
+          <Swiper
+            modules={[Autoplay]}
+            spaceBetween={24}
+            slidesPerView={1}
+            autoplay={{ delay: 4000, disableOnInteraction: false }}
+            breakpoints={{
+              640: { slidesPerView: 2 },
+              1024: { slidesPerView: 3 },
+              1280: { slidesPerView: 4 },
+            }}
+            className="custom-swiper-theme !items-stretch"
+          >
             {services.map((item, i) => (
-              <div
-                key={i}
-                className="bg-[#181818]/95 backdrop-blur-lg border border-[#4e2825] p-7 rounded-sm transition-all duration-300 hover:border-[#743e38] shadow-lg"
+              <SwiperSlide key={i} className="!h-auto flex">
+                <div
+                  onClick={() => setSelectedService(item)}
+                  className="bg-[#181818]/90 border border-[#2E2E2E] rounded-sm overflow-hidden flex flex-col w-full h-full hover:border-[#743e38] transition-all duration-300 group shadow-lg cursor-pointer"
+                >
+                  <div className="relative h-48 w-full shrink-0 overflow-hidden">
+                    <Image
+                      src={item.image}
+                      alt={item.title}
+                      fill
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                    {/* Hover effect overlay */}
+                    <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                      <span className="text-[10px] text-white bg-[#743e38] px-3 py-1 uppercase tracking-widest rounded-xs">
+                        View Details
+                      </span>
+                    </div>
+                  </div>
+                  <div className="p-5 flex-1 flex flex-col justify-between text-center bg-[#181818]">
+                    <div>
+                      <h3 className="font-play text-white font-medium text-base mb-2 group-hover:text-[#743e38] transition-colors">
+                        {item.title}
+                      </h3>
+                      <div className="text-xs text-[#CFCFCF]/70 leading-relaxed line-clamp-3">
+                        {typeof item.desc === 'string' ? <p>{item.desc}</p> : item.desc}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </SwiperSlide>
+            ))}
+          </Swiper>
+
+          {/* Full Details Modal (When clicked) */}
+          {selectedService && (
+            <div 
+              className="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6 overflow-y-auto"
+              onClick={() => setSelectedService(null)}
+            >
+              <div 
+                className="bg-[#181818] border border-[#2E2E2E] max-w-3xl w-full rounded-sm overflow-hidden shadow-2xl relative my-auto"
+                onClick={(e) => e.stopPropagation()}
               >
-                <h3 className="font-play text-white font-normal mb-3 text-base sm:text-lg tracking-wide">
-                  {item.title}
-                </h3>
-                <div className="text-[#CFCFCF] text-xs sm:text-sm leading-[1.65] font-normal space-y-2">
-                  {typeof item.desc === 'string' ? <p>{item.desc}</p> : item.desc}
+                {/* Close Button */}
+                <button
+                  onClick={() => setSelectedService(null)}
+                  className="absolute top-4 right-4 z-10 bg-black/60 hover:bg-[#743e38] text-white w-8 h-8 rounded-full flex items-center justify-center transition-colors text-sm"
+                >
+                  ✕
+                </button>
+
+                {/* Large Image View */}
+                <div className="relative h-64 sm:h-80 md:h-96 w-full bg-black">
+                  <Image
+                    src={selectedService.image}
+                    alt={selectedService.title}
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+
+                {/* Full Content View */}
+                <div className="p-6 sm:p-8 space-y-4 max-h-[40vh] overflow-y-auto">
+                  <h3 className="font-play text-xl sm:text-2xl text-white font-medium border-b border-[#2E2E2E] pb-3">
+                    {selectedService.title}
+                  </h3>
+                  <div className="text-xs sm:text-sm text-[#CFCFCF] leading-relaxed space-y-3 font-light">
+                    {typeof selectedService.desc === 'string' ? (
+                      <p>{selectedService.desc}</p>
+                    ) : (
+                      selectedService.desc
+                    )}
+                  </div>
                 </div>
               </div>
-            ))}
+            </div>
+          )}
+        </div>
+
+       {/* 4. COST / CALLOUT SECTION */}
+        <div className="bg-[#181818]/90 border border-[#2E2E2E] p-6 sm:p-8 md:p-12 rounded-sm shadow-xl space-y-8">
+          
+
+          {/* PROJECT COST SECTION: TABLE ON LEFT, PICTURE ON RIGHT */}
+          <div className="pt-6  space-y-6">
+            <div className="space-y-2">
+              <h3 className="font-play text-xl sm:text-2xl text-white font-medium">
+                Project Cost
+              </h3>
+              <p className="text-xs sm:text-sm text-[#CFCFCF]/90 leading-relaxed">
+                Villa interior pricing in Dubai varies by villa size, material grade, and how many rooms are included in scope. The table below gives estimated cost ranges to help with initial budgeting — Casa Kraft confirms the exact figure with an itemized quote after the site visit and 3D design stage.
+              </p>
+            </div>
+
+            {/* GRID CONTAINER FOR TABLE + IMAGE */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+              
+              {/* LEFT SIDE: TABLE & WARNING (8 COLUMNS ON LARGE SCREENS) */}
+              <div className="lg:col-span-8 flex flex-col justify-between space-y-4">
+                <div className="overflow-x-auto border border-[#2E2E2E] rounded-sm">
+                  <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead>
+                      <tr className="bg-[#111111] text-white font-play border-b border-[#2E2E2E]">
+                        <th className="p-3.5 border-r border-[#2E2E2E]">Scope</th>
+                        <th className="p-3.5 border-r border-[#2E2E2E]">What's Included</th>
+                        <th className="p-3.5">Estimated Cost (AED)</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-[#2E2E2E] text-[#CFCFCF]">
+                      <tr className="hover:bg-[#222222]/50 transition-colors">
+                        <td className="p-3.5 font-medium text-white border-r border-[#2E2E2E]">Single-Room Refresh</td>
+                        <td className="p-3.5 border-r border-[#2E2E2E]">One room (e.g. majlis-only or kitchen-only) — design, materials, furniture</td>
+                        <td className="p-3.5 font-mono text-white whitespace-nowrap">25,000 – 60,000</td>
+                      </tr>
+                      <tr className="hover:bg-[#222222]/50 transition-colors">
+                        <td className="p-3.5 font-medium text-white border-r border-[#2E2E2E]">Multi-Room Package</td>
+                        <td className="p-3.5 border-r border-[#2E2E2E]">Selected rooms (e.g. living + dining + bedrooms) under one design concept</td>
+                        <td className="p-3.5 font-mono text-white whitespace-nowrap">80,000 – 200,000</td>
+                      </tr>
+                      <tr className="hover:bg-[#222222]/50 transition-colors">
+                        <td className="p-3.5 font-medium text-white border-r border-[#2E2E2E]">Full-Villa Turnkey</td>
+                        <td className="p-3.5 border-r border-[#2E2E2E]">Every room — living, bedrooms, kitchen, bathrooms, majlis, outdoor, pool styling</td>
+                        <td className="p-3.5 font-mono text-white whitespace-nowrap">350,000 – 900,000+</td>
+                      </tr>
+                      <tr className="hover:bg-[#222222]/50 transition-colors">
+                        <td className="p-3.5 font-medium text-white border-r border-[#2E2E2E]">Add-On Services</td>
+                        <td className="p-3.5 border-r border-[#2E2E2E]">Custom joinery, lighting design, 3D rendering, approvals handling</td>
+                        <td className="p-3.5 font-mono text-white whitespace-nowrap">5,000 – 40,000 per item</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                {/* WARNING NOTE */}
+                <p className="text-xs text-[#CFCFCF]/70 italic bg-[#111111] p-3 rounded-xs border border-[#2E2E2E]">
+                  ⚠️ These are estimated market ranges for budgeting purposes only. Confirm current rate card figures with Casa Kraft before publishing.
+                </p>
+              </div>
+
+              {/* RIGHT SIDE: IMAGE (4 COLUMNS ON LARGE SCREENS) */}
+              <div className="lg:col-span-4 relative min-h-[320px] rounded-sm overflow-hidden border border-[#2E2E2E]">
+                <Image
+                  src="/images/villa-interior-design-cost-dubai.jpeg"
+                  alt="Luxury interior design material samples and blueprints for villa project cost estimation in Dubai"
+                  fill
+                  className="object-cover"
+                />
+                <div className="absolute bottom-0 right-0 bg-[#743e38] text-white p-4 text-center min-w-[130px] shadow-lg">
+                  <p className="text-lg font-bold">200+</p>
+                  <p className="text-[10px] uppercase tracking-wider">Projects Done</p>
+                </div>
+              </div>
+
+            </div>
+
+            {/* BUTTON */}
+            <div className="pt-2">
+              <a
+                href="/contact-us"
+                className="inline-block bg-[#743e38] text-white text-xs uppercase tracking-widest px-8 py-3 font-medium rounded-xs hover:bg-[#4e2825] transition-colors duration-300"
+              >
+                Contact Now
+
+
+                
+              </a>
+            </div>
+
           </div>
         </div>
 

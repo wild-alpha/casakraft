@@ -72,8 +72,8 @@ const Hero = () => {
   return (
     <div className="relative w-full h-auto md:h-[500px] lg:h-[550px] overflow-hidden bg-[#111111]">
       <Image
-        src="/images/Penthouse.jpeg"
-        alt="Luxury Penthouse Interior Design in Palm Jumeirah Dubai"
+        src="/images/luxury-penthouse-interior-design-palm-jumeirah-dubai.jpeg"
+        alt="Ultra-luxurious penthouse interior design in Palm Jumeirah Dubai featuring double-height glass windows and bespoke modern furniture by Casa Kraft"
         width={1920}
         height={1080}
         priority
@@ -89,7 +89,7 @@ const Hero = () => {
           </h1>
 
           <p className="mt-3 max-w-[550px] font-play text-[16px] font-normal leading-[1.45] text-white/95 sm:text-[18px] lg:text-[19px]">
-            Transform your luxury penthouse with Casa Kraft Interiors. We deliver bespoke penthouse interior design, custom joinery, 3D visualization, and complete turnkey fit-out solutions in Palm Jumeirah, Dubai.
+           Transform your luxury penthouse with Casa Kraft Interiors. We deliver bespoke penthouse interior design, custom joinery, 3D visualization, and complete turnkey fit-out solutions in Palm Jumeirah, Dubai.
           </p>
           <div className="mt-9 flex flex-wrap items-center gap-5">
             <Link
@@ -103,7 +103,7 @@ const Hero = () => {
 
         <form
           onSubmit={handleSubmit}
-          className="w-full max-w-sm mt-10 bg-[#181818]/95 backdrop-blur-lg border border-[#4e2825] shadow-2xl p-4 md:p-10 rounded-sm"
+          className="w-full max-w-sm mt-10 bg-[#181818]/95 backdrop-blur-lg border border-[#2E2E2E] shadow-2xl p-4 md:p-10 rounded-sm"
         >
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             <div>
@@ -118,7 +118,7 @@ const Hero = () => {
                 onChange={handleChange}
                 required
                 placeholder="First Name"
-                className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#4e2825] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
+                className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#2E2E2E] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
               />
             </div>
 
@@ -133,7 +133,7 @@ const Hero = () => {
                 value={formData.lastName}
                 onChange={handleChange}
                 placeholder="Last Name"
-                className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#4e2825] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
+                className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#2E2E2E] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
               />
             </div>
 
@@ -149,7 +149,7 @@ const Hero = () => {
                 onChange={handleChange}
                 required
                 placeholder="Email"
-                className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#4e2825] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
+                className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#2E2E2E] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
               />
             </div>
 
@@ -165,7 +165,7 @@ const Hero = () => {
                 onChange={handleChange}
                 required
                 placeholder="Phone"
-                className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#4e2825] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
+                className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#2E2E2E] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
               />
             </div>
           </div>
@@ -181,7 +181,7 @@ const Hero = () => {
               onChange={handleChange}
               rows={3}
               placeholder="Tell us about your penthouse project..."
-              className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#4e2825] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
+              className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#2E2E2E] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
             />
           </div>
 
@@ -189,7 +189,7 @@ const Hero = () => {
           <button
             type="submit"
             disabled={loading}
-            className="w-full mt-4 bg-transparent hover:bg-[#4e2825] text-white border-2 border-[#4e2825] hover:border-[#743e38] py-3 rounded-sm font-semibold text-xs uppercase tracking-widest transition duration-300 disabled:opacity-70 cursor-pointer"
+            className="w-full mt-4 bg-transparent hover:bg-[#4e2825] text-white border-2 border-[#2E2E2E] hover:border-[#743e38] py-3 rounded-sm font-semibold text-xs uppercase tracking-widest transition duration-300 disabled:opacity-70 cursor-pointer"
           >
             {loading ? "Sending..." : "Get Started"}
           </button>

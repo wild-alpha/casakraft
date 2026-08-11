@@ -41,7 +41,7 @@ const TestimonialCarousel = () => {
     >
       <div className="relative bg-[#121212] border border-[#2E2E2E] p-6 sm:p-10 rounded-none space-y-6 shadow-2xl">
         <div className="text-center">
-          <p className="text-[11px] font-light text-[#2E2E2E] uppercase tracking-[0.25em] mb-1">
+          <p className="text-[11px] font-light text-[#4e2825] uppercase tracking-[0.25em] mb-1">
             TESTIMONIALS
           </p>
           <h2 className="text-2xl md:text-3xl font-serif text-white font-normal">

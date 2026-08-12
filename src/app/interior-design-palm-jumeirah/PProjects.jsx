@@ -17,8 +17,8 @@ const services = [
   },
   {
     title: "Penthouse Interior Design palm jumeirah",
-    bgImage: "/images/penthouse-design.png",
-    link: "/penthouse-interior-palm-jumeirah",
+    bgImage: "/images/luxury-penthouse-interior-design-palm-jumeirah-dubai.jpeg",
+    link: "/penthouse-interior-design-palm-jumeirah",
   },
   {
     title: "Villa Interior Design palm jumeirah",

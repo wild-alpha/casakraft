@@ -169,7 +169,7 @@ const serviceAreas = [
   { title: "Downtown Dubai", link: "/interior-design-downtown-dubai" },
  { title: "Bluewaters Dubai", link: "/interior-design-bluewaters-dubai" },
   { title: "Dubai Creek Harbour" , link: "/interior-design-dubai-creek-harbour"},
-  { title: "Jumeirah Lake Towers" },
+  
 ];
 
 const faqs = [
@@ -220,7 +220,7 @@ const DProjects = () => {
         <div className="relative w-full h-[120px] mb-6 border-b border-[#2E2E2E] overflow-hidden">
           <Image src="/images/3d-villa-design-and-execution-dubai.jpeg" alt="3D design visualization and execution stage for luxury villa interior design in Dubai" fill className="object-cover opacity-60" />
           <div className="absolute inset-0 bg-black/50 flex items-center justify-center">
-            <h2 className="font-play text-xl md:text-2xl text-white tracking-wide uppercase">
+            <h2 className="font-play text-xl md:text-2xl text-white tracking-wide ">
               Villa Interior Design in Dubai Process
             </h2>
           </div>
@@ -384,11 +384,12 @@ const DProjects = () => {
                    );
                  })}
                </div>
-             </div>
-           </div>
-           <p className="text-[#CFCFCF]  mx-auto text-xs md:text-sm font-normal leading-[1.6]">
+               <p className="text-[#CFCFCF]  mx-auto text-xs md:text-sm font-normal leading-[1.6] mt-10">
                    each with its own approval authority (Nakheel for Palm Jumeirah, Emaar or Trakhees for several master-planned communities) handled in-house rather than left to the client. Interior styles range from contemporary and minimalist to Moroccan-style and classic Arabic direction, matched to each community and client brief as a licensed contractor with Dubai Municipality approval handled in-house.
                  </p>
+             </div>
+           </div>
+           
 
       {/* 6. SECTION: Composite Experience Banner & Stats */}
       <div className="max-w-7xl mx-auto py-10 border-b border-[#2E2E2E]">

@@ -110,7 +110,7 @@ const services = [
   },
 ];
 
-const PenthouseId = () => {
+const VillaId = () => {
   const [selectedService, setSelectedService] = useState(null);
 
   return (
@@ -430,4 +430,4 @@ const PenthouseId = () => {
   );
 };
 
-export default PenthouseId;
+export default VillaId;

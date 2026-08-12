@@ -7,8 +7,8 @@ import Link from "next/link";
 const services = [
   {
     title: "Office Interior Design In palm jumeirah",
-    bgImage: "/images/office-blinds-in-dubai.png",
-    link: "/office-interior-palm-jumeirah",
+    bgImage: "/images/office-interior-design-palm-jumeirah-hero.jpeg",
+    link: "/office-interior-design-palm-jumeirah",
   },
   {
     title: "Apartment Interior Design In palm jumeirah",
@@ -192,45 +192,45 @@ const AboutSection = () => {
               
             </p>
              
-              <section className="bg-[#000000] ">
-             
-       {/* Services Section */}
-        <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-semibold text-white text-center mb-10">
-            Our Interior Services in palm jumeirah
-          </h2>
-        </div>
-        
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
- {services.map((service, idx) => (
-  <div
-    key={idx}
-    className="group relative h-[250px] rounded-2xl overflow-hidden shadow-lg"
-  >
-    <Image
-      src={service.bgImage}
-      alt={service.title}
-      fill
-      className="object-cover transition-transform duration-700 group-hover:scale-110"
-    />
-
-    <div className="absolute inset-0 bg-black/50 group-hover:bg-black/60 transition" />
-
-    <div className="absolute inset-0 z-10 flex flex-col justify-end p-6 text-white">
-      <h3 className="text-md font-conthrax mb-2">
-        {service.title}
-      </h3>
-
-      <p className="text-sm text-gray-200 leading-relaxed">
-        {service.description}
-      </p>
-    </div>
+              <section className="bg-[#000000]">
+  {/* Services Section */}
+  <div className="text-center mb-12">
+    <h2 className="text-3xl md:text-4xl font-semibold text-white text-center mb-10">
+      Our Interior Services in palm jumeirah
+    </h2>
   </div>
-))}
-</div>
-    
-    </section>
+
+  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
+    {services.map((service, idx) => (
+      <Link
+        key={idx}
+        href={service.link || "#"} // Yahan apne service object ka link variable pass karein
+        className="group relative block h-[250px] rounded-2xl overflow-hidden shadow-lg cursor-pointer"
+      >
+        <Image
+          src={service.bgImage}
+          alt={service.title}
+          fill
+          className="object-cover transition-transform duration-700 group-hover:scale-110"
+        />
+
+        {/* Overlay */}
+        <div className="absolute inset-0 bg-black/50 group-hover:bg-black/60 transition z-10" />
+
+        {/* Content */}
+        <div className="absolute inset-0 z-20 flex flex-col justify-end p-6 text-white">
+          <h3 className="text-md font-conthrax mb-2">
+            {service.title}
+          </h3>
+
+          <p className="text-sm text-gray-200 leading-relaxed">
+            {service.description}
+          </p>
+        </div>
+      </Link>
+    ))}
+  </div>
+</section>
             
             <section className="bg-[#000000] py-10">
       <div className="container mx-auto flex flex-col lg:flex-row items-center px-4 sm:px-8 lg:px-16 gap-10">

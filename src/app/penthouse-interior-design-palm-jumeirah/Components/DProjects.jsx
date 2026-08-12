@@ -45,7 +45,7 @@ const TestimonialCarousel = () => {
             TESTIMONIALS
           </p>
           <h2 className="text-2xl md:text-3xl font-serif text-white font-normal">
-            What Our Villa Clients Say
+            Our Clients Say
           </h2>
         </div>
 
@@ -149,14 +149,14 @@ const mistakes = [
 ];
 
 const serviceAreas = [
-  { title: "Palm Jumeirah" },
+  { title: "Palm Jumeirah", link: "/interior-design-palm-jumeirah" },
   { title: "Dubai Marina", link: "/interior-design-dubai-marina" },
-  { title: "Damac Hills" },
+  { title: "Damac Hills", link: "/interior-design-company-damac-hills" },
    { title: "Business Bay", link: "/interior-design-company-business-bay" },
   { title: "Downtown Dubai", link: "/interior-design-downtown-dubai" },
- { title: "Bluewaters Dubai" },
-  { title: "Dubai Creek Harbour" },
-  { title: "Jumeirah Lake Towers" },
+ { title: "Bluewaters Dubai", link: "/interior-design-bluewaters-dubai" },
+  { title: "Dubai Creek Harbour" , link: "/interior-design-dubai-creek-harbour"},
+  
 ];
 
 const faqs = [
@@ -258,7 +258,7 @@ const DProjects = () => {
           className="object-cover opacity-60"
         />
         <div className="absolute inset-0 bg-black/50 flex items-center justify-center">
-          <h2 className="font-play text-xl md:text-2xl text-white tracking-wide uppercase">
+          <h2 className="font-play text-xl md:text-2xl text-white tracking-wide ">
             How Your Penthouse Project Comes to Life
           </h2>
         </div>
@@ -435,11 +435,12 @@ Palm Jumeirah
                    );
                  })}
                </div>
-             </div>
-           </div>
-           <p className="text-[#CFCFCF]  mx-auto text-xs md:text-sm font-normal leading-[1.6]">
+               <p className="text-[#CFCFCF]  mx-auto text-xs md:text-sm font-normal leading-[1.6] mt-10">
                    Our team manages approvals from authorities such as Nakheel, Emaar, Trakhees, and Dubai Municipality, ensuring a smooth project from start to finish. We create contemporary, minimalist, Moroccan-style and classic Arabic interiors, tailoring every design to the community, property, and client's vision.
                  </p>
+             </div>
+           </div>
+           
 
       {/* 6. SECTION: Composite Experience Banner & Stats */}
      <div className="max-w-7xl mx-auto py-10 border-b border-[#2E2E2E]">

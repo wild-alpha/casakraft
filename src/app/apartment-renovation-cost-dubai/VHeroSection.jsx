@@ -205,7 +205,7 @@ If you reside in any of the following neighborhoods Business Bay, JBR, Dubai Mar
               The scope of work is one of the key factors influencing the total cost. The complete apartment remodeling process involves all aspects such as flooring, ceilings, kitchen and bathroom renovations. On the other hand, partial renovations are limited to specific zones only. Repainting and wallpapering belong to the less costly category, whereas fit-out works which include wardrobes and joinery are mid to high cost renovations.
             </p>
             <Image
-              src="/images/Apartment renovation work in progress.png"
+              src="/images/apartment-renovation-dubai-in-progress.webp"
               alt="Apartment renovation work in progress"
               width={800}
               height={600}

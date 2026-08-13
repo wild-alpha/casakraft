@@ -8,6 +8,15 @@ import dayjs from "dayjs";
 // ---- DATA (kept from your current version; slugs normalized) ----
 const blogs = [
   
+  
+  {
+    id: 10,
+    slug: "villa-interior-design-cost-palm-jumeirah",
+    title: "How Much Does Villa Interior Design Cost in Palm Jumeirah? ",
+    image: "/images/palm-jumeirah-aerial-villa-view.webp",
+    date: "2026-08-13",
+    tag: "Blog",
+  },
   {
     id: 1,
     slug: "apartment-renovation-cost-dubai",
@@ -20,7 +29,7 @@ const blogs = [
     id: 2,
     slug: "villa-renovation-cost-in-dubai",
     title: "Villa Renovation Cost in Dubai 2026",
-    image: "/images/Villa Renovation Cost in Dubai.png",
+    image: "/images/ultra-modern luxury kitchen in Dubai villa.png",
     date: "2026-05-15 ",
     tag: "Blog",
   }, 
@@ -69,7 +78,7 @@ const blogs = [
     id: 8,
     slug: "villa-renovation-company-dubai",
     title: "Villa Renovation Company Dubai",
-    image: "/images/villa-renovation-company-in-dubai.png",
+    image: "/images/technology-integration-in-modern-villa-renovation-dubai.png",
     date: "2026-02-17",
     tag: "Blog",
   },
@@ -106,7 +115,7 @@ export default function BlogsSection() {
     <section className="py-16 bg-black">
       <div className="max-w-6xl mx-auto px-4">
         {/* Section Title */}
-        <h1 className="text-center text-[#4eb5a9] font-conthrax tracking-widest text-lg sm:text-xl mb-12">
+        <h1 className="text-center text-[#a86b61] font-conthrax tracking-widest text-lg sm:text-xl mb-12">
           OUR BLOGS
         </h1>
 
@@ -136,7 +145,7 @@ export default function BlogsSection() {
                 
                   
                   {/* Title */}
-                  <h3 className="text-[#4eb5a9] font-semibold text-lg mb-3 leading-snug group-hover:underline">
+                  <h3 className="text-[#a86b61] font-semibold text-lg mb-3 leading-snug group-hover:underline">
                     {splitTitle(post.title)}
                   </h3>
 

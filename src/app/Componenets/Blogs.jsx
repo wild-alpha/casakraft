@@ -6,6 +6,14 @@ import Link from "next/link";
 // BLOG DATA
 // =========================
 const blogPosts = [
+   {
+    title: "How Much Does Villa Interior Design Cost in Palm Jumeirah?",
+    date: "2026-08-13",
+    displayDate: "13th August, 2026",
+    image: "/images/palm-jumeirah-aerial-villa-view.webp",
+    alt: "Villa renovation cost in Palm Jumeirah Guide",
+    link: "/villa-interior-design-cost-palm-jumeirah",
+  },
   {
     title: "Apartment Renovation Cost in Dubai",
     date: "2026-06-01",
@@ -22,18 +30,7 @@ const blogPosts = [
     alt: "Villa renovation project in Dubai",
     link: "/villa-renovation-cost-in-dubai",
   },
-  {
-    title: "Villa Renovation Services in Dubai",
-    date: "2026-04-30",
-    displayDate: "30 April, 2026",
-    image: "/images/villa-renovation-services-dubai.webp",
-    alt: "Professional villa renovation services project in Dubai",
-    // Was "/villa-renovation" — that's the core service page, not an article.
-    // Confirmed the real matching post live at this URL (note the trailing
-    // slash — it's the actual published path, likely a separate blog system
-    // from the rest of the site's short Next.js-style slugs).
-    link: "/transform-your-dream-home-expert-villa-renovation-services-in-dubai/",
-  },
+  
 ];
 
 // =========================

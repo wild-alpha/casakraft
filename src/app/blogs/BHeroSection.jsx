@@ -13,12 +13,20 @@ import relativeTime from "dayjs/plugin/relativeTime";
 dayjs.extend(relativeTime); 
 
 const blogs = [
+   {
+    id: 10,
+    slug: "villa-interior-design-cost-palm-jumeirah",
+    title: "How Much Does Villa Interior Design Cost in Palm Jumeirah? ",
+    image: "/images/palm-jumeirah-aerial-villa-view.webp",
+    date: "2026-08-13",
+    tag: "Blog",
+  },
   
   {
     id: 1,
     slug: "apartment-renovation-cost-dubai",
     title: "Apartment Renovation Cost in Dubai",
-    image: "/images/luxury Dubai apartment under renovation.png",
+    image: "/images/Luxury renovated apartment in Dubai Marina.png",
     date: "2026-06-01",
     tag: "Blog",
   }, 
@@ -88,8 +96,6 @@ const blogs = [
     tag: "Blog",
   },
  
-  
-  
   
   
   

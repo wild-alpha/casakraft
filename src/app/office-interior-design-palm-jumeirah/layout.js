@@ -12,7 +12,7 @@ export const metadata = {
     "Casa Kraft Interior design and renovation",
   ],
   authors: [{ name: "Casa Kraft Interior design and renovation" }],
-  publisher: "Casa Kraft",
+  publisher: "Casa Kraft Interiors",
   metadataBase: new URL("https://casakraftinteriors.ae"),
   alternates: {
     canonical: "/office-interior-design-palm-jumeirah",

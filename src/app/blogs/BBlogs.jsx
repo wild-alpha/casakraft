@@ -29,7 +29,7 @@ const blogs = [
     id: 2,
     slug: "villa-renovation-cost-in-dubai",
     title: "Villa Renovation Cost in Dubai 2026",
-    image: "/images/ultra-modern luxury kitchen in Dubai villa.png",
+    image: "/images/Luxury master bedroom suite in Dubai villa.png",
     date: "2026-05-15 ",
     tag: "Blog",
   }, 

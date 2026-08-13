@@ -15,7 +15,7 @@ export const metadata = {
   authors: [{ name: "Casa Kraft Interiors" }],
   metadataBase: new URL("https://casakraftinteriors.ae"),
   alternates: {
-    canonical: "/kitchen-interior-design-dubai",
+    canonical: "/kitchen-renovation",
   },
 };
 

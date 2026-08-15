@@ -36,21 +36,10 @@ const navLinks = [
     href: "/#areas",
   },
   {
-    label: "INSIGHTS",
-    // NOTE: this and the "News" child below both point to "/" — looks like
-    // an unfinished placeholder ("Blogs" correctly points to /blogs). Left
-    // as-is since I don't have a confirmed real URL to point it to.
-    href: "/",
-    dropdown: [
-      {
-        label: "News",
-        href: "/",
-      },
-      {
-        label: "Blogs",
-        href: "/blogs",
-      },
-    ],
+    label: "Blogs",
+  
+    href: "/blogs",
+ 
   },
   {
     label: "CONTACT",

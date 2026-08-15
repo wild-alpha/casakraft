@@ -9,7 +9,7 @@ import "swiper/css";
 const projects = [
   {
     title: "Atlantis The Royal Residences",
-    href: "/projects/atlantis-the-royal-residences",
+    href: "/projects/royal-atlantis-apartment",
     image: "/images/luxury-interior-design-atlantis-the-royal-dubai.webp",
     details: [
       ["Type", "Residence"],
@@ -34,25 +34,8 @@ const projects = [
     ],
   },
   {
-    title: "Business Bay Office",
-    href: "/projects/business-bay-office",
-    image: "/images/office-interior-design-business-bay-dubai.webp",
-    details: [
-      ["Type", "Commercial"],
-      // Was ["Area", ...], ["Size", ...] — swapped relative to every other
-      // card, so this cell landed in the wrong grid position. Reordered to
-      // match the Type, Size, Area, Scope, Delivery, Approvals pattern used
-      // by the other four cards.
-      ["Size", "6,500 sq ft"],
-      ["Area", "Business Bay"],
-      ["Scope", "Design & Fit-Out"],
-      ["Delivery", "13 Weeks"],
-      ["Approvals", "DCD"],
-    ],
-  },
-  {
-    title: "Dubai Marina Apartment",
-    href: "/projects/dubai-marina-apartment",
+    title: "Dubai Marina Penthouse",
+    href: "/projects/dubai-marina-penthouse",
     image: "/images/apartment-interior-design-dubai-marina.webp",
     details: [
       ["Type", "Residential"],
@@ -65,7 +48,7 @@ const projects = [
   },
   {
     title: "Palm Jumeirah Residence",
-    href: "/projects/palm-jumeirah-residence",
+    href: "/projects/palm-jumeirah-apartment",
     image: "/images/luxury-residential-interior-design-palm-jumeirah.webp",
     details: [
       ["Type", "Apartment"],

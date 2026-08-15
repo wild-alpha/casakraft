@@ -9,7 +9,7 @@ import "swiper/css";
 const projects = [
   {
     title: "Atlantis The Royal Residences",
-    href: "/projects/royal-atlantis-apartment",
+    href: "/royal-atlantis-apartment",
     image: "/images/luxury-interior-design-atlantis-the-royal-dubai.webp",
     details: [
       ["Type", "Residence"],
@@ -22,7 +22,7 @@ const projects = [
   },
   {
     title: "Emirates Hills Villa",
-    href: "/projects/emirates-hills-villa",
+    href: "/emirates-hills-villa",
     image: "/images/luxury-villa-interior-design-emirates-hills.webp",
     details: [
       ["Type", "Villa"],
@@ -35,7 +35,7 @@ const projects = [
   },
   {
     title: "Dubai Marina Penthouse",
-    href: "/projects/dubai-marina-penthouse",
+    href: "/dubai-marina-penthouse",
     image: "/images/apartment-interior-design-dubai-marina.webp",
     details: [
       ["Type", "Residential"],
@@ -48,7 +48,7 @@ const projects = [
   },
   {
     title: "Palm Jumeirah Residence",
-    href: "/projects/palm-jumeirah-apartment",
+    href: "/palm-jumeirah-apartment",
     image: "/images/luxury-residential-interior-design-palm-jumeirah.webp",
     details: [
       ["Type", "Apartment"],

@@ -67,20 +67,7 @@ const serviceLinks = [
 // =========================
 // LEGAL LINKS
 // =========================
-const legalLinks = [
-  {
-    label: "Privacy Policy",
-    href: "/privacy-policy",
-  },
-  {
-    label: "Terms & Conditions",
-    href: "/terms-and-conditions",
-  },
-  {
-    label: "Cookie Policy",
-    href: "/cookie-policy",
-  },
-];
+
 
 // =========================
 // SOCIAL LINKS
@@ -270,21 +257,7 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* =========================
-            LEGAL LINKS
-        ========================== */}
-        <div className="mt-12 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 border-t border-white/10 pt-7 lg:justify-start">
-          {legalLinks.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="font-play text-[12px] text-white/45 transition-colors duration-300 hover:text-[#743e38] sm:text-[13px]"
-            >
-              {item.label}
-            </Link>
-          ))}
-        </div>
-
+    
         {/* =========================
             BOTTOM BAR
         ========================== */}

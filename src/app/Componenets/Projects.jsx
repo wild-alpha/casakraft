@@ -92,13 +92,7 @@ export default function Projects() {
               <span className="h-[2px] w-[74px] bg-gradient-to-r from-[#4e2825] to-[#743e38] sm:w-[110px]" />
             </div>
 
-            {/*
-              NOTE (not applied — flagged in chat): text-[40px] sm:text-[20px]
-              md:text-[28px] lg:text-[34px] xl:text-[40px] is non-monotonic —
-              base is already larger than md and lg, not just sm. Left as-is
-              pending confirmation of the intended scale.
-            */}
-            <h2 className="max-w-[1050px] text-[40px] font-normal leading-[1.05] tracking-[-0.035em] text-[#f4efe8] sm:text-[20px] md:text-[28px] lg:text-[34px] xl:text-[40px]">
+            <h2 className="max-w-[1050px] text-[24px] font-normal leading-[1.05] tracking-[-0.035em] text-[#f4efe8] sm:text-[26px] md:text-[28px] lg:text-[34px] xl:text-[40px]">
               Recent Projects Across Dubai
             </h2>
           </div>
@@ -120,19 +114,30 @@ export default function Projects() {
           <span className="hidden h-px bg-white/10 xl:block" />
         </div>
 
-        {/* CTA Button */}
-        <div className="mt-12 flex justify-center">
-          <a
-            href="mailto:sales@casakraftinteriors.ae"
-            className="block font-conthrax tracking-wide px-4 py-1 text-[10px] md:px-16 md:py-3.5 md:text-sm text-[#a0624d] bg-transparent transition duration-300 hover:bg-[#caa193]/10 border border-transparent"
-            style={{
-              borderImage: "linear-gradient(to right, #caa193, #a0624d)",
-              borderImageSlice: 1,
-            }}
-          >
-            SEND YOUR ENQUIRY NOW
-          </a>
-        </div>
+        <Swiper
+          modules={[Autoplay]}
+          loop
+          speed={1500}
+          spaceBetween={20}
+          slidesPerView={1}
+          autoplay={{
+            delay: 3400,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
+          }}
+          breakpoints={{
+            640: { slidesPerView: 1.15, spaceBetween: 18 },
+            768: { slidesPerView: 2, spaceBetween: 20 },
+            1280: { slidesPerView: 3, spaceBetween: 24 },
+          }}
+          className="w-full"
+        >
+          {projects.map((project) => (
+            <SwiperSlide key={project.title} className="h-auto">
+              <ProjectCard project={project} />
+            </SwiperSlide>
+          ))}
+        </Swiper>
       </div>
     </section>
   );
@@ -156,7 +161,7 @@ function ProjectCard({ project }) {
       </Link>
 
       <div className="flex flex-1 flex-col px-6 pb-4 pt-4 sm:px-7">
-        <h3 className="text-[20px] font-normal leading-[1.15] tracking-[-0.025em] text-[#f3eee7] sm:text-[18px] lg:text-[20px]">
+        <h3 className="text-[20px] font-normal leading-[1.15] tracking-[-0.025em] text-[#f3eee7] lg:text-[20px]">
           {project.title}
         </h3>
 

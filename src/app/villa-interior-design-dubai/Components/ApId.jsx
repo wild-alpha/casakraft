@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import React, { useState } from 'react';
 
-// Swiper Component اور Styles (Pagination اور Navigation دونوں کو ہٹا دیا گیا ہے)
+// Swiper Component
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay } from 'swiper/modules';
 import 'swiper/css';
@@ -19,12 +19,12 @@ const stats = [
 const services = [
   {
     title: "Living Room Interior Design",
-    image: "/images/livingI.jpeg",
+    image: "/images/damac-9.png",
     desc: "The interior designs of living rooms involve creating a well-balanced interior by planning their layout, natural light flow, and use of materials consistent throughout the house. Casa Kraft designs layouts for seating, walls, and ceilings according to the individual floor plan of each villa and not based on templates. Contemporary, modern, or classic interior design direction can be chosen based on the client's brief.",
   },
   {
     title: "Bedroom Design",
-    image: "/images/bedroomI.jpeg",
+    image: "/images/damac-2.png",
     desc: (
       <>
         <a 
@@ -39,12 +39,12 @@ const services = [
   },
   {
     title: "Majlis Interior Design",
-    image: "/images/majlisI.jpeg",
+    image: "/images/mbr-8.png",
     desc: "The interior design of a majlis is created in such a way that it becomes an elegant reception area where you receive your family and guests, usually with Arabic/classic style and custom seating and guest entrance, which is usually asked for by most people in Dubai.",
   },
   {
     title: "Kitchen Interior Design",
-    image: "/images/kitchenI.jpeg",
+    image: "/images/cvd-2.png",
     desc: (
       <>
         <a 
@@ -59,17 +59,17 @@ const services = [
   },
   {
     title: "Dining Room, Outdoor Living & Home Theatre Design",
-    image: "/images/diningI.jpeg",
+    image: "/images/damac-7.png",
     desc: "We provide the design of dining rooms that are made for both family life and parties. Our outdoor and terrace design is an extension of interior style to gardens, terraces, and lounges around the swimming pool, while the home theatre design of our villa offers optimal layout, finishes that have good acoustics, lighting, and comfortable seating for entertainment.",
   },
   {
     title: "Guest Rooms & Kids’ Rooms Design",
-    image: "/images/kidsI.jpeg",
+    image: "/images/damac-5.png",
     desc: "Our interior design of the guest rooms creates cozy spaces with a luxurious hotel-like look. If you have a growing family, then we can provide modern interior design of the kids' rooms in Dubai with the use of safe materials, flexible layout, storage solutions, a study area, and fun design.",
   },
   {
     title: "Bathroom interior design",
-    image: "/images/bathroomI.jpeg",
+    image: "/images/damac-8.png",
     desc: "The bathroom interiors of our villas are a creation of luxurious spa-like spaces with high-quality tiles, vanity, sanitary fixtures, storage space, and waterproofing. Every bathroom design is coordinated with adjacent spaces of the house.",
   },
   {
@@ -105,7 +105,7 @@ const services = [
   },
   {
     title: "3D Rendering, Visualization & Villa Space Planning",
-    image: "/images/renderI.jpeg",
+    image: "/images/cvd-5.png",
     desc: "Before beginning implementation, we offer you our detailed 3D rendering, visualization, and space planning for your villa. Through this process, you can see each room before starting the building work and make sure every aspect is approved by you.",
   },
 ];
@@ -114,16 +114,16 @@ const VillaId = () => {
   const [selectedService, setSelectedService] = useState(null);
 
   return (
-    <section className="bg-[#111111] text-[#CFCFCF] px-4 sm:px-8 md:px-14 lg:px-20 py-16 font-play space-y-20">
-      <div className="mx-auto flex flex-col gap-20 max-w-7xl">
+    <section className="bg-[#111111] text-[#CFCFCF] px-4 sm:px-8 md:px-14 lg:px-20 font-play overflow-x-hidden space-y-24 py-24">
+      <div className="mx-auto flex flex-col space-y-24 max-w-7xl">
 
         {/* 1. TOP STATS BAR */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 border-b border-[#2E2E2E] pb-10">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 border-b border-[#2E2E2E] pb-24">
           {stats.map((item, i) => (
             <div
               key={i}
               className={`text-center py-4 px-2 ${
-                i !== stats.length - 1 ? "md:border-r border-[#2E2E2E]" : ""
+                i !== stats.length - 1 ? "border-r md:border-r border-[#2E2E2E]" : ""
               }`}
             >
               <p className="font-play text-2xl md:text-3xl font-semibold text-white tracking-wide">
@@ -139,7 +139,7 @@ const VillaId = () => {
         {/* 2. MAIN INTRO SECTION */}
         <div className="space-y-12">
           <div className="text-center max-w-3xl mx-auto space-y-3">
-            <h2 className="font-play text-3xl md:text-4xl text-white font-normal tracking-wide">
+            <h2 className="font-play text-2xl sm:text-3xl md:text-4xl text-white font-normal tracking-wide">
               Villa Interior Design in Dubai
             </h2>
           </div>
@@ -160,7 +160,7 @@ const VillaId = () => {
               </p>
 
               {/* Key Facts List */}
-              <div className="bg-[#181818]/95 border border-[#2E2E2E] p-6 rounded-sm shadow-xl">
+              <div className="bg-[#181818]/95 border border-[#2E2E2E] p-4 sm:p-6 rounded-sm shadow-xl">
                 <h3 className="font-play text-lg text-white mb-4 font-normal border-b border-[#2E2E2E] pb-2">
                   Key Facts
                 </h3>
@@ -187,7 +187,7 @@ const VillaId = () => {
               <div className="pt-2">
                 <a
                   href="/contact-us"
-                  className="inline-block bg-[#743e38] text-white text-xs uppercase tracking-widest px-8 py-3.5 font-medium rounded-xs hover:bg-[#4e2825] transition-colors duration-300 shadow-lg"
+                  className="inline-block bg-[#743e38] text-white text-xs uppercase tracking-widest px-8 py-3.5 font-medium rounded-xs hover:bg-[#4e2825] transition-colors duration-300 shadow-lg text-center"
                 >
                   Contact Us
                 </a>
@@ -195,35 +195,35 @@ const VillaId = () => {
             </div>
 
             {/* Right Side Bento Grid Collage */}
-           <div className="lg:col-span-6 grid grid-cols-12 gap-4 h-[420px]">
-  <div className="col-span-7 relative h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
-    <Image
-      src="/images/villa-master-bedroom-dubai.jpeg"
-      alt="Bespoke master bedroom interior design with warm lighting and walk-in wardrobe in Dubai"
-      fill
-      className="object-cover"
-    />
-  </div>
+            <div className="lg:col-span-6 grid grid-cols-12 gap-4 min-h-[320px] sm:min-h-[420px]">
+              <div className="col-span-7 relative h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
+                <Image
+                  src="/images/damac-6.png"
+                  alt="Bespoke master bedroom interior design with warm lighting and walk-in wardrobe in Dubai"
+                  fill
+                  className="object-cover"
+                />
+              </div>
 
-  <div className="col-span-5 grid grid-rows-2 gap-4 h-full">
-    <div className="relative h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
-      <Image
-        src="/images/villa-dining-room-dubai.jpeg"
-        alt="Luxury marble dining table and custom joinery in Dubai villa interior"
-        fill
-        className="object-cover"
-      />
-    </div>
-    <div className="relative h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
-      <Image
-        src="/images/villa-living-room-dubai.jpeg"
-        alt="Modern luxury villa living room interior design in Dubai with double height glass windows"
-        fill
-        className="object-cover"
-      />
-    </div>
-  </div>
-</div>
+              <div className="col-span-5 grid grid-rows-2 gap-4 h-full">
+                <div className="relative h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
+                  <Image
+                    src="/images/damac-3.png"
+                    alt="Luxury marble dining table and custom joinery in Dubai villa interior"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                <div className="relative h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
+                  <Image
+                    src="/images/damac-4.png"
+                    alt="Modern luxury villa living room interior design in Dubai with double height glass windows"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+              </div>
+            </div>
 
           </div>
         </div>
@@ -239,7 +239,6 @@ const VillaId = () => {
             </p>
           </div>
 
-          {/* Swiper Slider without Arrows and Dots */}
           <Swiper
             modules={[Autoplay]}
             spaceBetween={24}
@@ -265,7 +264,6 @@ const VillaId = () => {
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                     />
-                    {/* Hover effect overlay */}
                     <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                       <span className="text-[10px] text-white bg-[#743e38] px-3 py-1 uppercase tracking-widest rounded-xs">
                         View Details
@@ -287,7 +285,7 @@ const VillaId = () => {
             ))}
           </Swiper>
 
-          {/* Full Details Modal (When clicked) */}
+          {/* Full Details Modal */}
           {selectedService && (
             <div 
               className="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6 overflow-y-auto"
@@ -297,7 +295,6 @@ const VillaId = () => {
                 className="bg-[#181818] border border-[#2E2E2E] max-w-3xl w-full rounded-sm overflow-hidden shadow-2xl relative my-auto"
                 onClick={(e) => e.stopPropagation()}
               >
-                {/* Close Button */}
                 <button
                   onClick={() => setSelectedService(null)}
                   className="absolute top-4 right-4 z-10 bg-black/60 hover:bg-[#743e38] text-white w-8 h-8 rounded-full flex items-center justify-center transition-colors text-sm"
@@ -305,8 +302,7 @@ const VillaId = () => {
                   ✕
                 </button>
 
-                {/* Large Image View */}
-                <div className="relative h-64 sm:h-80 md:h-96 w-full bg-black">
+                <div className="relative h-56 sm:h-80 md:h-96 w-full bg-black">
                   <Image
                     src={selectedService.image}
                     alt={selectedService.title}
@@ -315,9 +311,8 @@ const VillaId = () => {
                   />
                 </div>
 
-                {/* Full Content View */}
                 <div className="p-6 sm:p-8 space-y-4 max-h-[40vh] overflow-y-auto">
-                  <h3 className="font-play text-xl sm:text-2xl text-white font-medium border-b border-[#2E2E2E] pb-3">
+                  <h3 className="font-play text-lg sm:text-2xl text-white font-medium border-b border-[#2E2E2E] pb-3">
                     {selectedService.title}
                   </h3>
                   <div className="text-xs sm:text-sm text-[#CFCFCF] leading-relaxed space-y-3 font-light">
@@ -333,14 +328,11 @@ const VillaId = () => {
           )}
         </div>
 
-       {/* 4. COST / CALLOUT SECTION */}
-        <div className="bg-[#181818]/90 border border-[#2E2E2E] p-6 sm:p-8 md:p-12 rounded-sm shadow-xl space-y-8">
-          
-
-          {/* PROJECT COST SECTION: TABLE ON LEFT, PICTURE ON RIGHT */}
-          <div className="pt-6  space-y-6">
+        {/* 4. COST / CALLOUT SECTION */}
+        <div className="bg-[#181818]/90 border border-[#2E2E2E] p-4 sm:p-8 md:p-12 rounded-sm shadow-xl space-y-8">
+          <div className="pt-2 space-y-6">
             <div className="space-y-2">
-              <h3 className="font-play text-xl sm:text-2xl text-white font-medium">
+              <h3 className="font-play text-lg sm:text-2xl text-white font-medium">
                 Project Cost
               </h3>
               <p className="text-xs sm:text-sm text-[#CFCFCF]/90 leading-relaxed">
@@ -348,13 +340,10 @@ const VillaId = () => {
               </p>
             </div>
 
-            {/* GRID CONTAINER FOR TABLE + IMAGE */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-              
-              {/* LEFT SIDE: TABLE & WARNING (8 COLUMNS ON LARGE SCREENS) */}
               <div className="lg:col-span-8 flex flex-col justify-between space-y-4">
                 <div className="overflow-x-auto border border-[#2E2E2E] rounded-sm">
-                  <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                  <table className="w-full text-left border-collapse text-xs sm:text-sm min-w-[500px]">
                     <thead>
                       <tr className="bg-[#111111] text-white font-play border-b border-[#2E2E2E]">
                         <th className="p-3.5 border-r border-[#2E2E2E]">Scope</th>
@@ -387,14 +376,12 @@ const VillaId = () => {
                   </table>
                 </div>
 
-                {/* WARNING NOTE */}
                 <p className="text-xs text-[#CFCFCF]/70 italic bg-[#111111] p-3 rounded-xs border border-[#2E2E2E]">
                   ⚠️ These are estimated market ranges for budgeting purposes only. Confirm current rate card figures with Casa Kraft before publishing.
                 </p>
               </div>
 
-              {/* RIGHT SIDE: IMAGE (4 COLUMNS ON LARGE SCREENS) */}
-              <div className="lg:col-span-4 relative min-h-[320px] rounded-sm overflow-hidden border border-[#2E2E2E]">
+              <div className="lg:col-span-4 relative min-h-[250px] sm:min-h-[320px] rounded-sm overflow-hidden border border-[#2E2E2E] w-full">
                 <Image
                   src="/images/villa-interior-design-cost-dubai.jpeg"
                   alt="Luxury interior design material samples and blueprints for villa project cost estimation in Dubai"
@@ -409,16 +396,12 @@ const VillaId = () => {
 
             </div>
 
-            {/* BUTTON */}
             <div className="pt-2">
               <a
                 href="/contact-us"
-                className="inline-block bg-[#743e38] text-white text-xs uppercase tracking-widest px-8 py-3 font-medium rounded-xs hover:bg-[#4e2825] transition-colors duration-300"
+                className="inline-block bg-[#743e38] text-white text-xs uppercase tracking-widest px-8 py-3 font-medium rounded-xs hover:bg-[#4e2825] transition-colors duration-300 text-center"
               >
                 Contact Now
-
-
-                
               </a>
             </div>
 

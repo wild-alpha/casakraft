@@ -12,8 +12,8 @@ export const metadata = {
     "modern apartment interior Dubai",
     "Casa Kraft Interior design and renovation",
   ],
-  authors: [{ name: "Casa Kraft Interior design and renovation" }],
-  publisher: "Casa Kraft",
+  authors: [{ name: "Casa Kraft Interiors" }],
+  publisher: "Casa Kraft Interiors",
   metadataBase: new URL("https://casakraftinteriors.ae"),
   alternates: {
     canonical: "/apartment-interior-design-dubai",

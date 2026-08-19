@@ -72,7 +72,7 @@ const Hero = () => {
   return (
     <div className="relative w-full h-auto md:h-[500px] lg:h-[550px] overflow-hidden bg-[#111111]">
       <Image
-        src="/images/villa.jpeg"
+        src="/images/damac-1.png"
         alt="Luxury Villa Interior Design in Dubai"
         width={1920}
         height={1080}

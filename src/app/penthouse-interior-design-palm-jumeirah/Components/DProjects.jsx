@@ -197,7 +197,7 @@ const DProjects = () => {
     <section className="bg-[#111111] text-[#CFCFCF] px-4 sm:px-10 md:px-16 lg:px-20 py-16 font-play">
 
       {/* SECTION 1: Latest Penthouse Trends (2026) */}
-<div className="max-w-7xl mx-auto py-10 border-b border-[#2E2E2E]">
+<div className="max-w-7xl mx-auto  border-b border-[#2E2E2E]">
   <div className="grid md:grid-cols-2 gap-8 items-stretch">
     {/* LEFT SIDE: CONTENT */}
     <div className="space-y-4">

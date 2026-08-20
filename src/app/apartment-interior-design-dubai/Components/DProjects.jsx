@@ -242,7 +242,7 @@ const DProjects = () => {
   const [openFaq, setOpenFaq] = useState(0);
 
   return (
-    <section className="bg-[#111111] text-[#CFCFCF] px-4 sm:px-8 md:px-12 lg:px-20 py-8 sm:py-16 font-play overflow-hidden my-24 space-y-24">
+    <section className="bg-[#111111] text-[#CFCFCF] px-4 sm:px-8 md:px-12 lg:px-20 py-8 sm:py-16 font-play overflow-hidden  space-y-24">
 
       {/* 2. SECTION: process */}
       <div className="max-w-7xl mx-auto bg-black border border-[#2E2E2E] py-6 sm:py-8 px-3 sm:px-4">

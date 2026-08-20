@@ -114,19 +114,19 @@ const VillaId = () => {
   const [selectedService, setSelectedService] = useState(null);
 
   return (
-    <section className="bg-[#111111] text-[#CFCFCF] px-4 sm:px-8 md:px-14 lg:px-20 font-play overflow-x-hidden space-y-24 py-24">
-      <div className="mx-auto flex flex-col space-y-24 max-w-7xl">
+    <section className="bg-[#111111] text-[#CFCFCF] px-4 sm:px-8 md:px-14 lg:px-20 pt-10 md:pt-16 pb-0 font-play mt-24 mb-0 overflow-x-hidden">
+      <div className="mx-auto flex flex-col gap-24 max-w-7xl w-full">
 
         {/* 1. TOP STATS BAR */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 border-b border-[#2E2E2E] pb-24">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 border-b border-[#2E2E2E] pb-10">
           {stats.map((item, i) => (
             <div
               key={i}
               className={`text-center py-4 px-2 ${
-                i !== stats.length - 1 ? "border-r md:border-r border-[#2E2E2E]" : ""
+                i !== stats.length - 1 ? "border-r-0 sm:border-r border-[#2E2E2E]" : ""
               }`}
             >
-              <p className="font-play text-2xl md:text-3xl font-semibold text-white tracking-wide">
+              <p className="font-play text-xl sm:text-2xl md:text-3xl font-semibold text-white tracking-wide">
                 {item.value}
               </p>
               <p className="text-[10px] sm:text-xs text-[#CFCFCF]/70 mt-1 uppercase tracking-widest font-normal">
@@ -137,14 +137,14 @@ const VillaId = () => {
         </div>
 
         {/* 2. MAIN INTRO SECTION */}
-        <div className="space-y-12">
+        <div className="space-y-8 sm:space-y-12">
           <div className="text-center max-w-3xl mx-auto space-y-3">
             <h2 className="font-play text-2xl sm:text-3xl md:text-4xl text-white font-normal tracking-wide">
               Villa Interior Design in Dubai
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             
             {/* Left Content */}
             <div className="lg:col-span-6 space-y-6">
@@ -161,7 +161,7 @@ const VillaId = () => {
 
               {/* Key Facts List */}
               <div className="bg-[#181818]/95 border border-[#2E2E2E] p-4 sm:p-6 rounded-sm shadow-xl">
-                <h3 className="font-play text-lg text-white mb-4 font-normal border-b border-[#2E2E2E] pb-2">
+                <h3 className="font-play text-base sm:text-lg text-white mb-4 font-normal border-b border-[#2E2E2E] pb-2">
                   Key Facts
                 </h3>
                 <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-3 text-xs text-[#CFCFCF]">
@@ -187,7 +187,7 @@ const VillaId = () => {
               <div className="pt-2">
                 <a
                   href="/contact-us"
-                  className="inline-block bg-[#743e38] text-white text-xs uppercase tracking-widest px-8 py-3.5 font-medium rounded-xs hover:bg-[#4e2825] transition-colors duration-300 shadow-lg text-center"
+                  className="inline-block w-full sm:w-auto text-center bg-[#743e38] text-white text-xs uppercase tracking-widest px-8 py-3.5 font-medium rounded-xs hover:bg-[#4e2825] transition-colors duration-300 shadow-lg"
                 >
                   Contact Us
                 </a>
@@ -195,8 +195,8 @@ const VillaId = () => {
             </div>
 
             {/* Right Side Bento Grid Collage */}
-            <div className="lg:col-span-6 grid grid-cols-12 gap-4 min-h-[320px] sm:min-h-[420px]">
-              <div className="col-span-7 relative h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
+            <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-12 gap-4 h-auto min-h-[300px] sm:h-[420px]">
+              <div className="sm:col-span-7 relative h-[250px] sm:h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
                 <Image
                   src="/images/damac-6.png"
                   alt="Bespoke master bedroom interior design with warm lighting and walk-in wardrobe in Dubai"
@@ -205,8 +205,8 @@ const VillaId = () => {
                 />
               </div>
 
-              <div className="col-span-5 grid grid-rows-2 gap-4 h-full">
-                <div className="relative h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
+              <div className="sm:col-span-5 grid grid-cols-1 sm:grid-rows-2 gap-4 h-auto sm:h-full">
+                <div className="relative h-[180px] sm:h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
                   <Image
                     src="/images/damac-3.png"
                     alt="Luxury marble dining table and custom joinery in Dubai villa interior"
@@ -214,7 +214,7 @@ const VillaId = () => {
                     className="object-cover"
                   />
                 </div>
-                <div className="relative h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
+                <div className="relative h-[180px] sm:h-full rounded-sm overflow-hidden border border-[#2E2E2E]">
                   <Image
                     src="/images/damac-4.png"
                     alt="Modern luxury villa living room interior design in Dubai with double height glass windows"
@@ -229,7 +229,7 @@ const VillaId = () => {
         </div>
 
         {/* 3. SERVICES SLIDER SECTION */}
-        <div className="space-y-10">
+        <div className="space-y-8 sm:space-y-10">
           <div className="text-center max-w-2xl mx-auto space-y-3">
             <h2 className="font-play text-2xl sm:text-3xl md:text-4xl text-white font-normal">
               Villa Interior Design Services in Dubai
@@ -249,7 +249,7 @@ const VillaId = () => {
               1024: { slidesPerView: 3 },
               1280: { slidesPerView: 4 },
             }}
-            className="custom-swiper-theme !items-stretch"
+            className="custom-swiper-theme !items-stretch w-full"
           >
             {services.map((item, i) => (
               <SwiperSlide key={i} className="!h-auto flex">
@@ -292,7 +292,7 @@ const VillaId = () => {
               onClick={() => setSelectedService(null)}
             >
               <div 
-                className="bg-[#181818] border border-[#2E2E2E] max-w-3xl w-full rounded-sm overflow-hidden shadow-2xl relative my-auto"
+                className="bg-[#181818] border border-[#2E2E2E] max-w-3xl w-full rounded-sm overflow-hidden shadow-2xl relative my-auto max-h-[90vh] flex flex-col"
                 onClick={(e) => e.stopPropagation()}
               >
                 <button
@@ -302,7 +302,7 @@ const VillaId = () => {
                   ✕
                 </button>
 
-                <div className="relative h-56 sm:h-80 md:h-96 w-full bg-black">
+                <div className="relative h-48 sm:h-80 md:h-96 w-full shrink-0 bg-black">
                   <Image
                     src={selectedService.image}
                     alt={selectedService.title}
@@ -311,8 +311,8 @@ const VillaId = () => {
                   />
                 </div>
 
-                <div className="p-6 sm:p-8 space-y-4 max-h-[40vh] overflow-y-auto">
-                  <h3 className="font-play text-lg sm:text-2xl text-white font-medium border-b border-[#2E2E2E] pb-3">
+                <div className="p-6 sm:p-8 space-y-4 overflow-y-auto">
+                  <h3 className="font-play text-xl sm:text-2xl text-white font-medium border-b border-[#2E2E2E] pb-3">
                     {selectedService.title}
                   </h3>
                   <div className="text-xs sm:text-sm text-[#CFCFCF] leading-relaxed space-y-3 font-light">
@@ -328,8 +328,8 @@ const VillaId = () => {
           )}
         </div>
 
-        {/* 4. COST / CALLOUT SECTION */}
-        <div className="bg-[#181818]/90 border border-[#2E2E2E] p-4 sm:p-8 md:p-12 rounded-sm shadow-xl space-y-8">
+        {/* 4. COST / CALLOUT SECTION (LAST SECTION WITH ZERO BOTTOM MARGIN) */}
+        <div className="bg-[#181818]/90 border border-[#2E2E2E] p-4 sm:p-8 md:p-12 rounded-sm shadow-xl space-y-8 mb-0">
           <div className="pt-2 space-y-6">
             <div className="space-y-2">
               <h3 className="font-play text-lg sm:text-2xl text-white font-medium">
@@ -341,8 +341,8 @@ const VillaId = () => {
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-              <div className="lg:col-span-8 flex flex-col justify-between space-y-4">
-                <div className="overflow-x-auto border border-[#2E2E2E] rounded-sm">
+              <div className="lg:col-span-8 flex flex-col justify-between space-y-4 w-full overflow-hidden">
+                <div className="overflow-x-auto border border-[#2E2E2E] rounded-sm w-full">
                   <table className="w-full text-left border-collapse text-xs sm:text-sm min-w-[500px]">
                     <thead>
                       <tr className="bg-[#111111] text-white font-play border-b border-[#2E2E2E]">
@@ -388,9 +388,9 @@ const VillaId = () => {
                   fill
                   className="object-cover"
                 />
-                <div className="absolute bottom-0 right-0 bg-[#743e38] text-white p-4 text-center min-w-[130px] shadow-lg">
-                  <p className="text-lg font-bold">200+</p>
-                  <p className="text-[10px] uppercase tracking-wider">Projects Done</p>
+                <div className="absolute bottom-0 right-0 bg-[#743e38] text-white p-3 sm:p-4 text-center min-w-[110px] sm:min-w-[130px] shadow-lg">
+                  <p className="text-base sm:text-lg font-bold">200+</p>
+                  <p className="text-[9px] sm:text-[10px] uppercase tracking-wider">Projects Done</p>
                 </div>
               </div>
 
@@ -399,7 +399,7 @@ const VillaId = () => {
             <div className="pt-2">
               <a
                 href="/contact-us"
-                className="inline-block bg-[#743e38] text-white text-xs uppercase tracking-widest px-8 py-3 font-medium rounded-xs hover:bg-[#4e2825] transition-colors duration-300 text-center"
+                className="inline-block w-full sm:w-auto text-center bg-[#743e38] text-white text-xs uppercase tracking-widest px-8 py-3 font-medium rounded-xs hover:bg-[#4e2825] transition-colors duration-300"
               >
                 Contact Now
               </a>

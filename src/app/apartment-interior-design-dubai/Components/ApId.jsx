@@ -21,14 +21,12 @@ const services = [
     title: "Living Room Interior Design",
     image: "/images/gp-4.png",
     altText: "gp-4",
-    
     desc: "An apartment living room interior design in Dubai usually centers on making the main gathering space work for daily life and entertaining at once. Seating layout, media placement, and lighting are all planned around how the room actually gets used. Casa Kraft maps this out during the concept stage, before a single piece of furniture is chosen.",
   },
   {
     title: "Bedroom Interior Design",
     image: "/images/acacia-2.png",
     altText: "acacia-2",
-   
     desc: (
       <>
         <a 
@@ -45,7 +43,6 @@ const services = [
     title: " Kitchen Interior Design",
     image: "/images/acacia-3.png",
     altText: "acacia-3",
-    
     desc: (
       <>
         <a 
@@ -62,21 +59,18 @@ const services = [
     title: "Custom Joinery & Bespoke Furniture",
     image: "/images/executive-office-design-palm-jumeirah.webp",
     altText: "Luxury executive office interior design in Palm Jumeirah",
-    
-    desc: "Apartment joinery in Dubai comes out of Casa Kraft's own workshop: wardrobes, TV units, kitchen cabinetry and storage built to the exact unit rather than adapted from standard sizes. This is where luxury apartment interior design work in Dubai earns its name, and it's part of why Casa Kraft runs as a one-company, full-journey design and  build provider rather than a design studio that outsources the furniture.",
+    desc: "Apartment joinery in Dubai comes out of Casa Kraft's own workshop: wardrobes, TV units, kitchen cabinetry and storage built to the exact unit rather than adapted from standard sizes. This is where luxury apartment interior design work in Dubai earns its name, and it's part of why Casa Kraft runs as a one-company, full-journey design and build provider rather than a design studio that outsources the furniture.",
   },
   {
     title: "Lighting Design",
     image: "/images/bulgari-5.png",
     altText: "bulgari-5",
-    
-    desc: "Apartment lighting design does real work in a Dubai apartment, where natural light is often more limited than in a villa. Layered lighting tasks, ambient and accent shapes how a room reads day and night  and it's one of the first things Casa Kraft's designers plan for as part of every bespoke apartment interior design project,  not one of the last."
+    desc: "Apartment lighting design does real work in a Dubai apartment, where natural light is often more limited than in a villa. Layered lighting tasks, ambient and accent shapes how a room reads day and night and it's one of the first things Casa Kraft's designers plan for as part of every bespoke apartment interior design project, not one of the last."
   },
   {
     title: "Curtains & Soft Furnishings",
     image: "/images/ca-6.png",
     altText: "ca-6",
-    
     desc: "Apartment curtains and soft furnishing drapery, blinds, cushions and upholstery get planned as part of the same design as the joinery and furniture, not sourced separately afterward. See our dedicated curtains and blinds service for the full range.",
   },
 ];
@@ -85,7 +79,7 @@ const ApartmentId = () => {
   const [selectedService, setSelectedService] = useState(null);
 
   return (
-    <section className="bg-[#111111] text-[#CFCFCF] px-4 sm:px-8 md:px-14 lg:px-20 py-10 md:py-16 font-play my-24 overflow-x-hidden">
+    <section className="bg-[#111111] text-[#CFCFCF] px-4 sm:px-8 md:px-14 lg:px-20 pt-10 md:pt-16 pb-0 font-play mt-24 mb-0 overflow-x-hidden">
       <div className="mx-auto flex flex-col gap-24 max-w-7xl w-full">
 
         {/* 1. TOP STATS BAR */}
@@ -120,7 +114,7 @@ const ApartmentId = () => {
             {/* Left Content */}
             <div className="lg:col-span-6 space-y-6">
               <p className="text-xs sm:text-sm leading-relaxed text-[#CFCFCF]/90">
-                A well-designed apartment in Dubai works around how you actually live in it, not the other way around. That's the idea behind apartment interior design in Dubai  space planning shaped by your daily routine, custom joinery built to the unit and furniture, materials and lighting chosen for that specific apartment rather than adapted from somewhere else. {" "}
+                A well-designed apartment in Dubai works around how you actually live in it, not the other way around. That's the idea behind apartment interior design in Dubai space planning shaped by your daily routine, custom joinery built to the unit and furniture, materials and lighting chosen for that specific apartment rather than adapted from somewhere else. {" "}
                 <a 
                   href="https://casakraftinteriors.ae/" 
                   className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
@@ -180,7 +174,6 @@ const ApartmentId = () => {
                 <Image
                   src="/images/acacia-4.png"
                   alt="acacia-4"
-                  
                   fill
                   className="object-cover"
                 />
@@ -191,7 +184,6 @@ const ApartmentId = () => {
                   <Image
                     src="/images/acacia-6.png"
                     alt="acacia-6"
-                   
                     fill
                     className="object-cover"
                   />
@@ -200,7 +192,6 @@ const ApartmentId = () => {
                   <Image
                     src="/images/acacia-8.png"
                     alt="acacia-8"
-                    
                     fill
                     className="object-cover"
                   />
@@ -218,7 +209,7 @@ const ApartmentId = () => {
               Apartment Interior Design Services in Dubai
             </h2>
             <p className="text-xs sm:text-sm text-[#CFCFCF]/80">
-              Apartment interior designers at Casa Kraft cover the whole apartment ,  not isolated rooms, working as one apartment interior design company in Dubai rather than handing pieces of the job to separate vendors. Every service below is available as part of a turnkey design and build package or on its own.
+              Apartment interior designers at Casa Kraft cover the whole apartment , not isolated rooms, working as one apartment interior design company in Dubai rather than handing pieces of the job to separate vendors. Every service below is available as part of a turnkey design and build package or on its own.
             </p>
           </div>
 
@@ -244,7 +235,6 @@ const ApartmentId = () => {
                     <Image
                       src={service.image}
                       alt={service.altText}
-                      
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                     />
@@ -290,7 +280,6 @@ const ApartmentId = () => {
                   <Image
                     src={selectedService.image}
                     alt={selectedService.altText || selectedService.title}
-                   
                     fill
                     className="object-cover"
                   />
@@ -313,8 +302,8 @@ const ApartmentId = () => {
           )}
         </div>
 
-        {/* 4. WHY APARTMENT INTERIOR DESIGN MATTERS */}
-        <div className="bg-[#181818]/90 border border-[#2E2E2E] p-4 sm:p-8 md:p-12 rounded-sm shadow-xl space-y-8">
+        {/* 4. WHY APARTMENT INTERIOR DESIGN MATTERS (LAST SECTION) */}
+        <div className="bg-[#181818]/90 border border-[#2E2E2E] p-4 sm:p-8 md:p-12 rounded-sm shadow-xl space-y-8 mb-0">
           <div className="pt-2 sm:pt-6 space-y-6">
             <div className="space-y-4">
               <h2 className="font-play text-xl sm:text-2xl text-white font-medium">
@@ -409,7 +398,6 @@ const ApartmentId = () => {
                 <Image
                   src="/images/ca-1.png"
                   alt="ca-1"
-                 
                   fill
                   className="object-cover"
                 />

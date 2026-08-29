@@ -12,7 +12,7 @@ const services = [
   },
   {
     title: "Apartment Interior Design In palm jumeirah",
-    bgImage: "/images/pja-7.png",
+    bgImage: "/images/luxury-apartment-interior-design-palm-jumeirah.webp",
     link: "/apartment-design-palm-jumeirah",
   },
   {

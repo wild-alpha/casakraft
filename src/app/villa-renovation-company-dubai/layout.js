@@ -1,9 +1,9 @@
 import '../globals.css';
 
 export const metadata = {
-  title: "Villa Renovation Company Dubai - Casa Kraft Interiors",
+  title: "Villa Renovation Company in Dubai | Casa Kraft Interiors",
   description:
-    "Looking for a villa renovation company in Dubai? Casa Kraft Interiors delivers luxury villa remodeling, premium fit-out, and complete renovation solutions.",
+    "Casa Kraft is a villa renovation company in Dubai — civil works, MEP, custom joinery, and approvals, all handled in-house. Free consultation.",
   keywords: [
     "villa renovation company Dubai",
     "villa renovation Dubai",

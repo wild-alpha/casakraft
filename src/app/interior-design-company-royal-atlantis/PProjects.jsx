@@ -7,7 +7,8 @@ import Link from "next/link";
 const services = [
   {
     title: "Apartment Interior Design Atlantis The Royal",
-    bgImage: "/images/atr-2.png",
+    bgImage: "/images/atlantis-the-royal-apartment-living-dining-interior.webp",
+    link: "atlantis-the-royal-apartment-interior-design",
   },
   {
     title: "Penthouse Interior Design Atlantis The Royal",
@@ -196,34 +197,35 @@ const AboutSection = () => {
         </div>
         
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
+       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
   {services.map((service, idx) => (
-  <div
-    key={idx}
-    className="group relative h-[250px] rounded-2xl overflow-hidden shadow-lg"
-  >
-    <Image
-      src={service.bgImage}
-      alt={service.title}
-      fill
-      className="object-cover transition-transform duration-700 group-hover:scale-110"
-    />
+    <Link
+      key={idx}
+      href={service.link || "#"}
+      className="group relative h-[250px] rounded-2xl overflow-hidden shadow-lg block"
+    >
+      <Image
+        src={service.bgImage}
+        alt={service.title}
+        fill
+        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw"
+        className="object-cover transition-transform duration-700 group-hover:scale-110"
+      />
 
-    <div className="absolute inset-0 bg-black/50 group-hover:bg-black/60 transition" />
+      <div className="absolute inset-0 bg-black/50 group-hover:bg-black/60 transition" />
 
-    <div className="absolute inset-0 z-10 flex flex-col justify-end p-6 text-white">
-      <h3 className="text-md font-conthrax mb-2">
-        {service.title}
-      </h3>
+      <div className="absolute inset-0 z-10 flex flex-col justify-end p-6 text-white">
+        <h3 className="text-md font-conthrax mb-2">
+          {service.title}
+        </h3>
 
-      <p className="text-sm text-gray-200 leading-relaxed">
-        {service.description}
-      </p>
-    </div>
-  </div>
-))}
+        <p className="text-sm text-gray-200 leading-relaxed">
+          {service.description}
+        </p>
+      </div>
+    </Link>
+  ))}
 </div>
-    
     </section>
             
             <section className="bg-[#000000] py-10">

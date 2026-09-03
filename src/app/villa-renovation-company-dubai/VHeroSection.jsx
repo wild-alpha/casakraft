@@ -445,10 +445,7 @@ const VHeroSection = () => {
         </div>
       </div>
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
-      />
+    
     </div>
   );
 };

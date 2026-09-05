@@ -10,7 +10,7 @@ const PHeroSection = () => {
       {/* Background Image */}
       <Image
         src="/images/apartment living room Atlantis The Royal Residences Dubai.png"
-        alt="Luxury Interior Design Dubai in palm jumeirah"
+        alt="Luxury Interior Design Dubai in Atlantis The Royal Residences"
         fill
         priority
         className="object-cover"

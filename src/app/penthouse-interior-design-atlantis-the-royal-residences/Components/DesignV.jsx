@@ -1,5 +1,3 @@
-"use client";
-
 import React from "react";
 import Link from "next/link";
 
@@ -19,7 +17,7 @@ const DesignV = () => {
 
         {/* Sub-text */}
         <p className="text-[#CFCFCF] text-xs sm:text-[15px] mb-6 font-normal max-w-xl mx-auto leading-[1.45]">
-          Apartment Interior Design & Fit-Out Company in Palm Jumeirah, Dubai
+          Penthouse Interior Design &amp; Fit-Out for Atlantis The Royal Residences, Dubai
         </p>
 
         {/* Action Buttons */}

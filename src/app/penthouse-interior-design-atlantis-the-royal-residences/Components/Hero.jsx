@@ -15,6 +15,7 @@ const Hero = () => {
 
   const [loading, setLoading] = useState(false);
   const [status, setStatus] = useState("");
+  const [isError, setIsError] = useState(false);
 
   const handleChange = (e) => {
     setFormData((prev) => ({
@@ -28,13 +29,14 @@ const Hero = () => {
 
     setLoading(true);
     setStatus("");
+    setIsError(false);
 
     try {
       const payload = {
         name: `${formData.firstName} ${formData.lastName}`.trim(),
         email: formData.email,
         phone: formData.phone,
-        subject: "Atlantis The Royal Penthouse Interior Design Enquiry",
+        subject: "Atlantis The Royal Residences Penthouse Interior Design Enquiry",
         message: formData.description,
       };
 
@@ -50,6 +52,7 @@ const Hero = () => {
 
       if (res.ok && data.ok) {
         setStatus("Message sent successfully.");
+        setIsError(false);
 
         setFormData({
           firstName: "",
@@ -60,10 +63,12 @@ const Hero = () => {
         });
       } else {
         setStatus(data.error || "Failed to send message.");
+        setIsError(true);
       }
     } catch (error) {
       console.error("Form submit error:", error);
       setStatus("Failed to send message. Please try again.");
+      setIsError(true);
     } finally {
       setLoading(false);
     }
@@ -73,10 +78,11 @@ const Hero = () => {
     <div className="relative w-full h-auto md:h-[500px] lg:h-[550px] overflow-hidden bg-[#111111]">
       <Image
         src="/images/penthouse-interior-design-atlantis-the-royal-dubai.webp"
-        alt="Luxury penthouse interior design at Atlantis The Royal Dubai"
-        title="Penthouse Interior Design at Atlantis The Royal Dubai"
+        alt="Luxury penthouse interior design in Atlantis The Royal Residences, Dubai"
+        title="Penthouse Interior Design in Atlantis The Royal Residences, Dubai"
         width={1920}
         height={1080}
+        sizes="100vw"
         priority
         className="absolute inset-0 w-full h-full object-cover"
       />
@@ -86,11 +92,11 @@ const Hero = () => {
       <div className="relative z-20 mt-[0.5in] flex flex-col lg:flex-row items-center justify-between w-full h-full px-4 md:px-10 lg:px-20 py-10 gap-8">
         <div className="text-[#F3F1EC] max-w-xl">
           <h1 className="font-play text-[38px] font-normal leading-[1.12] tracking-[-0.02em] text-white sm:text-[44px] lg:text-[46px]">
-            Penthouse Interior Design at Atlantis The Royal
+            Penthouse Interior Design in Atlantis The Royal Residences
           </h1>
 
           <p className="mt-3 max-w-[550px] font-play text-[16px] font-normal leading-[1.45] text-white/95 sm:text-[18px] lg:text-[19px]">
-            Casa Kraft Interiors delivers luxury interiors, custom joinery, 3D design and turnkey fit-out for single-level, duplex and triplex penthouses at Atlantis The Royal.
+            Casa Kraft Interiors delivers luxury interiors, custom joinery, 3D design and turnkey fit-out for single-level, duplex and triplex penthouses in Atlantis The Royal Residences.
           </p>
           <div className="mt-9 flex flex-wrap items-center gap-5">
             <Link
@@ -108,12 +114,14 @@ const Hero = () => {
         >
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             <div>
-              <label className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
+              <label htmlFor="firstName" className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
                 First Name
               </label>
 
               <input
+                id="firstName"
                 type="text"
+                autoComplete="given-name"
                 name="firstName"
                 value={formData.firstName}
                 onChange={handleChange}
@@ -124,12 +132,14 @@ const Hero = () => {
             </div>
 
             <div>
-              <label className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
+              <label htmlFor="lastName" className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
                 Last Name
               </label>
 
               <input
+                id="lastName"
                 type="text"
+                autoComplete="family-name"
                 name="lastName"
                 value={formData.lastName}
                 onChange={handleChange}
@@ -139,12 +149,14 @@ const Hero = () => {
             </div>
 
             <div>
-              <label className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
+              <label htmlFor="email" className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
                 Email
               </label>
 
               <input
+                id="email"
                 type="email"
+                autoComplete="email"
                 name="email"
                 value={formData.email}
                 onChange={handleChange}
@@ -155,12 +167,14 @@ const Hero = () => {
             </div>
 
             <div>
-              <label className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
+              <label htmlFor="phone" className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
                 Phone
               </label>
 
               <input
-                type="text"
+                id="phone"
+                type="tel"
+                autoComplete="tel"
                 name="phone"
                 value={formData.phone}
                 onChange={handleChange}
@@ -172,16 +186,17 @@ const Hero = () => {
           </div>
 
           <div className="mt-3">
-            <label className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
+            <label htmlFor="description" className="text-[10px] uppercase tracking-wider font-medium text-[#CFCFCF]">
               Description
             </label>
 
             <textarea
+              id="description"
               name="description"
               value={formData.description}
               onChange={handleChange}
               rows={3}
-              placeholder="Tell us about your Atlantis The Royal penthouse project..."
+              placeholder="Tell us about your Atlantis The Royal Residences penthouse project..."
               className="w-full mt-1 p-2 text-xs bg-[#1C1C1C] text-[#F3F1EC] rounded-sm outline-none border border-[#2E2E2E] focus:border-[#743e38] placeholder:text-[#CFCFCF]/30 transition"
             />
           </div>
@@ -196,10 +211,10 @@ const Hero = () => {
 
           {status && (
             <p
+              role="status"
+              aria-live="polite"
               className={`mt-4 text-center text-xs ${
-                status.includes("success")
-                  ? "text-[#743e38]"
-                  : "text-red-400"
+                isError ? "text-red-400" : "text-[#743e38]"
               }`}
             >
               {status}

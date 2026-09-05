@@ -6,13 +6,15 @@ import Link from "next/link";
 
 const services = [
   {
-    title: "Apartment Interior Design Atlantis The Royal",
+    title: "Apartment Interior Design Atlantis The Royal Residences",
     bgImage: "/images/atlantis-the-royal-apartment-living-dining-interior.webp",
-    link: "atlantis-the-royal-apartment-interior-design",
+    link:"/apartment-interior-design-atlantis-the-royal-residences",
+    
   },
   {
-    title: "Penthouse Interior Design Atlantis The Royal",
-    bgImage: "/images/penthouse living room Atlantis The Royal Dubai.png",
+    title: "Penthouse Interior Design Atlantis The Royal Residences",
+    bgImage: "/images/2026-luxury-penthouse-interior-trends-dubai.webp",
+    link:"/penthouse-interior-design-atlantis-the-royal-residences",
   },
   {
     title: "Custom Furniture & Joinery Atlantis The Royal",
@@ -41,29 +43,29 @@ const ATRProjects = [
 ];
 const faqs = [
   {
-  question: 'What is the average time required to design interiors for luxury residences?',
-  answer:
-    'The timeline typically ranges from 8 to 20 weeks, depending on the villa size, design complexity and scope of work. Larger or highly customized projects may require additional time.',
-},
-  {
-    question: 'Do you offer furniture supplies?',
+    question: 'How long does an interior design project take in Atlantis The Royal Residences?',
     answer:
-      'Yes, our team provides a full range of furniture supply services for all villas in Dubai. The products that come under this category consist of joinery, custom furniture, wardrobes, TV cabinets and top brand furniture lines.',
+      'Most projects run 8 to 20 weeks, depending on the size of the unit, the complexity of the design and the scope of work. Larger penthouses and highly customised schemes may need longer.',
   },
   {
-    question: 'Which styles do you design in?',
+    question: 'Do you supply furniture and joinery?',
     answer:
-      'Our interior designers create villas in various styles, such as ultra luxury, modern, contemporary, Arabic, transitional, classic and minimalist designs. The designs of our villas are customized based on your preference, lifestyle and architecture of your villa.',
+      'Yes. We supply bespoke joinery, custom furniture, wardrobes and TV cabinets from our own factory, alongside pieces from leading furniture brands.',
+  },
+  {
+    question: 'Which interior design styles do you work in?',
+    answer:
+      'We design in ultra-luxury, modern, contemporary, Arabic, transitional, classic and minimalist styles, matched to your preference and the architecture of your residence.',
   },
   {
     question: 'Do you offer full renovation services?',
     answer:
-      'Certainly. We offer premium renovation services that include floors, ceilings, kitchens, bathrooms, bespoke joinery, and lighting, among other aspects.',
+      'Yes. Our renovation work covers flooring, ceilings, kitchens, bathrooms, bespoke joinery and lighting, delivered as a single turnkey package.',
   },
   {
-    question: 'Can I visit your office?',
+    question: 'Can I visit your showroom?',
     answer:
-      'Of course, you can visit us at our showroom located at Sheikh Zayed Road, Dubai. In our showroom, you will be able to see samples of materials and finishes we use for designing villa interiors, furniture, and more.',
+      'Yes. Our showroom is at The Curve Building, Showroom G11, Sheikh Zayed Service Road, Al Quoz, Dubai, where you can see material and finish samples in person.',
   },
 ];
 /* =========================
@@ -79,7 +81,7 @@ const TestimonialCarousel = () => {
     {
       quote:
         "They really outdid themselves in terms of professionalism, creativity and exceptional  service provided. From initial design to execution and final styling all aspects were taken care of by Casa Kraft.",
-      author: "Daniel Mitchel, One at Palm Jumeirah",
+      author: "Daniel Mitchel, ATR Residences",
     },
     {
       quote:
@@ -402,7 +404,7 @@ const AboutSection = () => {
     <h3 className="text-[#4eb5a9] text-2xl font-conthrax mb-2 leading-tight">
       Master Bedroom & Private Suite Design
       </h3>
-       <p className="text-sm text-white/70">We provide <b><a href="https://casakraftinteriors.ae/bedroom-interior-design-trends"></a>luxury bedroom designs</b> , drawing inspiration from top-notch hospitality experiences around the globe. From custom bedheads and walk in closets to custom lighting and furniture, each design offers maximum luxury with consistency in its design elements.</p>
+       <p className="text-sm text-white/70">We provide <b><a href="/bedroom-interior-design-trends">luxury bedroom designs</a></b> , drawing inspiration from top-notch hospitality experiences around the globe. From custom bedheads and walk in closets to custom lighting and furniture, each design offers maximum luxury with consistency in its design elements.</p>
       <div className="space-y-4 text-white ">
 
         <div>

@@ -17,7 +17,7 @@ const TestimonialCarousel = () => {
     {
       quote:
         "From the first site visit to final styling, one team handled everything, including the building approvals we were dreading. Worth the investment.",
-      author: "Dana Al Kaabi, Atlantis The Royal",
+      author: "Dana Al Kaabi, Atlantis The Royal Residences",
     },
   ];
 
@@ -49,12 +49,12 @@ const TestimonialCarousel = () => {
           </h2>
           <p className="text-xs md:text-sm text-[#CFCFCF] leading-relaxed max-w-2xl mx-auto">
             Casa Kraft has one documented project at this address so far — the Royal Atlantis Apartment currently shown on our{" "}
-            <a
-              href="https://casakraftinteriors.ae/gallery"
+            <Link
+              href="/gallery"
               className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
             >
               project gallery
-            </a>
+            </Link>
             .
           </p>
         </div>
@@ -115,7 +115,7 @@ const krSteps = [
   { id: '03', title: 'Concept & 3D Design', desc: 'Mood boards plus a walkthrough-ready 3D model of the proposed design.' },
   { id: '04', title: 'Material & Furniture Selection', desc: 'Finalize stone, joinery finishes, fabrics, and furniture from the approved concept.' },
   { id: '05', title: 'Detailed Quotation', desc: 'Itemized cost breakdown by room and scope.' },
-  { id: '06', title: 'Nakheel & Building Approvals', desc: 'Casa Kraft submits and manages the NOC process on your behalf.' },
+  { id: '06', title: 'Building Approvals & NOC', desc: 'Casa Kraft submits and manages the NOC process on your behalf.' },
   { id: '07', title: 'Execution', desc: 'In-house joinery production runs in parallel with on-site works to hold the schedule.' },
   { id: '08', title: 'Final Styling & Handover', desc: 'Furniture placement, styling, and a final walkthrough before keys are back to you.' },
 ];
@@ -133,44 +133,44 @@ const serviceAreas = [
 const designStyles = [
   {
     title: "Contemporary luxury",
-    desc: "Clean lines, premium materials, and restrained detailing define this style, avoiding ornament in favour of quality execution. It suits apartment interior design at Atlantis The Royal particularly well, where the base architecture is already bold enough on its own.",
+    desc: "Clean lines, premium materials, and restrained detailing define this style, avoiding ornament in favour of quality execution. It suits apartment interior design in Atlantis The Royal Residences particularly well, where the base architecture is already bold enough on its own.",
     image: "/images/atlantis-the-royal-apartment-living-room-design.webp",
-    altText: "Contemporary living room design at Atlantis The Royal",
-    imageTitle: "Atlantis The Royal Apartment Living Room Design",
+    altText: "Contemporary living room design in Atlantis The Royal Residences",
+    imageTitle: "Atlantis The Royal Residences Apartment Living Room Design",
   },
   {
     title: "Modern minimal",
     desc: "Simple colour schemes and negative spaces ensure that each item is justified by giving it purpose and designing furniture to be both functional and stylish. It is appropriate for people seeking a luxurious yet clutter-free apartment interior design.",
     image: "/images/atlantis-the-royal-apartment-living-dining-interior.webp",
-    altText: "Open-plan living and dining interior at Atlantis The Royal",
-    imageTitle: "Open-Plan Living and Dining at Atlantis The Royal",
+    altText: "Open-plan living and dining interior in Atlantis The Royal Residences",
+    imageTitle: "Open-Plan Living and Dining in Atlantis The Royal Residences",
   },
   {
     title: "Warm minimalism",
-    desc: "2026's dominant direction across Dubai: soft neutrals, natural textures, and layered lighting replace stark white-on-white schemes. It's currently the most requested style for Atlantis The Royal apartment living room design and primary suites alike.",
+    desc: "2026's dominant direction across Dubai: soft neutrals, natural textures, and layered lighting replace stark white-on-white schemes. It's currently the most requested style for Atlantis The Royal Residences apartment living room design and primary suites alike.",
     image: "/images/atlantis-the-royal-warm-minimalist-interior.webp",
-    altText: "Warm minimalist apartment interior at Atlantis The Royal",
+    altText: "Warm minimalist apartment interior in Atlantis The Royal Residences",
     imageTitle: "Warm Minimalist Apartment Interior",
   },
   {
     title: "Contemporary classic",
     desc: "Traditional proportions and detailing are rendered in a current material palette, blending timeless structure with present-day finishes. Casa Kraft applies this through custom joinery and tailored millwork rather than off-the-shelf classical trim.",
     image: "/images/atlantis-the-royal-contemporary-classic-interior.webp",
-    altText: "Contemporary classic apartment interior at Atlantis The Royal",
+    altText: "Contemporary classic apartment interior in Atlantis The Royal Residences",
     imageTitle: "Contemporary Classic Apartment Interior",
   },
   {
     title: "Modern Arabic",
-    desc: "Arabic architectural motifs and craftsmanship are reinterpreted with clean, current lines: arched details, geometric pattern work, and warm materials without feeling dated. It's a popular choice for owners who want Atlantis The Royal custom joinery and furniture that nods to regional design heritage.",
+    desc: "Arabic architectural motifs and craftsmanship are reinterpreted with clean, current lines: arched details, geometric pattern work, and warm materials without feeling dated. It's a popular choice for owners who want Atlantis The Royal Residences custom joinery and furniture that nods to regional design heritage.",
     image: "/images/atlantis-the-royal-modern-arabic-interior-design.webp",
-    altText: "Modern Arabic interior design at Atlantis The Royal",
-    imageTitle: "Modern Arabic Interior Design at Atlantis The Royal",
+    altText: "Modern Arabic interior design in Atlantis The Royal Residences",
+    imageTitle: "Modern Arabic Interior Design in Atlantis The Royal Residences",
   },
   {
     title: "Hotel-inspired luxury",
-    desc: "Layered lighting, tactile materials, and furniture scaled and finished the way five-star hospitality interiors are, without copying any one property's specific look. This is one of the most requested styles for Atlantis The Royal apartment interior design, where residents already live alongside five-star design daily.",
+    desc: "Layered lighting, tactile materials, and furniture scaled and finished the way five-star hospitality interiors are, without copying any one property's specific look. This is one of the most requested styles for Atlantis The Royal Residences apartment interior design, where residents already live alongside five-star design daily.",
     image: "/images/atlantis-the-royal-hotel-inspired-apartment-interior.webp",
-    altText: "Hotel-inspired luxury apartment interior at Atlantis The Royal",
+    altText: "Hotel-inspired luxury apartment interior in Atlantis The Royal Residences",
     imageTitle: "Hotel-Inspired Luxury Apartment Interior",
   },
 ];
@@ -204,7 +204,7 @@ const comparisonRows = [
   {
     factor: "Approvals",
     developer: "Not applicable — unit delivered as-is",
-    casaKraft: "Casa Kraft manages Nakheel and building NOC for you",
+    casaKraft: "Casa Kraft manages the building NOC for you",
   },
   {
     factor: "Personalization",
@@ -220,7 +220,7 @@ const comparisonRows = [
 
 const commonMistakes = [
   {
-    title: "Skipping Nakheel or building-management approval before starting work",
+    title: "Skipping building-management approval before starting work",
     desc: "Wet-area changes, structural joinery adjustments, and anything affecting shared risers typically need sign-off before a contractor can begin.",
   },
   {
@@ -247,7 +247,7 @@ const commonMistakes = [
 
 const faqs = [
   {
-    question: "Which interior design company can design apartments at Atlantis The Royal?",
+    question: "Which interior design company can design apartments at Atlantis The Royal Residences?",
     answer:
       "Casa Kraft has executed over 200 interior designs and renovations for Dubai properties, where our internal team takes care of all aspects – design, bespoke joinery, and approval within a single contract.",
   },
@@ -267,9 +267,9 @@ const faqs = [
       "Yes, most of our work at this address is post-handover renovation and re-design rather than first fit-out. For units placed in a managed rental programme, Casa Kraft can specify more durable, performance-grade materials and furniture built for higher turnover, without sacrificing the finish.",
   },
   {
-    question: "Does Casa Kraft handle Nakheel and building-management approvals for interior changes?",
+    question: "Does Casa Kraft handle building-management approvals for interior changes?",
     answer:
-      "Yes. Casa Kraft's in-house team prepares and submits the NOC application to Nakheel and building management before work begins, covering wet-area changes, joinery affecting risers, and any scope that needs sign-off managed as part of the project, not billed separately.",
+      "Yes. Casa Kraft's in-house team prepares and submits the NOC application to building management before work begins, covering wet-area changes, joinery affecting risers, and any scope that needs sign-off managed as part of the project, not billed separately.",
   },
   {
     question: "What affects the cost of apartment interior design at this address?",
@@ -308,8 +308,8 @@ const DProjects = () => {
       </p>
       <p className="text-xs md:text-sm leading-relaxed text-[#CFCFCF]">
         Casa Kraft is a{" "}
-        <a 
-          href="https://www.google.com/search?kgmid=/g/11yql27kgy&hl=en-PK&q=Interior+Design+Company+in+Dubai+-+Casa+Kraft+Interiors&shem=epsd1,ltae,rimspwouoe&shndl=30&source=sh/x/loc/osrp/m5/1&kgs=e586e786a2d665fb&utm_source=epsd1,ltae,rimspwouoe,sh/x/loc/osrp/m5/1" 
+        <a
+          href="https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID" 
           className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
         >
           showroom-based interior design company in Dubai
@@ -322,9 +322,10 @@ const DProjects = () => {
     <div className="relative h-[250px] sm:h-[320px] w-full border border-[#2E2E2E]">
       <Image
         src="/images/atlantis-the-royal-apartment-3d-interior-design.webp"
-        alt="3D interior design planning for an Atlantis The Royal apartment"
-        title="3D Interior Design Planning for Atlantis The Royal"
+        alt="3D interior design planning for an Atlantis The Royal Residences apartment"
+        title="3D Interior Design Planning for Atlantis The Royal Residences"
         fill
+        sizes="(max-width: 768px) 100vw, 50vw"
         className="object-cover"
       />
     </div>
@@ -340,9 +341,10 @@ const DProjects = () => {
     <div className="relative w-full h-full min-h-[300px] border border-[#2E2E2E]">
       <Image
         src="/images/atlantis-the-royal-curved-furniture-interior.webp"
-        alt="Curved sculptural furniture in an Atlantis The Royal apartment"
+        alt="Curved sculptural furniture in an Atlantis The Royal Residences apartment"
         title="Curved Sculptural Furniture in a Luxury Apartment"
         fill
+        sizes="(max-width: 768px) 100vw, 50vw"
         className="object-cover"
       />
     </div>
@@ -350,7 +352,7 @@ const DProjects = () => {
     {/* TEXT CONTAINER (RIGHT SIDE) */}
     <div className="space-y-4 flex flex-col justify-center">
       <h2 className="text-2xl md:text-3xl text-white font-normal">
-        2026 Interior Design Trends for Luxury Atlantis The Royal Apartments
+        2026 Interior Design Trends for Luxury Atlantis The Royal Residences Apartments
       </h2>
       
       <div className="space-y-2 pt-1">
@@ -399,9 +401,10 @@ const DProjects = () => {
   <div className="relative w-full h-[120px] mb-6 border-b border-[#2E2E2E] overflow-hidden">
     <Image
       src="/images/atlantis-the-royal-apartment-kitchen-details.webp"
-      alt="Bespoke kitchen cabinetry and stone details at Atlantis The Royal"
-      title="Bespoke Kitchen Details at Atlantis The Royal"
+      alt="Bespoke kitchen cabinetry and stone details in Atlantis The Royal Residences"
+      title="Bespoke Kitchen Details in Atlantis The Royal Residences"
       fill
+      sizes="(max-width: 768px) 100vw, 50vw"
       className="object-cover"
     />
     <div className="absolute inset-0 bg-black/50 flex items-center justify-center p-2 text-center">
@@ -441,7 +444,7 @@ const DProjects = () => {
         Right Kind Of Furniture For Your Apartment Design Is Crucial
       </h2>
       <p className="text-xs md:text-sm leading-relaxed text-[#CFCFCF]">
-        Every wardrobe, TV unit, and bespoke furniture piece under our Atlantis The Royal custom joinery and furniture service is designed, built, and installed by Casa Kraft's in-house joinery team, not outsourced to a third-party workshop, which keeps finish quality and delivery timelines under one roof.
+        Every wardrobe, TV unit, and bespoke furniture piece under our Atlantis The Royal Residences custom joinery and furniture service is designed, built, and installed by Casa Kraft's in-house joinery team, not outsourced to a third-party workshop, which keeps finish quality and delivery timelines under one roof.
       </p>
 
       <h3 className="text-sm md:text-base text-white font-medium pt-1">
@@ -456,7 +459,7 @@ const DProjects = () => {
     <div className="relative w-full h-[250px] md:h-full min-h-[250px] border border-[#2E2E2E] overflow-hidden">
       <Image
         src="/images/atlantis-the-royal-apartment-material-selection.webp"
-        alt="Luxury interior materials for Atlantis The Royal apartment design"
+        alt="Luxury interior materials for Atlantis The Royal Residences apartment design"
         title="Luxury Interior Material Selection"
         fill
         sizes="(max-width: 768px) 100vw, 50vw"
@@ -479,7 +482,7 @@ const DProjects = () => {
       </h2>
 
       <p className="text-[#CFCFCF] text-xs md:text-sm leading-[1.65]">
-        Casa Kraft delivers the best interior design services across Dubai's leading residential communities, including Palm Jumeirah, Dubai Marina, Damac Hills, Business Bay, Downtown Dubai, Bluewaters Dubai, and Dubai Creek Harbour. Our team manages approvals from authorities such as Nakheel, Emaar, Trakhees, and Dubai Municipality, ensuring a smooth project from start to finish.
+        Casa Kraft delivers interior design and fit-out across Dubai's leading residential addresses. Our team manages building-management, Trakhees and Dubai Municipality approvals as part of the project, so your fit-out runs from first submission to handover without you chasing paperwork.
       </p>
     </div>
 
@@ -542,7 +545,7 @@ const DProjects = () => {
           ✓
         </div>
         <h3 className="text-white text-lg font-bold mb-2">
-          Start Your Atlantis The Royal Apartment Design Today!
+          Start Your Atlantis The Royal Residences Apartment Design Today!
         </h3>
         <p className="text-xs text-[#CFCFCF]/60 font-semibold uppercase mb-2">
           24/7 Support
@@ -562,21 +565,22 @@ const DProjects = () => {
     <div className="relative h-[250px] md:h-auto border border-[#2E2E2E]">
       <Image
         src="/images/atlantis-the-royal-apartment-bespoke-furniture.webp"
-        alt="Bespoke luxury furniture in an Atlantis The Royal apartment"
+        alt="Bespoke luxury furniture in an Atlantis The Royal Residences apartment"
         title="Bespoke Furniture for Atlantis The Royal Residences"
         fill
+        sizes="(max-width: 768px) 100vw, 50vw"
         className="object-cover"
       />
     </div>
 
     {/* STATS CARD */}
     <div className="bg-[#2E2E2E] text-white p-6 flex flex-col justify-center items-center text-center">
-      <h2 className="text-4xl font-bold mb-2">8+ Years</h2>
+      <div className="text-4xl font-bold mb-2">8+ Years</div>
       <p className="text-xs uppercase tracking-widest font-semibold mb-3">
         On The Market
       </p>
       <p className="text-xs text-neutral-200 leading-relaxed">
-        We deliver luxury apartment interior design, custom joinery and turnkey fit-out tailored to your lifestyle, preferred style and layout at Atlantis The Royal.
+        We deliver luxury apartment interior design, custom joinery and turnkey fit-out tailored to your lifestyle, preferred style and layout in Atlantis The Royal Residences.
       </p>
     </div>
   </div>
@@ -594,9 +598,10 @@ const DProjects = () => {
     <div className="w-full md:w-1/3 h-[120px] md:h-[80px] relative border border-[#2E2E2E]">
       <Image
         src="/images/atlantis-the-royal-apartment-soft-furnishings.webp"
-        alt="Luxury curtains and soft furnishings at Atlantis The Royal"
+        alt="Luxury curtains and soft furnishings in Atlantis The Royal Residences"
         title="Luxury Curtains and Soft Furnishings"
         fill
+        sizes="(max-width: 768px) 100vw, 50vw"
         className="object-cover"
       />
     </div>
@@ -745,9 +750,10 @@ const DProjects = () => {
     <div className="relative w-full h-[300px] md:h-full min-h-[300px] border border-[#2E2E2E]">
       <Image
         src="/images/atlantis-the-royal-apartment-bathroom-design.webp"
-        alt="Luxury bathroom design at Atlantis The Royal Dubai"
-        title="Luxury Bathroom Interior Design at Atlantis The Royal"
+        alt="Luxury bathroom design in Atlantis The Royal Residences, Dubai"
+        title="Luxury Bathroom Interior Design in Atlantis The Royal Residences"
         fill
+        sizes="(max-width: 768px) 100vw, 50vw"
         className="object-cover"
       />
     </div>
@@ -760,9 +766,10 @@ const DProjects = () => {
   <div className="absolute inset-0 opacity-20">
     <Image 
       src="/images/atlantis-the-royal-apartment-interior-design-dubai.webp" 
-      alt="Luxury apartment interior design at Atlantis The Royal Dubai" 
-      title="Luxury Apartment Interior Design at Atlantis The Royal"
-      fill 
+      alt="Luxury apartment interior design in Atlantis The Royal Residences, Dubai" 
+      title="Luxury Apartment Interior Design in Atlantis The Royal Residences"
+      fill
+      sizes="(max-width: 768px) 100vw, 50vw"
       className="object-cover" 
     />
   </div>
@@ -773,13 +780,13 @@ const DProjects = () => {
     </h2>
 
     <p className="text-xs md:text-sm text-[#CFCFCF] max-w-3xl mx-auto mb-4 leading-relaxed">
-      Ready to get started on interior design services for your apartment at Atlantis The Royal? Hire an interior designer for your Atlantis The Royal apartment and have Casa Kraft's team work on creating an ideal place that suits you perfectly.{" "}
-      <a 
-        href="https://casakraftinteriors.ae/contact-us" 
+      Ready to get started on interior design services for your apartment in Atlantis The Royal Residences? Hire an interior designer for your Atlantis The Royal Residences apartment and have Casa Kraft's team work on creating an ideal place that suits you perfectly.{" "}
+      <Link
+        href="/contact-us" 
         className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
       >
         Schedule a free consultation
-      </a>
+      </Link>
       {" "}and site visit where we will discuss your needs and give you a comprehensive 3D concept.
     </p>
 

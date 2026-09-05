@@ -27,21 +27,21 @@ const services = [
 
   {
     title: (
-      <a href="https://casakraftinteriors.ae/kitchen-interior-design-in-dubai" className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300">
+      <Link href="/kitchen-interior-design-in-dubai" className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300">
         Kitchens
-      </a>
+      </Link>
     ),
     image: "/images/luxury-penthouse-kitchen-interior-atlantis-the-royal.webp",
-    altText: "Luxury penthouse kitchen interior at Atlantis The Royal",
-    imageTitle: "Luxury Penthouse Kitchen at Atlantis The Royal",
+    altText: "Luxury penthouse kitchen interior in Atlantis The Royal Residences",
+    imageTitle: "Luxury Penthouse Kitchen in Atlantis The Royal Residences",
     desc: "Kitchen interior design concentrates on upgrading materials by introducing stone or engineered-stone worktops, appliance panelling, and proper lighting in task, ambient and accent zones, as well as rearranging the kitchen where possible. First, the Casa Kraft team checks its feasibility with the building management.",
   },
 
   {
     title: (
-      <a href="https://casakraftinteriors.ae/bedroom-interior-design-trends" className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300">
+      <Link href="/bedroom-interior-design-trends" className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300">
         Bedroom &amp; Bathrooms
-      </a>
+      </Link>
     ),
     image: "/images/luxury-penthouse-master-bedroom-dubai.webp",
     altText: "Luxury penthouse master bedroom interior design Dubai",
@@ -78,7 +78,7 @@ const services = [
     image: "/images/smart-home-automation-luxury-penthouse-dubai.png",
     altText: "Smart home automation integrated into a luxury Dubai penthouse",
     imageTitle: "Smart Home Automation in Luxury Penthouse Dubai",
-    desc: "A premium penthouse interior design at Atlantis The Royal is incomplete without automation. Casa Kraft integrates smart home systems from the design stage: lighting scenes controlled from a single panel or your phone, and disappearing audiovisual systems that blend into the architecture until called into service. For every smart home penthouse project, Casa Kraft selects automation partners whose technology has been tested.",
+    desc: "A premium penthouse interior design in Atlantis The Royal Residences is incomplete without automation. Casa Kraft integrates smart home systems from the design stage: lighting scenes controlled from a single panel or your phone, and disappearing audiovisual systems that blend into the architecture until called into service. For every smart home penthouse project, Casa Kraft selects automation partners whose technology has been tested.",
   },
 
   {
@@ -86,7 +86,7 @@ const services = [
     image: "/images/luxury-penthouse-lighting-design-dubai.webp",
     altText: "Luxury penthouse lighting design in Dubai",
     imageTitle: "Luxury Penthouse Lighting Design Dubai",
-    desc: "Lighting determines how a penthouse feels at every hour of the day. Ambient light sets the overall mood. Task light supports daily function without visual intrusion. Feature lighting creates the architectural drama that signals a truly designed space. For penthouse lighting design at Atlantis The Royal, Dubai, we pay close attention to the relationship between interior lighting and the exterior skyline.",
+    desc: "Lighting determines how a penthouse feels at every hour of the day. Ambient light sets the overall mood. Task light supports daily function without visual intrusion. Feature lighting creates the architectural drama that signals a truly designed space. For penthouse lighting design in Atlantis The Royal Residences, Dubai, we pay close attention to the relationship between interior lighting and the exterior skyline.",
   },
 ];
 
@@ -138,22 +138,22 @@ const ApartmentId = () => {
 <div className="space-y-6">
   <div className="text-center max-w-3xl mx-auto space-y-3">
     <h2 className="font-play text-3xl md:text-4xl text-white font-normal tracking-wide">
-      Penthouse Interior Design at Atlantis The Royal: Where Luxury Meets Design
+      Penthouse Interior Design in Atlantis The Royal Residences: Where Luxury Meets Design
     </h2>
   </div>
 
   <div className="space-y-6">
     {/* Top Text Paragraph */}
     <p className="text-xs sm:text-sm leading-relaxed text-[#CFCFCF]">
-      Casa Kraft's penthouse interior design at Atlantis The Royal Residences revolves
+      Casa Kraft's penthouse interior design in Atlantis The Royal Residences revolves
       around the principles of how multi-level homes operate, not simply an enlarged plan
       of a traditional{" "}
-      <a
-        href="https://casakraftinteriors.ae/atlantis-the-royal-apartment-interior-design"
+      <Link
+        href="/apartment-interior-design-atlantis-the-royal-residences"
         className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
       >
         apartment interior design
-      </a>{" "}
+      </Link>{" "}
       scheme. The design of a one-level penthouse, as well as a duplex or triplex,
       undergoes the same internal process, which includes space planning, joinery, and
       installation, all executed by the same team from start to finish. Casa Kraft
@@ -173,7 +173,7 @@ const ApartmentId = () => {
             {[
               {
                 bold: "Service",
-                text: "— Interior design and fit-out for luxury penthouses at Atlantis The Royal.",
+                text: "— Interior design and fit-out for luxury penthouses in Atlantis The Royal Residences.",
               },
               {
                 bold: "Types of penthouses",
@@ -221,7 +221,7 @@ const ApartmentId = () => {
 
         <p className="mt-4 pt-3 border-t border-[#2E2E2E] text-xs text-[#CFCFCF]">
           <b className="text-white font-medium">Book a free consultation</b>{" "}
-          to start your penthouse interior design at Atlantis The Royal; the
+          to start your penthouse interior design in Atlantis The Royal Residences; the
           initial consultation and site visit are free, and you can leave at
           that point without any obligation.
         </p>
@@ -235,6 +235,7 @@ const ApartmentId = () => {
             alt="Multi-level luxury penthouse interior design in Dubai"
             title="Luxury Multi-Level Penthouse Interior Dubai"
             fill
+            sizes="(max-width: 1024px) 100vw, 66vw"
             className="object-cover"
           />
         </div>
@@ -246,6 +247,7 @@ const ApartmentId = () => {
               alt="Luxury penthouse terrace and pool deck design Dubai"
               title="Luxury Penthouse Terrace and Pool Deck Dubai"
               fill
+              sizes="(max-width: 1024px) 100vw, 33vw"
               className="object-cover"
             />
           </div>
@@ -255,6 +257,7 @@ const ApartmentId = () => {
               alt="Luxury marble penthouse bathroom interior Dubai"
               title="Luxury Penthouse Marble Bathroom Dubai"
               fill
+              sizes="(max-width: 1024px) 100vw, 33vw"
               className="object-cover"
             />
           </div>
@@ -264,12 +267,12 @@ const ApartmentId = () => {
 
     {/* Bottom Button Section */}
     <div className="pt-2">
-      <a
+      <Link
         href="/contact-us"
         className="inline-block bg-[#743e38] text-white text-xs uppercase tracking-widest px-8 py-3.5 font-medium rounded-xs hover:bg-[#4e2825] transition-colors duration-300 shadow-lg"
       >
         Contact Us
-      </a>
+      </Link>
     </div>
   </div>
 </div>
@@ -309,6 +312,7 @@ const ApartmentId = () => {
                       alt={service.altText}
                       title={service.imageTitle}
                       fill
+                      sizes="(max-width: 768px) 100vw, 25vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
@@ -355,6 +359,7 @@ const ApartmentId = () => {
                     alt={selectedService.altText || selectedService.title}
                     title={selectedService.imageTitle || selectedService.title}
                     fill
+                    sizes="(max-width: 1024px) 100vw, 50vw"
                     className="object-cover"
                   />
                 </div>
@@ -493,12 +498,12 @@ const ApartmentId = () => {
     </div>
 
     <div className="pt-2">
-      <a
+      <Link
         href="/contact-us"
         className="inline-block bg-[#743e38] text-white text-xs uppercase tracking-widest px-8 py-3 font-medium rounded-xs hover:bg-[#4e2825] transition-colors duration-300"
       >
         Contact Now
-      </a>
+      </Link>
     </div>
   </div>
 </div>

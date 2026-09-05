@@ -131,7 +131,7 @@ const krSteps = [
     id: '06',
     title: 'Handover',
     week: 'Week 20',
-    desc: 'Most penthouse projects at Atlantis The Royal complete between 18 and 20 weeks from design approval. Partial renovations or individual room upgrades typically take 10 to 14 weeks.',
+    desc: 'Most penthouse projects in Atlantis The Royal Residences complete between 18 and 20 weeks from design approval. Partial renovations or individual room upgrades typically take 10 to 14 weeks.',
   },
 ];
 
@@ -148,8 +148,8 @@ const penthouseTypes = [
     title: "Sky Court Residences",
     desc: "Upper levels with an outdoor terrace that serve as a true living area rather than the ordinary balcony. The design treats the outdoor space as a separate room, with shading, plantings, and furniture integrated into the interior design rather than added on later.",
     image: "/images/sky-court-penthouse-terrace-atlantis-the-royal.webp",
-    altText: "Sky Court penthouse terrace design at Atlantis The Royal",
-    imageTitle: "Sky Court Penthouse Terrace at Atlantis The Royal",
+    altText: "Sky Court penthouse terrace design in Atlantis The Royal Residences",
+    imageTitle: "Sky Court Penthouse Terrace in Atlantis The Royal Residences",
   },
   {
     title: "Garden Suites",
@@ -249,37 +249,37 @@ const designChallenges = [
 
 const faqs = [
   {
-    question: "How much does penthouse interior design cost at Atlantis The Royal?",
+    question: "How much does penthouse interior design cost in Atlantis The Royal Residences?",
     answer:
       "Cost depends heavily on scope, floor count, terrace and pool-deck work, and how much custom joinery and furniture are involved. Casa Kraft doesn't publish a flat rate for penthouse interior design at this address; an itemized quote follows the site visit. Book a free consultation for a project-specific figure.",
   },
   {
-    question: "Who is the best interior design company for penthouses at Atlantis The Royal?",
+    question: "Who is the best interior design company for penthouses in Atlantis The Royal Residences?",
     answer:
-      "Casa Kraft has delivered 200+ residential interior design and renovation projects across Dubai, including work on Palm Jumeirah, with an in-house team covering design, custom joinery, and Nakheel approvals under one contract. The right fit depends on your penthouse's scope and floor count. Book a free consultation for a specific recommendation.",
+      "Casa Kraft has delivered 200+ residential interior design and renovation projects across Dubai, with an in-house team covering design, custom joinery, and Nakheel approvals under one contract. The right fit depends on your penthouse's scope and floor count. Book a free consultation for a specific recommendation.",
   },
   {
-    question: "What's included in penthouse interior design at Atlantis The Royal Residences?",
+    question: "What's included in penthouse interior design in Atlantis The Royal Residences?",
     answer:
       "A full project covers 3D design across every floor, material and furniture selection, custom joinery including staircases on multi-level units, terrace and pool-deck design, lighting, and installation, coordinated by one in-house team. Scope can also cover a single floor or room rather than the entire residence.",
   },
   {
-    question: "How long does penthouse interior design take at Atlantis The Royal?",
+    question: "How long does penthouse interior design take in Atlantis The Royal Residences?",
     answer:
       "Timeline depends on scope; a single-level penthouse moves faster than a multi-floor duplex or triplex with imported materials and custom staircase joinery. Casa Kraft confirms a project-specific schedule at the quotation stage, once design and material selections are finalized.",
   },
   {
-    question: "What's the difference between designing a penthouse and a regular apartment at Atlantis The Royal?",
+    question: "What's the difference between designing a penthouse and a regular apartment in Atlantis The Royal Residences?",
     answer:
       "A penthouse typically spans a larger footprint, sometimes across two or three floors, with a private terrace or pool-deck space that a standard apartment doesn't have. Design has to carry one consistent material and lighting language across every level, backed by Casa Kraft's in-house joinery rather than the building's standard fit-out.",
   },
   {
-    question: "Do I need Nakheel approval to renovate a penthouse at Atlantis The Royal?",
+    question: "Do I need Nakheel approval to renovate a penthouse in Atlantis The Royal Residences?",
     answer:
       "Yes. Casa Kraft's in-house team prepares and submits the NOC application to Nakheel and building management before work begins, covering wet-area changes, structural elements between floors, and any scope that needs sign-off managed as part of the project, not billed separately.",
   },
   {
-    question: "Can I renovate my penthouse at Atlantis The Royal after handover?",
+    question: "Can I renovate my penthouse in Atlantis The Royal Residences after handover?",
     answer:
       "Yes, most of Casa Kraft's work at this address is post-handover renovation and redesign rather than first fit-out. Whether it's refreshing one floor or redesigning the full multi-level unit, Casa Kraft scopes and quotes each project individually after a site visit.",
   },
@@ -303,21 +303,14 @@ const DProjects = () => {
     {/* TEXT CONTAINER (LEFT SIDE) */}
     <div className="space-y-4">
       <h2 className="text-2xl md:text-3xl text-white font-normal">
-        Why Choose Casa Kraft for Your Atlantis The Royal Penthouse
+        Why Choose Casa Kraft for Your Atlantis The Royal Residences Penthouse
       </h2>
 
       <ul className="space-y-3 text-xs md:text-sm leading-relaxed text-[#CFCFCF]">
         <li className="flex items-start gap-2">
           <span className="text-[#743e38] shrink-0">✓</span>
           <span>
-            <b className="text-white font-medium">8+ years of experience</b> — designing and fitting out homes across Dubai, with working familiarity with{" "}
-            <a
-              href="https://casakraftinteriors.ae/interior-design-palm-jumeirah"
-              className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
-            >
-              Palm Jumeirah&apos;s
-            </a>{" "}
-            approval and building-management processes.
+            <b className="text-white font-medium">8+ years of experience</b> — designing and fitting out homes across Dubai, with working familiarity with Nakheel, Dubai Municipality and Civil Defence approval and building-management processes.
           </span>
         </li>
         <li className="flex items-start gap-2">
@@ -360,6 +353,7 @@ const DProjects = () => {
         alt="Sculptural staircase design in a luxury Dubai penthouse"
         title="Sculptural Staircase Design for Luxury Penthouse"
         fill
+        sizes="(max-width: 768px) 100vw, 50vw"
         className="object-cover"
       />
     </div>
@@ -378,6 +372,7 @@ const DProjects = () => {
         alt="2026 luxury penthouse interior design trends Dubai"
         title="2026 Luxury Penthouse Interior Trends Dubai"
         fill
+        sizes="(max-width: 768px) 100vw, 50vw"
         className="object-cover"
       />
     </div>
@@ -437,6 +432,7 @@ const DProjects = () => {
       alt="Penthouse interior design planning process in Dubai"
       title="Penthouse Interior Design and Planning Process Dubai"
       fill
+      sizes="(max-width: 768px) 100vw, 50vw"
       className="object-cover"
     />
     <div className="absolute inset-0 bg-black/50 flex items-center justify-center p-2 text-center">
@@ -520,7 +516,7 @@ const DProjects = () => {
       </h2>
 
       <p className="text-[#CFCFCF] text-xs md:text-sm leading-[1.65]">
-        Casa Kraft excels in designing penthouse interiors at Atlantis The Royal and offers luxury interior design, renovation, and fit-out solutions throughout Dubai&apos;s top-end residential communities like Palm Jumeirah, Dubai Marina, Business Bay, Downtown Dubai, and Bluewaters Dubai. Our experts provide bespoke solutions for apartments, villas, and penthouse interiors, including space planning, joinery, furniture, lighting, and full project execution.
+        Casa Kraft designs penthouse interiors in Atlantis The Royal Residences and delivers luxury interior design, renovation and fit-out across Dubai. Our team handles space planning, custom joinery, furniture, lighting and full project execution, with Nakheel, Dubai Municipality and Civil Defence approvals managed in-house.
       </p>
     </div>
 
@@ -583,7 +579,7 @@ const DProjects = () => {
           ✓
         </div>
         <h3 className="text-white text-lg font-bold mb-2">
-          Start Your Atlantis The Royal Penthouse Project Today!
+          Start Your Atlantis The Royal Residences Penthouse Project Today!
         </h3>
         <p className="text-xs text-[#CFCFCF]/60 font-semibold uppercase mb-2">
           24/7 Support
@@ -602,10 +598,11 @@ const DProjects = () => {
     {/* MIDDLE IMAGE: Smart Home Automation */}
     <div className="relative h-[250px] md:h-auto border border-[#2E2E2E]">
       <Image
-        src="/images/smart-home-automation-luxury-penthouse-dubai.png"
+        src="/images/smart-home-automation-luxury-penthouse-dubai.webp"
         alt="Smart home automation integrated into a luxury Dubai penthouse"
         title="Smart Home Automation in Luxury Penthouse Dubai"
         fill
+        sizes="(max-width: 768px) 100vw, 50vw"
         className="object-cover"
       />
     </div>
@@ -617,7 +614,7 @@ const DProjects = () => {
         On The Market
       </p>
       <p className="text-xs text-neutral-200 leading-relaxed">
-        We deliver luxury penthouse interior design, custom joinery, staircases and turnkey fit-out across every level of your residence at Atlantis The Royal.
+        We deliver luxury penthouse interior design, custom joinery, staircases and turnkey fit-out across every level of your residence in Atlantis The Royal Residences.
       </p>
     </div>
   </div>
@@ -638,6 +635,7 @@ const DProjects = () => {
         alt="Luxury marble penthouse bathroom interior Dubai"
         title="Luxury Penthouse Marble Bathroom Dubai"
         fill
+        sizes="(max-width: 768px) 100vw, 50vw"
         className="object-cover"
       />
     </div>
@@ -651,7 +649,7 @@ const DProjects = () => {
     {/* HEADER SECTION */}
     <div className="max-w-3xl space-y-2">
       <h2 className="text-2xl sm:text-3xl text-white font-normal font-play">
-        Types of Penthouse We Design at Atlantis The Royal
+        Types of Penthouse We Design in Atlantis The Royal Residences
       </h2>
       <p className="text-xs sm:text-sm text-[#CFCFCF] leading-relaxed">
         Four layout types at this address, each with a different design priority before a single material is chosen:
@@ -790,6 +788,7 @@ const DProjects = () => {
         alt="Luxury penthouse master bedroom interior design Dubai"
         title="Luxury Penthouse Master Bedroom Dubai"
         fill
+        sizes="(max-width: 768px) 100vw, 50vw"
         className="object-cover"
       />
     </div>
@@ -802,9 +801,10 @@ const DProjects = () => {
   <div className="absolute inset-0 opacity-20">
     <Image 
       src="/images/luxury-penthouse-interior-design-atlantis-the-royal-final.jpg" 
-      alt="Luxury penthouse interior design at Atlantis The Royal Dubai" 
-      title="Luxury Penthouse Interior Design at Atlantis The Royal"
-      fill 
+      alt="Luxury penthouse interior design in Atlantis The Royal Residences, Dubai" 
+      title="Luxury Penthouse Interior Design in Atlantis The Royal Residences"
+      fill
+      sizes="(max-width: 768px) 100vw, 50vw"
       className="object-cover" 
     />
   </div>
@@ -816,12 +816,12 @@ const DProjects = () => {
 
     <p className="text-xs md:text-sm text-[#CFCFCF] max-w-3xl mx-auto mb-4 leading-relaxed">
       A penthouse at this address deserves a design planned floor by floor, not room by room.{" "}
-      <a 
-        href="https://casakraftinteriors.ae/contact-us" 
+      <Link
+        href="/contact-us" 
         className="font-normal text-[#F3F1EC] hover:text-[#743e38] underline underline-offset-4 transition-colors duration-300"
       >
         Book a free consultation
-      </a>
+      </Link>
       {" "}and site visit — Casa Kraft&apos;s team will walk your unit level by level, talk through scope and budget, and follow up with a full 3D concept before you commit to anything.
     </p>
 

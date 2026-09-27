@@ -6,11 +6,39 @@ import { gaEvent } from "../lib/ga";
 const CallButton = () => {
   const phoneNumber = "+971586023677";
 
-  const handleClick = () => {
+  const handleClick = (event) => {
+    event.preventDefault();
+
+    const phoneUrl = `tel:${phoneNumber}`;
+
+    // GA4 event
     gaEvent("phone_click", {
       event_category: "conversion",
       event_label: "floating_call_button",
     });
+
+    // Google Ads conversion
+    if (typeof window !== "undefined" && typeof window.gtag === "function") {
+      let navigationStarted = false;
+
+      const openPhone = () => {
+        if (navigationStarted) return;
+
+        navigationStarted = true;
+        window.location.href = phoneUrl;
+      };
+
+      window.gtag("event", "conversion", {
+        send_to: "AW-17422215715/h7BDCMnylogdEKPUx_NA",
+        event_callback: openPhone,
+      });
+
+      // Fallback in case Google callback is delayed or blocked
+      setTimeout(openPhone, 800);
+    } else {
+      // Never block the call if tracking is unavailable
+      window.location.href = phoneUrl;
+    }
   };
 
   return (

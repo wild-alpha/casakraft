@@ -37,12 +37,7 @@ const CheroSection = () => {
             {/* BUTTONS */}
             <div className="mt-8 flex gap-4 flex-wrap">
 
-              <a
-                href="/projects"
-                className="bg-[#1f4a45] hover:bg-[#275f58] text-white font-medium px-6 py-3 text-sm transition-all duration-300 inline-block"
-              >
-                Our Projects
-              </a>
+              
 
               <a
                 href="/gallery"

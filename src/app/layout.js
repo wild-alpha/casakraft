@@ -8,21 +8,22 @@ export const metadata = {
   description:
     "Design, fit-out and approvals under one contract. Villa, apartment and office interiors across Dubai — DCD & DM approved, 4.9★ on Google. Free consultation.",
   metadataBase: new URL("https://casakraftinteriors.ae"),
-  alternates: { canonical: "https://casakraftinteriors.ae/" },
+  alternates: { canonical: "https://casakraftinteriors.ae" },
   openGraph: {
     title: "Interior Design Company in Dubai | Casa Kraft Interiors",
     description:
       "Design, fit-out and approvals under one contract. Villa, apartment and office interiors across Dubai — DCD & DM approved, 4.9★ on Google. Free consultation.",
-    url: "https://casakraftinteriors.ae/",
+    url: "https://casakraftinteriors.ae",
     siteName: "Casa Kraft Interiors",
     images: [
       {
         url: "https://casakraftinteriors.ae/images/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Casa Kraft Interiors - Home Renovation Dubai",
+        alt: "Casa Kraft Interiors - Interior Design Company in Dubai",
       },
     ],
+    locale: "en_AE",
     type: "website",
   },
   twitter: {
@@ -30,7 +31,12 @@ export const metadata = {
     title: "Interior Design Company in Dubai | Casa Kraft Interiors",
     description:
       "Design, fit-out and approvals under one contract. Villa, apartment and office interiors across Dubai — DCD & DM approved, 4.9★ on Google. Free consultation.",
-    images: ["https://casakraftinteriors.ae/images/og-image.jpg"],
+    images: [
+      {
+        url: "https://casakraftinteriors.ae/images/og-image.jpg",
+        alt: "Casa Kraft Interiors - Interior Design Company in Dubai",
+      },
+    ],
   },
 };
 
@@ -83,7 +89,8 @@ export default function RootLayout({ children }) {
                   "@type": ["LocalBusiness", "HomeAndConstructionBusiness", "GeneralContractor"],
                   "@id": "https://casakraftinteriors.ae/#organization",
                   name: "Casa Kraft Interiors",
-                  url: "https://casakraftinteriors.ae/",
+                  // No trailing slash — matches the canonical/og:url Next.js actually renders
+                  url: "https://casakraftinteriors.ae",
                   logo: {
                     "@type": "ImageObject",
                     // TODO [NEED]: confirm this square PNG exists — logo.svg (600×60) is banner-shaped and SVG isn't valid for this field
@@ -121,7 +128,8 @@ export default function RootLayout({ children }) {
                       closes: "19:00",
                     },
                   ],
-                  priceRange: "AED 200,000 - AED 5,000,000",
+                  // Matches the per-sq-ft pricing stated in the homepage FAQ
+                  priceRange: "AED 150 - AED 800 per sq ft",
                   currenciesAccepted: "AED",
                   areaServed: [
                     { "@type": "City", name: "Dubai" },
@@ -160,7 +168,7 @@ export default function RootLayout({ children }) {
                 {
                   "@type": "WebSite",
                   "@id": "https://casakraftinteriors.ae/#website",
-                  url: "https://casakraftinteriors.ae/",
+                  url: "https://casakraftinteriors.ae",
                   name: "Casa Kraft Interiors",
                   publisher: { "@id": "https://casakraftinteriors.ae/#organization" },
                   inLanguage: "en",

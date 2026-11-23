@@ -93,7 +93,7 @@ export default function RootLayout({ children }) {
               '@context': 'https://schema.org',
               '@type': 'WebPage',
               name: 'Interior Design Projects in Dubai',
-              url: 'https://casakraftinteriors.ae/projects',
+              url: 'https://casakraftinteriors.ae/gallery',
               description:
                 'Explore luxury interior design and fit-out projects in Dubai by Casa Kraft . Discover our residential, commercial, and hospitality portfolio.',
             }),

@@ -15,7 +15,7 @@ const navLinks = [
   },
   {
     label: "SERVICES",
-    href: "/",
+    href: "/interior-design-dubai",
     dropdown: [
       {
         label: "Interior Design",

@@ -46,12 +46,7 @@ export default function ProjectsPage() {
             {/* BUTTONS */}
             <div className="mt-6 flex gap-4 flex-wrap">
 
-              <a
-                href="/projects"
-                className="bg-[#1f4a45] hover:bg-[#275f58] transition px-6 py-3 text-sm text-white"
-              >
-                Our Projects
-              </a>
+    
 
               <a
                 href="/gallery"

@@ -35,16 +35,16 @@ const footerLinks = [
 // =========================
 const serviceLinks = [
   {
-    label: "Renovation Dubai",
-    href: "/renovation-dubai",
+    label: "Villa Interior Design",
+    href: "/villa-interior-design-dubai",
   },
   {
-    label: "Windows & Doors",
-    href: "/windows-and-doors",
+    label: "Apartment Interior Design",
+    href: "/apartment-interior-design-dubai",
   },
   {
-    label: "Wardrobes & Cabinets",
-    href: "/wardrobes-and-cabinets",
+    label: "Office Interior Design",
+    href: "/office-interior-design-dubai",
   },
   {
     label: "Landscaping & Swimming Pools",

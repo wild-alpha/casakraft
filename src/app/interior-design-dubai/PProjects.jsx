@@ -25,9 +25,9 @@ const services = [
   { id: 1, name: "Villa Interior Design", href: "/villa-interior-design-dubai", src: "/images/villa-design-dubai.png" },
   { id: 2, name: "Apartment Interior Design", href: "/apartment-interior-design-dubai", src: "/images/apartment-interior-design.png" },
   { id: 3, name: "Office Interior Design", href: "/office-interior-design-dubai", src: "/images/CEO-office-interior-renovations.png" },
-  { id: 4, name: "Home Renovation Dubai", href: "/home-renovation-dubai", src: "/images/kitchen-interior-design.png" },
-  { id: 5, name: "Joinery", href: "/joinery-dubai", src: "/images/beach-front-design.png" },
-  { id: 6, name: "Landscape Design Dubai", href: "/landscape-design-dubai", src: "/images/landscape-design.png" },
+  { id: 4, name: "Penthouse Interior Design Dubai", href: "/penthouse-interior-design-dubai", src: "/images/mg-1.png" },
+  { id: 5, name: "Joinery", href: "/custom-furniture-joinery-dubai", src: "/images/beach-front-design.png" },
+  { id: 6, name: "Landscape Design Dubai", href: "/landscape-dubai", src: "/images/landscape-design.png" },
   { id: 7, name: "Villa Renovation Dubai", href: "/villa-renovation", src: "/images/villa-renovation.png" },
   { id: 8, name: "Apartment Renovation Dubai", href: "/apartment-renovation", src: "/images/apartment-renovation.png" },
 ];
@@ -148,7 +148,7 @@ const PProjects = () => {
         {/* CTA */}
         <div className="mt-12 flex justify-center">
           <a
-            href="mailto:info@casakraftinterior.ae"
+            href="mailto:info@casakraftinteriors.ae"
             className="uppercase font-semibold tracking-wide px-20 py-3.5 text-sm text-[#4eb5a9] bg-transparent transition duration-300 hover:bg-[#4eb5a9]/10 border border-transparent"
             style={{
               borderImage: "linear-gradient(to right, #caa193, #4eb5a9)",

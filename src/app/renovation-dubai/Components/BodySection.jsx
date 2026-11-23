@@ -103,49 +103,49 @@ const projects = useMemo(() => [
     src: "/images/bluewaters-3.png",
     title: "Bluewaters 3 Bedroom Design",
     category: "Luxury Apartment",
-    link: "/gallery",
+    link: "/bluewaters-3-bedroom-design",
   },
   {
     id: 3,
     src: "/images/boulevard-5.png",
     title: "Boulevard Point Penthouse",
     category: "Penthouse Interior",
-    link: "/gallery",
+    link: "/boulevard-point-penthouse",
   },
   {
     id: 4,
     src: "/images/bulgari-4.png",
     title: "Bulgari 2 Bedroom Apartment",
     category: "Modern Living",
-    link: "/gallery",
+    link: "/bulgari-2-bedroom-apartment",
   },
   {
     id: 5,
     src: "/images/citywalk-1.png",
     title: "City Walk 3 Bedroom Apartment",
     category: "Luxury Renovation",
-    link: "/gallery",
+    link: "/city-walk-3-bedroom-apartment",
   },
   {
     id: 6,
     src: "/images/damac-9.png",
     title: "Villa Damac Hills 5 Bedroom",
     category: "Villa Renovation",
-    link: "/gallery",
+    link: "/villa-damac-hills-5-bedroom",
   },
   {
     id: 7,
     src: "/images/jbr-2.png",
     title: "JBR Luxury Apartment",
     category: "Interior Design",
-    link: "/gallery",
+    link: "/jbr-3-bedroom-apartment",
   },
   {
     id: 8,
     src: "/images/marina-3.png",
     title: "Dubai Marina Residence",
     category: "Modern Apartment",
-    link: "/gallery",
+    link: "/marina-gate-penthouse",
   },
 ], []);
   const promiseItems = useMemo(() => [
@@ -496,7 +496,7 @@ const projects = useMemo(() => [
 
 {/* AREAS / COMMUNITIES */}
 
-<Section ref={sectionRef} id="areas" className="w-full mt-10 pb-14 px-4 md:px-10 lg:px-14 bg-black">
+<Section id="areas" className="w-full mt-10 pb-14 px-4 md:px-10 lg:px-14 bg-black">
 
   <Container>
 
@@ -509,25 +509,25 @@ const projects = useMemo(() => [
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
 
       {[
-        { id: 1, name: "Palm Jumeirah", href: "/palm-jumeirah", src: "/images/palm-jumeirah.jpg" },
-        { id: 2, name: "Atlantis The Royal", href: "/atlantis-royal", src: "/images/atlantiss.jpg" },
-        { id: 3, name: "Dubai Marina", href: "/dubai-marina", src: "/images/dubai-marina.jpg" },
-        { id: 4, name: "Business Bay", href: "/business-bay", src: "/images/business-bay.jpg" },
-        { id: 5, name: "Downtown Dubai", href: "/downtown-dubai", src: "/images/downtown.jpg" },
-        { id: 6, name: "Damac Hills", href: "/dubai-hills", src: "/images/damac-hills.jpg" },
-        { id: 7, name: "Bluewaters Dubai", href: "/jlt", src: "/images/bluewaters-dubai.jpg" },
-        { id: 8, name: "Dubai Creek Harbour", href: "/jvc", src: "/images/dubai-creek.jpg" },
+        { id: 1, name: "Palm Jumeirah", src: "/images/palm-jumeirah.jpg" },
+        { id: 2, name: "Atlantis The Royal", src: "/images/atlantiss.jpg" },
+        { id: 3, name: "Dubai Marina", src: "/images/dubai-marina.jpg" },
+        { id: 4, name: "Business Bay", src: "/images/business-bay.jpg" },
+        { id: 5, name: "Downtown Dubai", src: "/images/downtown.jpg" },
+        { id: 6, name: "Damac Hills", src: "/images/damac-hills.jpg" },
+        { id: 7, name: "Bluewaters Dubai", src: "/images/bluewaters-dubai.jpg" },
+        { id: 8, name: "Dubai Creek Harbour", src: "/images/dubai-creek.jpg" },
       ].map((item) => (
-        <Link
+
+        <div
           key={item.id}
-          href={item.href}
           className="area-card group relative overflow-hidden rounded-md border border-white/10"
         >
 
           {/* IMAGE */}
           <Image
             src={item.src}
-            alt={item.name}
+            alt={`Interior design projects in ${item.name}, Dubai`}
             width={700}
             height={400}
             className="w-full h-[160px] object-cover group-hover:scale-105 transition duration-500"
@@ -547,13 +547,16 @@ const projects = useMemo(() => [
             </p>
           </div>
 
-        </Link>
+        </div>
+
       ))}
 
     </div>
 
   </Container>
+
 </Section>
+
     
  {/* PROCESS */}
 <Section className="relative bg-black py-14 overflow-hidden">

@@ -1,97 +1,132 @@
-import '../globals.css';
+import "../globals.css";
+import { project, SITE_URL } from "./VHeroSection";
+
+const pageUrl = `${SITE_URL}${project.slug}`;
+const abs = (src) => `${SITE_URL}${encodeURI(src)}`;
+const { details } = project;
 
 export const metadata = {
-  title: "Acacia 3 Bedroom Apartment Design Dubai - Casa Kraft Interiors",
-  description:
-    "Casa Kraft Interiors, a leading interior design company in Dubai, completed the Acacia 3 Bedroom Apartment with renovation and full fit-out services.",
-  keywords: [
-    "Acacia 3 Bedroom Apartment",
-    "Acacia apartment Dubai",
-    "3 bedroom apartment design Dubai",
-    "apartment renovation Dubai",
-    "apartment fit out Dubai",
-    "Casa Kraft Interiors projects",
-  ],
+  metadataBase: new URL(SITE_URL),
+  title: project.metaTitle,
+  description: project.metaDescription,
+  keywords: project.keywords,
   authors: [{ name: "Casa Kraft Interiors" }],
-  metadataBase: new URL("https://casakraftinteriors.ae"),
-  alternates: {
-    canonical: "/acacia-3-bedroom-apartment",
+  alternates: { canonical: project.slug },
+  robots: { index: true, follow: true },
+  openGraph: {
+    type: "website",
+    url: pageUrl,
+    siteName: "Casa Kraft Interiors",
+    locale: "en_AE",
+    title: project.metaTitle,
+    description: project.metaDescription,
+    images: [
+      {
+        url: project.heroImage.src,
+        width: project.heroImage.width,
+        height: project.heroImage.height,
+        alt: project.heroImage.alt,
+      },
+    ],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: project.metaTitle,
+    description: project.metaDescription,
+    images: [project.heroImage.src],
+  },
+};
+
+/* One connected JSON-LD graph: WebPage → project (CreativeWork) → Organization */
+const organization = {
+  "@type": "Organization",
+  "@id": `${SITE_URL}/#organization`,
+  name: "Casa Kraft Interiors",
+  url: `${SITE_URL}/`,
+  telephone: "+971586023677",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "The Curve Building, Showroom G11, Sheikh Zayed Service Road",
+    addressLocality: "Al Quoz 3",
+    addressRegion: "Dubai",
+    addressCountry: "AE",
+  },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${pageUrl}#webpage`,
+      url: pageUrl,
+      name: project.metaTitle,
+      description: project.metaDescription,
+      inLanguage: "en",
+      isPartOf: {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        url: `${SITE_URL}/`,
+        name: "Casa Kraft Interiors",
+      },
+      primaryImageOfPage: { "@id": `${pageUrl}#primaryimage` },
+      breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
+      about: { "@id": `${pageUrl}#project` },
+    },
+    {
+      "@type": "ImageObject",
+      "@id": `${pageUrl}#primaryimage`,
+      url: abs(project.heroImage.src),
+      width: project.heroImage.width,
+      height: project.heroImage.height,
+      caption: project.heroImage.alt,
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": `${pageUrl}#project`,
+      name: project.name,
+      headline: project.h1,
+      description: project.summary,
+      url: pageUrl,
+      genre: "Residential apartment interior design and fit-out",
+      keywords: project.keywords.join(", "),
+      image: project.gallery.map((img) => abs(img.src)),
+      creator: organization,
+      locationCreated: {
+        "@type": "Place",
+        name: `${project.building}, ${project.community}`,
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: project.community,
+          addressRegion: "Dubai",
+          addressCountry: "AE",
+        },
+      },
+      ...(details.completionYear && { dateCreated: details.completionYear }),
+      ...(project.materials.length > 0 && {
+        material: project.materials.map((m) => m.name),
+      }),
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${pageUrl}#breadcrumb`,
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+        { "@type": "ListItem", position: 2, name: "Projects", item: `${SITE_URL}/gallery` },
+        { "@type": "ListItem", position: 3, name: project.name, item: pageUrl },
+      ],
+    },
+  ],
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
-        {/* Project Schema */}
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "CreativeWork",
-              name: "Acacia 3 Bedroom Apartment",
-              description:
-                "Premium 3 bedroom apartment interior design and fit-out project completed by Casa Kraft Interiors in Dubai.",
-              url: "https://casakraftinteriors.ae/acacia-3-bedroom-apartment",
-              creator: {
-                "@type": "Organization",
-                name: "Casa Kraft Interiors",
-              },
-              areaServed: {
-                "@type": "Place",
-                name: "Dubai, UAE",
-              },
-            }),
-          }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-
-        {/* WebPage Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "WebPage",
-              name: "Acacia 3 Bedroom Apartment Design Dubai",
-              url: "https://casakraftinteriors.ae/acacia-3-bedroom-apartment",
-              description:
-                "Explore Casa Kraft Interiors’ Acacia 3 Bedroom Apartment project in Dubai with complete renovation and fit-out services.",
-            }),
-          }}
-        />
-
-        {/* Breadcrumb Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "BreadcrumbList",
-              itemListElement: [
-                {
-                  "@type": "ListItem",
-                  position: 1,
-                  name: "Home",
-                  item: "https://casakraftinteriors.ae/",
-                },
-                {
-                  "@type": "ListItem",
-                  position: 2,
-                  name: "Projects",
-                  item: "https://casakraftinteriors.ae/gallery",
-                },
-                {
-                  "@type": "ListItem",
-                  position: 3,
-                  name: "Acacia 3 Bedroom Apartment",
-                  item: "https://casakraftinteriors.ae/acacia-3-bedroom-apartment",
-                },
-              ],
-            }),
-          }}
-        />
-
         {children}
       </body>
     </html>

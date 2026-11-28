@@ -8,10 +8,10 @@ import Link from "next/link";
 const items = [
 {
     title: "Acacia 3 Bedroom Apartment",
-    img: "/images/gp-1.png", 
-    alt: "Arabella 2 Bedroom Townhouse",
+    img: "/images/modern-living-room-interior-acacia-dubai-hills-estate.webp", 
+    alt: "Acacia 3 Bedroom Apartment interior design in dubai hills estate",
     href: "/acacia-3-bedroom-apartment",
-    type:"Renovation",
+    type:"Interior",
   },
     {
     title: "Bluewaters 3 Bedroom Design",

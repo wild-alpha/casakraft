@@ -65,7 +65,7 @@ const TestimonialCarousel = () => {
             "{testimonials[idx].quote}"
           </p>
 
-          <div className="mt-6 text-[#4eb5a9] font-semibold text-sm md:text-base">
+          <div className="mt-6 text-[#743e38] font-semibold text-sm md:text-base">
             — {testimonials[idx].author}
           </div>
         </div>
@@ -74,7 +74,7 @@ const TestimonialCarousel = () => {
         <div className="flex items-center justify-center gap-6 mt-6">
           <button
             onClick={() => change(idx - 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ‹
           </button>
@@ -94,7 +94,7 @@ const TestimonialCarousel = () => {
 
           <button
             onClick={() => change(idx + 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ›
           </button>
@@ -340,7 +340,7 @@ const DProjects = () => {
                 key={step.id}
                 className="bg-white/5 hover:bg-white/10 transition rounded-xl p-6 border border-white/10"
               >
-                <div className="text-[#4eb5a9] font-bold text-sm mb-2">{step.id}</div>
+                <div className="text-[#743e38] font-bold text-sm mb-2">{step.id}</div>
                 <h3 className="font-conthrax text-sm md:text-base mb-3">{step.title}</h3>
                 <p className="text-xs md:text-sm text-white/80 leading-relaxed">{step.desc}</p>
               </div>
@@ -417,7 +417,7 @@ const DProjects = () => {
                 <div className="w-12 h-12 rounded-xl bg-[#4eb5a9]/20 flex items-center justify-center mb-4">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    className="w-6 h-6 text-[#4eb5a9]"
+                    className="w-6 h-6 text-[#743e38]"
                     fill="none"
                     viewBox="0 0 24 24"
                     stroke="currentColor"

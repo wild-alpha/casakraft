@@ -66,7 +66,7 @@ const TestimonialCarousel = () => {
             “{testimonials[idx].quote}”
           </p>
 
-          <div className="mt-6 text-[#4eb5a9] font-semibold text-sm md:text-base">
+          <div className="mt-6 text-[#743e38] font-semibold text-sm md:text-base">
              {testimonials[idx].author}
           </div>
         </div>
@@ -91,7 +91,7 @@ const TestimonialCarousel = () => {
 
           <button
             onClick={() => change(idx + 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ›
           </button>
@@ -204,7 +204,7 @@ const DProjects = () => {
             </h2>
 
             <p className="text-white/80 text-sm md:text-base font-play leading-relaxed">
-              Dubai sets the standard for hospitality, and your restaurant's interior needs to live up to it. As one of the city's <b className="text-[#4eb5a9]"><a href="https://casakraftinteriors.ae/interior-design-dubai">trusted restaurant interior designers</a></b>, we understand what it takes to meet those expectations  and to stand out in one of the world's most competitive dining scenes. We design and build restaurants of every kind, from fine-dining rooms and casual eateries to cafés, bars, and cloud kitchens across the UAE. Our team of architects, designers, and skilled craftsmen work together to create interiors that look stunning, run efficiently, and keep guests coming back. We're recognized as one of Dubai's leading restaurant design firms not by chance, but through consistent dedication to every project we deliver.
+              Dubai sets the standard for hospitality, and your restaurant's interior needs to live up to it. As one of the city's <b className="text-[#743e38]"><a href="https://casakraftinteriors.ae/interior-design-dubai">trusted restaurant interior designers</a></b>, we understand what it takes to meet those expectations  and to stand out in one of the world's most competitive dining scenes. We design and build restaurants of every kind, from fine-dining rooms and casual eateries to cafés, bars, and cloud kitchens across the UAE. Our team of architects, designers, and skilled craftsmen work together to create interiors that look stunning, run efficiently, and keep guests coming back. We're recognized as one of Dubai's leading restaurant design firms not by chance, but through consistent dedication to every project we deliver.
             </p>
           </div>
 
@@ -289,7 +289,7 @@ const DProjects = () => {
               >
 
                 {/* Step number */}
-                <div className="text-[#4eb5a9] font-bold text-sm mb-2">
+                <div className="text-[#743e38] font-bold text-sm mb-2">
                   {step.id}
                 </div>
 
@@ -374,19 +374,19 @@ const DProjects = () => {
             </h2>
 
             <ul className="list-disc pl-5 space-y-3 text-white/80">
-              <li><b className="text-[#4eb5a9]">Restaurant size –</b> Bigger restaurants need more materials and labour, though economies of scale can lower the cost per square foot.</li>
+              <li><b className="text-[#743e38]">Restaurant size –</b> Bigger restaurants need more materials and labour, though economies of scale can lower the cost per square foot.</li>
 
-              <li><b className="text-[#4eb5a9]">Design complexity –</b> Custom features like curved walls, feature ceilings, bespoke joinery, and detailed lighting schemes increase design cost.</li>
+              <li><b className="text-[#743e38]">Design complexity –</b> Custom features like curved walls, feature ceilings, bespoke joinery, and detailed lighting schemes increase design cost.</li>
 
-              <li><b className="text-[#4eb5a9]">Materials –</b> Imported marble, natural timber, and European furniture cost more than locally sourced equivalents.</li>
+              <li><b className="text-[#743e38]">Materials –</b> Imported marble, natural timber, and European furniture cost more than locally sourced equivalents.</li>
 
-              <li><b className="text-[#4eb5a9]">MEP &amp; kitchen works –</b> Cost depends on the existing condition of the space and the scale of your kitchen, ventilation, and services fit-out.</li>
+              <li><b className="text-[#743e38]">MEP &amp; kitchen works –</b> Cost depends on the existing condition of the space and the scale of your kitchen, ventilation, and services fit-out.</li>
 
-              <li><b className="text-[#4eb5a9]">Smart technology –</b> POS integration, scene lighting, sound systems, and climate automation cost more upfront but improve efficiency over time.</li>
+              <li><b className="text-[#743e38]">Smart technology –</b> POS integration, scene lighting, sound systems, and climate automation cost more upfront but improve efficiency over time.</li>
 
-              <li><b className="text-[#4eb5a9]">Furniture &amp; fittings –</b> Seating, tables, and fixtures range from budget to bespoke depending on brand, durability, and specification.</li>
+              <li><b className="text-[#743e38]">Furniture &amp; fittings –</b> Seating, tables, and fixtures range from budget to bespoke depending on brand, durability, and specification.</li>
 
-              <li><b className="text-[#4eb5a9]">Project duration –</b> Fast-track projects can cost more. Typical fit-outs of four to sixteen weeks are usually the most budget-friendly.</li>
+              <li><b className="text-[#743e38]">Project duration –</b> Fast-track projects can cost more. Typical fit-outs of four to sixteen weeks are usually the most budget-friendly.</li>
             </ul>
 
             <p className="mt-6 text-white/80">Get a free, no-obligation quote. Every restaurant is different  let Casa Kraft Interiors prepare a personalized quote for your unique project.</p>
@@ -437,7 +437,7 @@ const DProjects = () => {
         </h2>
         <div className="space-y-4 text-white/80 text-sm sm:text-base font-play text-left">
           <p>
-            Restaurant interior design is about far more than looking good  it shapes the guest experience, expresses your brand, and creates a space people want to return to again and again. As a top-rated restaurant interior design company in Dubai, we don't just build restaurants; we help build the future of your business. Whether you need a modern restaurant interior, a luxury <b className="text-[#4eb5a9]"><a href="https://casakraftinteriors.ae/">restaurant interior design and fit-out</a></b>, or a complete restaurant transformation in Dubai, we're the team you've been looking for.
+            Restaurant interior design is about far more than looking good  it shapes the guest experience, expresses your brand, and creates a space people want to return to again and again. As a top-rated restaurant interior design company in Dubai, we don't just build restaurants; we help build the future of your business. Whether you need a modern restaurant interior, a luxury <b className="text-[#743e38]"><a href="https://casakraftinteriors.ae/">restaurant interior design and fit-out</a></b>, or a complete restaurant transformation in Dubai, we're the team you've been looking for.
           </p>
         </div>
       </div>

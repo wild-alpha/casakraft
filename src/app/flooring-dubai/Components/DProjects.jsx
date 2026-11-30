@@ -65,7 +65,7 @@ const TestimonialCarousel = () => {
             "{testimonials[idx].quote}"
           </p>
 
-          <div className="mt-6 text-[#4eb5a9] font-semibold text-sm md:text-base">
+          <div className="mt-6 text-[#743e38] font-semibold text-sm md:text-base">
             — {testimonials[idx].author}
           </div>
         </div>
@@ -74,7 +74,7 @@ const TestimonialCarousel = () => {
         <div className="flex items-center justify-center gap-6 mt-6">
           <button
             onClick={() => change(idx - 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ‹
           </button>
@@ -94,7 +94,7 @@ const TestimonialCarousel = () => {
 
           <button
             onClick={() => change(idx + 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ›
           </button>
@@ -255,7 +255,7 @@ const DProjects = () => {
   className="space-y-4 text-white/80 text-sm sm:text-base text-center"
 >
           <p>
-    Casa Kraft Interiors is known as a reliable supplier of high-end interior solutions in Dubai and the UAE. Our specializations in flooring installation, renovations, fit-outs, and interior designs enable us to provide complete flooring solutions that are functional, aesthetic, and durable. We provide a wide selection of premium flooring solutions, consultation services, installation services, affordable pricing, and top-notch customer support. Each project we do is handled with care, and our clients get more than what they expect from their flooring solutions. For those looking for SPC flooring Dubai, vinyl flooring Dubai, parquet flooring Dubai, laminate flooring Dubai, and a total flooring installation service, Casa Kraft Interiors will give you everything you need.Contact Casa Kraft Interiors now to get the best high-end flooring solutions. <b className="text-[#4eb5a9]"><a href="https://casakraftinteriors.ae/contact-us"></a>Contact Casa Kraft Interiors</b> now to get the best high-end flooring solutions.
+    Casa Kraft Interiors is known as a reliable supplier of high-end interior solutions in Dubai and the UAE. Our specializations in flooring installation, renovations, fit-outs, and interior designs enable us to provide complete flooring solutions that are functional, aesthetic, and durable. We provide a wide selection of premium flooring solutions, consultation services, installation services, affordable pricing, and top-notch customer support. Each project we do is handled with care, and our clients get more than what they expect from their flooring solutions. For those looking for SPC flooring Dubai, vinyl flooring Dubai, parquet flooring Dubai, laminate flooring Dubai, and a total flooring installation service, Casa Kraft Interiors will give you everything you need.Contact Casa Kraft Interiors now to get the best high-end flooring solutions. <b className="text-[#743e38]"><a href="https://casakraftinteriors.ae/contact-us"></a>Contact Casa Kraft Interiors</b> now to get the best high-end flooring solutions.
 
 
           </p>
@@ -325,7 +325,7 @@ Explore a selection of beautifully designed flooring projects across Dubai, show
                 key={step.id}
                 className="bg-white/5 hover:bg-white/10 transition rounded-xl p-6 border border-white/10"
               >
-                <div className="text-[#4eb5a9] font-bold text-sm mb-2">{step.id}</div>
+                <div className="text-[#743e38] font-bold text-sm mb-2">{step.id}</div>
                 <h3 className="font-conthrax text-sm md:text-base mb-3">{step.title}</h3>
                 <p className="text-xs md:text-sm text-white/80 leading-relaxed">{step.desc}</p>
               </div>

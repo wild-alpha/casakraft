@@ -21,7 +21,7 @@ const services = [
         href="https://casakraftinteriors.ae/revitalize-your-space-expert-home-and-villa-painting-services-in-dubai"
         target="_blank"
         rel="noopener noreferrer"
-        className="text-[#4eb5a9] hover:underline"
+        className="text-[#743e38] hover:underline"
       >
         Villa Painting in Dubai
       </a>{" "}
@@ -71,7 +71,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="text-center border border-white/10 bg-[#111] py-4 px-3 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <p className="text-3xl font-semibold text-[#4eb5a9]">
+              <p className="text-3xl font-semibold text-[#743e38]">
                 {item.value}
               </p>
 
@@ -88,7 +88,7 @@ const ApId = () => {
 
         {/* INTRO */}
         <p className="text-sm sm:text-base leading-7 text-white/80">
-       Transform your space with the precision, quality, and craftsmanship that only the <b className="text-[#4eb5a9]"><a href="https://casakraftinteriors.ae/">best painting company in Dubai</a></b>  can deliver. At Casa Kraft, we are experts in offering complete interior and exterior painting services for all kinds of villas, apartments, and offices in Dubai. We are equipped with expertise and dedication to offer complete paint and coatings solutions for your home or office in Dubai. Our painters in Dubai have all the necessary equipment needed for an excellent paint job. Being one of the trusted painting companies in Dubai, we have completed many projects for individual homeowners, tenants, and companies who do not accept any compromise when it comes to their home painting needs. Whether it is about detailed interior painting or exterior walls painting and protection services, our painters in Dubai have got you covered, on time and at an affordable price.
+       Transform your space with the precision, quality, and craftsmanship that only the <b className="text-[#743e38]"><a href="https://casakraftinteriors.ae/">best painting company in Dubai</a></b>  can deliver. At Casa Kraft, we are experts in offering complete interior and exterior painting services for all kinds of villas, apartments, and offices in Dubai. We are equipped with expertise and dedication to offer complete paint and coatings solutions for your home or office in Dubai. Our painters in Dubai have all the necessary equipment needed for an excellent paint job. Being one of the trusted painting companies in Dubai, we have completed many projects for individual homeowners, tenants, and companies who do not accept any compromise when it comes to their home painting needs. Whether it is about detailed interior painting or exterior walls painting and protection services, our painters in Dubai have got you covered, on time and at an affordable price.
         </p>
 
         {/* HEADING */}
@@ -108,7 +108,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="bg-[#111] border border-white/10 p-5 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <h3 className="text-[#4eb5a9] font-semibold mb-2 text-sm sm:text-base">
+              <h3 className="text-[#743e38] font-semibold mb-2 text-sm sm:text-base">
                 {item.title}
               </h3>
               <p className="text-white/70 text-sm leading-relaxed">
@@ -134,7 +134,7 @@ const ApId = () => {
       viewport={{ once: true }}
       className="bg-[#111] border border-white/10 p-5 rounded-md hover:border-[#4eb5a9]/40 transition h-full flex flex-col"
     >
-      <h3 className="text-[#4eb5a9] font-semibold mb-2 text-sm sm:text-base">
+      <h3 className="text-[#743e38] font-semibold mb-2 text-sm sm:text-base">
         {item.title}
       </h3>
 

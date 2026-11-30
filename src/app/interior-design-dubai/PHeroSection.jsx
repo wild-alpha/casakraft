@@ -47,7 +47,7 @@ const PHeroSection = () => {
 
           <div className="max-w-xl ml-[8%] lg:ml-[10%] px-6">
 
-            <span className="uppercase tracking-[5px] text-xs text-[#4eb5a9]">
+            <span className="uppercase tracking-[5px] text-xs text-[#743e38]">
               Casa Kraft Interiors
             </span>
 
@@ -66,7 +66,7 @@ const PHeroSection = () => {
 
               <a
                 href="/contact-us"
-                className="bg-[#1f4a45] hover:bg-[#275f58] transition-all duration-300 px-6 py-3 text-sm text-white"
+                className="bg-[#743e38] hover:bg-[#4e2825] transition-all duration-300 px-6 py-3 text-sm text-white"
               >
                 Free Consultation
               </a>

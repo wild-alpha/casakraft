@@ -21,7 +21,7 @@ const services = [
       Luxury apartments demand nothing less than a luxurious renovation. For this purpose, we offer you{" "}
       <a
         href="https://casakraftinteriors.ae/apartment-interior-design-dubai"
-        className="text-[#4eb5a9] hover:underline"
+        className="text-[#743e38] hover:underline"
       >
         luxury apartment renovation services in Dubai
       </a>{" "}
@@ -40,7 +40,7 @@ const services = [
       A well designed kitchen is essential for a good apartment. We offer a comprehensive{" "}
       <a
         href="https://casakraftinteriors.ae/kitchen-renovation"
-        className="text-[#4eb5a9] hover:underline"
+        className="text-[#743e38] hover:underline"
       >
         kitchen renovation service
       </a>{" "}
@@ -55,7 +55,7 @@ const services = [
       Our{" "}
       <a
         href="https://casakraftinteriors.ae/bathroom-renovation"
-        className="text-[#4eb5a9] hover:underline"
+        className="text-[#743e38] hover:underline"
       >
         bathroom renovation services
       </a>{" "}
@@ -89,7 +89,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="text-center border border-white/10 bg-[#111] py-4 px-3 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <p className="text-2xl sm:text-3xl font-semibold text-[#4eb5a9]">
+              <p className="text-2xl sm:text-3xl font-semibold text-[#743e38]">
                 {item.value}
               </p>
               <p className="text-xs text-white/60 mt-1 uppercase tracking-wide">
@@ -106,12 +106,12 @@ const ApId = () => {
 
         {/* INTRO */}
         <p className="text-sm sm:text-base leading-7 text-white/80">
-        Experience a change in your living environment by engaging our professional apartment renovation services provided by <b className="text-[#4eb5a9]"
+        Experience a change in your living environment by engaging our professional apartment renovation services provided by <b className="text-[#743e38]"
         ><a href="https://casakraftinteriors.ae/">Casa Kraft Interior Design & Renovation in Dubai</a></b> . Our company specializes in designing exquisite and contemporary apartments through apartment remodeling, renovation, fit out and full turnkey projects. Regardless of whether you have a luxurious apartment located at Dubai Marina, Downtown Dubai, JLT, Business Bay or Palm Jumeirah or any other community in the city, we guarantee to meet your expectations and exceed your dreams. 
-        With years of experience offering our <b className="text-[#4eb5a9]" ><a href="https://casakraftinteriors.ae/apartment-renovation">apartment renovation services in Dubai</a></b>, we know each apartment is different. That is why we apply innovative design ideas together with quality materials for construction in order to provide customers with exquisite spaces, which are comfortable, luxurious, and affordable at the same time. With us, apartment renovation becomes an easy task without much trouble
+        With years of experience offering our <b className="text-[#743e38]" ><a href="https://casakraftinteriors.ae/apartment-renovation">apartment renovation services in Dubai</a></b>, we know each apartment is different. That is why we apply innovative design ideas together with quality materials for construction in order to provide customers with exquisite spaces, which are comfortable, luxurious, and affordable at the same time. With us, apartment renovation becomes an easy task without much trouble
         </p>
       <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-white text-center">Why Invest in Apartment Renovation in Dubai</h2>
-      <p>With a professional apartment makeover service in Dubai, you can definitely add beauty, functionality, and even value to your home. The modern generation is inclined towards opting for renovations rather than moving to new places as it enables people to  personalized in their current place of living as per their requirements.Whatever you want for your home, an open floor plan, high quality finishes, bathrooms made with luxury materials, a <b className="text-[#4eb5a9]"
+      <p>With a professional apartment makeover service in Dubai, you can definitely add beauty, functionality, and even value to your home. The modern generation is inclined towards opting for renovations rather than moving to new places as it enables people to  personalized in their current place of living as per their requirements.Whatever you want for your home, an open floor plan, high quality finishes, bathrooms made with luxury materials, a <b className="text-[#743e38]"
 ><a href="https://casakraftinteriors.ae/kitchen-interior-design-in-dubai">modern kitchen</a></b>  or better storage space , our renovation experts will make sure to give you the home you dream of.
 </p>
         {/* HEADING */}
@@ -133,7 +133,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="bg-[#111] border border-white/10 p-5 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <h3 className="text-[#4eb5a9] font-semibold mb-2 text-sm sm:text-base">
+              <h3 className="text-[#743e38] font-semibold mb-2 text-sm sm:text-base">
                 {item.title}
               </h3>
               <p className="text-white/70 text-sm leading-relaxed">

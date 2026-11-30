@@ -178,7 +178,7 @@ const Hero = () => {
           <button
             type="submit"
             disabled={loading}
-            className="w-full mt-4 bg-[#1f4a45] hover:bg-[#275f58] text-white py-3 rounded-md font-semibold text-sm transition disabled:opacity-70"
+            className="w-full mt-4 bg-[#743e38] hover:bg-[#4e2825] text-white py-3 rounded-md font-semibold text-sm transition disabled:opacity-70"
           >
             {loading ? "Sending..." : "Get Started"}
           </button>

@@ -26,7 +26,7 @@ const PHeroSection = () => {
         <div className="max-w-xl ml-[8%] lg:ml-[10%] px-6 space-y-2">
 
           {/* LABEL */}
-          <span className="uppercase tracking-[5px] text-xs text-[#4eb5a9]">
+          <span className="uppercase tracking-[5px] text-xs text-[#743e38]">
             Our Work
           </span>
 
@@ -45,7 +45,7 @@ const PHeroSection = () => {
 
             <a
               href="/gallery"
-              className="bg-[#1f4a45] hover:bg-[#275f58] text-white font-medium px-6 py-3 text-sm transition-all duration-300 inline-block"
+              className="bg-[#743e38] hover:bg-[#4e2825]  text-white font-medium px-6 py-3 text-sm transition-all duration-300 inline-block"
             >
               Our Projects
             </a>

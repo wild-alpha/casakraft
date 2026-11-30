@@ -65,7 +65,7 @@ const TestimonialCarousel = () => {
             "{testimonials[idx].quote}"
           </p>
 
-          <div className="mt-6 text-[#4eb5a9] font-semibold text-sm md:text-base">
+          <div className="mt-6 text-[#743e38] font-semibold text-sm md:text-base">
             — {testimonials[idx].author}
           </div>
         </div>
@@ -74,7 +74,7 @@ const TestimonialCarousel = () => {
         <div className="flex items-center justify-center gap-6 mt-6">
           <button
             onClick={() => change(idx - 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ‹
           </button>
@@ -94,7 +94,7 @@ const TestimonialCarousel = () => {
 
           <button
             onClick={() => change(idx + 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ›
           </button>
@@ -262,7 +262,7 @@ const DProjects = () => {
 >
           <p>
             Choosing the{' '}
-            <b className="text-[#4eb5a9]">
+            <b className="text-[#743e38]">
               <a href="https://casakraftinteriors.ae/villa-renovation-company-dubai">
                 best renovation company for your villa
               </a>
@@ -282,7 +282,7 @@ const DProjects = () => {
         Why Homeowners Trust Casa Kraft for Villa Renovation in Dubai
         </h3>
      
-        <p>A villa renovation is an important project that calls for proper planning and execution by highly skilled experts. We offer a comprehensive service for your projects from design to completion, thus ensuring hassle-free villa renovations. Our experts study your lifestyle and needs and create renovation solutions accordingly. Everything from optimizing space to selecting appropriate materials and finishing is done in detail. Casa Kraft is one of the leading <b className="text-[#4eb5a9]"><a href="https://casakraftinteriors.ae/"> renovation companies in Dubai</a></b> and can bring together creativity and professionalism to create sophisticated and luxurious interiors for you.</p>
+        <p>A villa renovation is an important project that calls for proper planning and execution by highly skilled experts. We offer a comprehensive service for your projects from design to completion, thus ensuring hassle-free villa renovations. Our experts study your lifestyle and needs and create renovation solutions accordingly. Everything from optimizing space to selecting appropriate materials and finishing is done in detail. Casa Kraft is one of the leading <b className="text-[#743e38]"><a href="https://casakraftinteriors.ae/"> renovation companies in Dubai</a></b> and can bring together creativity and professionalism to create sophisticated and luxurious interiors for you.</p>
 </motion.div>        
 </motion.div>
      
@@ -348,7 +348,7 @@ const DProjects = () => {
                 key={step.id}
                 className="bg-white/5 hover:bg-white/10 transition rounded-xl p-6 border border-white/10"
               >
-                <div className="text-[#4eb5a9] font-bold text-sm mb-2">{step.id}</div>
+                <div className="text-[#743e38] font-bold text-sm mb-2">{step.id}</div>
                 <h3 className="font-conthrax text-sm md:text-base mb-3">{step.title}</h3>
                 <p className="text-xs md:text-sm text-white/80 leading-relaxed">{step.desc}</p>
               </div>
@@ -410,7 +410,7 @@ const DProjects = () => {
            </motion.h2>
             <p className="text-zinc-400 max-w-4xl mx-auto text-sm sm:text-base">
               Casa Kraft Interior Design & Renovation is one of the{' '}
-              <b className="text-[#4eb5a9]">
+              <b className="text-[#743e38]">
                 <a href="https://casakraftinteriors.ae/">top interior design companies in the UAE</a>
               </b>{' '}
               that offers exceptional villa interior design services in the best neighborhoods of
@@ -434,7 +434,7 @@ const DProjects = () => {
                 <div className="w-12 h-12 rounded-xl bg-[#4eb5a9]/20 flex items-center justify-center mb-4">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    className="w-6 h-6 text-[#4eb5a9]"
+                    className="w-6 h-6 text-[#743e38]"
                     fill="none"
                     viewBox="0 0 24 24"
                     stroke="currentColor"
@@ -529,7 +529,7 @@ const DProjects = () => {
        <h2 className="text-3xl md:text-4xl font-semibold text-white text-center mb-10">Are You Ready To Get Started With Your Villa Renovation?
 </h2>
 <p className="text-zinc-400 max-w-5xl text-center mb-10 mx-auto text-sm sm:text-base">
-  With the help of Casa Kraft Interior Design & Renovation, you can make sure that the <b className="text-[#4eb5a9]"
+  With the help of Casa Kraft Interior Design & Renovation, you can make sure that the <b className="text-[#743e38]"
 ><a href="https://casakraftinteriors.ae/transform-your-dream-home-expert-villa-renovation-services-in-dubai">villa renovation</a></b>  dream comes true.  If you are considering renovating, upgrading the interiors of your villa, remodeling the kitchen of your villa, or doing a total fit out for your villa, our experts are here to help you achieve it. Get in touch with Casa kraft interior design & renovation now to book an appointment and find out more about us </p>
 </motion.section>  );
 };

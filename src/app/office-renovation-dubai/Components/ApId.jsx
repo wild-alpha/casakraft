@@ -66,7 +66,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="text-center border border-white/10 bg-[#111] py-4 px-3 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <p className="text-2xl sm:text-3xl font-semibold text-[#4eb5a9]">
+              <p className="text-2xl sm:text-3xl font-semibold text-[#743e38]">
                 {item.value}
               </p>
               <p className="text-xs text-white/60 mt-1 uppercase tracking-wide">
@@ -83,7 +83,7 @@ const ApId = () => {
 
         {/* INTRO */}
         <p className="text-sm sm:text-base leading-7 text-white/80">
-        Your office space is much more than just your working space; it is an image of your brand, culture, and aspirations. And when your office does not meet these requirements anymore and seems outdated or uncomfortable, then it is high time for some changes. Our firm, Casa Kraft , is widely acknowledged to be one of the <b className="text-[#4eb5a9]"
+        Your office space is much more than just your working space; it is an image of your brand, culture, and aspirations. And when your office does not meet these requirements anymore and seems outdated or uncomfortable, then it is high time for some changes. Our firm, Casa Kraft , is widely acknowledged to be one of the <b className="text-[#743e38]"
         ><a href="https://casakraftinteriors.ae/">best office renovation firms in Dubai</a></b>. We have successfully helped many companies renovate their offices into stylish and highly productive ones.
 
         We specialize in designing the most advanced renovation services in Dubai. As a leadig office renovation company in Dubai, we merge creativity with professionalism to provide the highest quality renovation services. Regardless of whether you are renovating an entire floor or designing a brand-new corporate building for your organization, we will assist you with custom-made office renovation in Dubai that is based on your brand image, budget, and deadline.
@@ -108,7 +108,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="bg-[#111] border border-white/10 p-5 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <h3 className="text-[#4eb5a9] font-semibold mb-2 text-sm sm:text-base">
+              <h3 className="text-[#743e38] font-semibold mb-2 text-sm sm:text-base">
                 {item.title}
               </h3>
               <p className="text-white/70 text-sm leading-relaxed">

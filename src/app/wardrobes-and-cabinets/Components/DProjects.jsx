@@ -65,7 +65,7 @@ const TestimonialCarousel = () => {
             "{testimonials[idx].quote}"
           </p>
 
-          <div className="mt-6 text-[#4eb5a9] font-semibold text-sm md:text-base">
+          <div className="mt-6 text-[#743e38] font-semibold text-sm md:text-base">
             — {testimonials[idx].author}
           </div>
         </div>
@@ -74,7 +74,7 @@ const TestimonialCarousel = () => {
         <div className="flex items-center justify-center gap-6 mt-6">
           <button
             onClick={() => change(idx - 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ‹
           </button>
@@ -94,7 +94,7 @@ const TestimonialCarousel = () => {
 
           <button
             onClick={() => change(idx + 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ›
           </button>
@@ -223,7 +223,7 @@ const DProjects = () => {
   
   {/* Intro Paragraph */}
   <p className="text-sm sm:text-base text-white/80 leading-relaxed md:text-left ">
-    Our company <b className="text-[#4eb5a9]"><a href="/renovation-dubai">Casa Kraft Interior Design & Renovation</a></b> has earned its position as one of the best interior fit out companies in Dubai and the proof of it comes from our cabinetry division. We collaborate with property owners, property developers and interior designers for providing storage solutions, which are not only stylish but practical as well. From initial designing till the time of installation we ensure that our clients get high quality products, which can close properly and are positioned exactly at the required places.
+    Our company <b className="text-[#743e38]"><a href="/renovation-dubai">Casa Kraft Interior Design & Renovation</a></b> has earned its position as one of the best interior fit out companies in Dubai and the proof of it comes from our cabinetry division. We collaborate with property owners, property developers and interior designers for providing storage solutions, which are not only stylish but practical as well. From initial designing till the time of installation we ensure that our clients get high quality products, which can close properly and are positioned exactly at the required places.
   </p>
 
   {/* Custom Wardrobe Design */}
@@ -231,7 +231,7 @@ const DProjects = () => {
     Custom Wardrobe Design services in Dubai
   </h3>
   <p className="text-sm sm:text-base text-white/70 leading-relaxed text-justify">
-    The wardrobe must blend into the design of your room rather than clash with it. Our professional designers have extensive expertise in providing <b className="text-[#4eb5a9]"><a href="https://www.google.com/search?sa=X&sca_esv=100be553d7950a9c&cs=0&biw=1536&bih=695&sxsrf=APpeQntVguqBuxSejPLvfLmpqHdvk32mMw:1782208723294&kgmid=/g/11yql27kgy&q=Casa+Kraft+Interiors&shem=epsd1,ltac&shndl=30&source=sh/x/loc/uni/m1/1&kgs=030419ba86c8e919&utm_source=epsd1,ltac,sh/x/loc/uni/m1/1">custom wardrobes in Dubai</a></b> that will merge with your interior, regardless of whether you have a minimalist interior or an elegant and contemporary one. Our wardrobes feature a modular design, which enables us to fit your wardrobe in even the most cramped corners of your apartment or villa. The advantage of modular construction is that it allows for easy future modification of shelves, drawers and hangers.
+    The wardrobe must blend into the design of your room rather than clash with it. Our professional designers have extensive expertise in providing <b className="text-[#743e38]"><a href="https://www.google.com/search?sa=X&sca_esv=100be553d7950a9c&cs=0&biw=1536&bih=695&sxsrf=APpeQntVguqBuxSejPLvfLmpqHdvk32mMw:1782208723294&kgmid=/g/11yql27kgy&q=Casa+Kraft+Interiors&shem=epsd1,ltac&shndl=30&source=sh/x/loc/uni/m1/1&kgs=030419ba86c8e919&utm_source=epsd1,ltac,sh/x/loc/uni/m1/1">custom wardrobes in Dubai</a></b> that will merge with your interior, regardless of whether you have a minimalist interior or an elegant and contemporary one. Our wardrobes feature a modular design, which enables us to fit your wardrobe in even the most cramped corners of your apartment or villa. The advantage of modular construction is that it allows for easy future modification of shelves, drawers and hangers.
   </p>
 
   {/* Kitchen Cabinets */}
@@ -239,7 +239,7 @@ const DProjects = () => {
     Kitchen Cabinets
   </h3>
   <p className="text-sm sm:text-base text-white/70 leading-relaxed text-justify">
-    Custom kitchen cabinets from Casa kraft offer you smart storage along with elegant design. We offer <b className="text-[#4eb5a9]"><a href="/kitchen-renovation">modern kitchen designs</a></b> which offer better use of space along with increased functionality and beauty.
+    Custom kitchen cabinets from Casa kraft offer you smart storage along with elegant design. We offer <b className="text-[#743e38]"><a href="/kitchen-renovation">modern kitchen designs</a></b> which offer better use of space along with increased functionality and beauty.
   </p>
 
   {/* Bathroom Vanity Cabinets */}
@@ -247,7 +247,7 @@ const DProjects = () => {
     Bathroom Vanity Cabinets
   </h3>
   <p className="text-sm sm:text-base text-white/70 leading-relaxed text-justify">
-    Casa kraft designs your bathroom cabinets with elegance along with functionality in mind. We offer custom-designed vanity cabinets and storage cabinets, and other storage solutions for your <b className="text-[#4eb5a9]"><a href="/bathroom-renovation">bathroom renovation</a></b>.
+    Casa kraft designs your bathroom cabinets with elegance along with functionality in mind. We offer custom-designed vanity cabinets and storage cabinets, and other storage solutions for your <b className="text-[#743e38]"><a href="/bathroom-renovation">bathroom renovation</a></b>.
   </p>
 
   {/* Complete House Storage Solutions */}
@@ -336,7 +336,7 @@ const DProjects = () => {
       className="bg-white/5 hover:bg-white/10 transition rounded-xl p-6 border border-white/10 flex flex-col justify-between w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] min-h-[180px]"
     >
       <div>
-        <div className="text-[#4eb5a9] font-bold text-sm mb-2">{step.id}</div>
+        <div className="text-[#743e38] font-bold text-sm mb-2">{step.id}</div>
         <h3 className="text-sm md:text-base text-white mb-3 tracking-wide">
           {step.title}
         </h3>
@@ -367,7 +367,7 @@ const DProjects = () => {
         </motion.h2>
         <div className="text-left space-y-4 text-white/80 text-sm sm:text-base text-center max-w-5xl mx-auto ">
           <p>
-            Casa Kraft Interior Design & Renovation, for instance, is among the <b className="text-[#4eb5a9]"
+            Casa Kraft Interior Design & Renovation, for instance, is among the <b className="text-[#743e38]"
         ><a href="https://casakraftinteriors.ae/">leading interior fit-out providers in Dubai</a></b> by virtue of its emphasis on quality craftsmanship, efficient project management and superior customer service. In contrast with most companies that depend on third party contractors, our company boasts a highly skilled carpentry staff that takes care of all aspects of the process, including design, manufacturing and installation allowing us to exercise total quality control over the services we provide. The main areas of our specialization include production of custom wardrobes and cabinets in Dubai using high quality materials, innovative designs, and installation practices suitable for residential properties including homes, apartments, villas and even luxurious properties. Every project that we carry out involves transparent pricing that includes absolutely no hidden charges, professional assistance of a dedicated design consultant, warranty for our materials and hardware, and a high level of punctuality.
           </p>
         </div>
@@ -431,7 +431,7 @@ const DProjects = () => {
                 <div className="w-12 h-12 rounded-xl bg-[#4eb5a9]/20 flex items-center justify-center mb-4">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    className="w-6 h-6 text-[#4eb5a9]"
+                    className="w-6 h-6 text-[#743e38]"
                     fill="none"
                     viewBox="0 0 24 24"
                     stroke="currentColor"
@@ -522,7 +522,7 @@ const DProjects = () => {
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-white text-center mb-4 uppercase tracking-wide">
           Get Your Free Wardrobe and Cabinet Consultation
         </h2>
-        <h3 className="text-[#4eb5a9] font-medium text-lg sm:text-xl mb-6 max-w-3xl mx-auto text-center">
+        <h3 className="text-[#743e38] font-medium text-lg sm:text-xl mb-6 max-w-3xl mx-auto text-center">
           Get Unique Wardrobes & Cabinets That Are Built to Fit Your Lifestyle
         </h3>
         <div className="text-left space-y-6 text-zinc-400 max-w-4xl mx-auto text-sm sm:text-base leading-relaxed text-center">

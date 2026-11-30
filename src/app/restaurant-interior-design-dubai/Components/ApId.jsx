@@ -62,7 +62,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="text-center border border-white/10 bg-[#111] py-4 px-3 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <p className="text-3xl font-semibold text-[#4eb5a9]">
+              <p className="text-3xl font-semibold text-[#743e38]">
                 {item.value}
               </p>
 
@@ -82,7 +82,7 @@ const ApId = () => {
         {/* INTRO */}
         <p className="text-sm sm:text-base leading-7 text-white/80">
           A restaurant is judged the moment someone walks in  long before the first dish arrives. Lighting, seating, the flow from door to table, and the sound of the room all shape how long guests stay, how much they order, and whether they come back. At Casa Kraft Interior Design &amp; Renovation, we design restaurant interiors that do more than look good: they set the right mood, make service effortless, and turn your concept into an atmosphere guests want to share. From intimate fine-dining rooms to high-energy casual venues, Casa Kraft is one of Dubai&rsquo;s trusted restaurant interior design and fit-out specialists  known for spaces that work as hard for your team as they do for your guests. Whether you&rsquo;re opening your first restaurant or refreshing an established venue, our team brings the design expertise, commercial-kitchen know-how, and local approvals experience to deliver it right. Explore our{" "}
-          <Link href="/gallery" className="text-[#4eb5a9] font-semibold">
+          <Link href="/gallery" className="text-[#743e38] font-semibold">
             portfolio of completed restaurant interiors
           </Link>{" "}
           to see how we bring concepts to life.
@@ -105,7 +105,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="bg-[#111] border border-white/10 p-5 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <h3 className="text-[#4eb5a9] font-semibold mb-2 text-sm sm:text-base">
+              <h3 className="text-[#743e38] font-semibold mb-2 text-sm sm:text-base">
                 {item.title}
               </h3>
               <p className="text-white/70 text-sm leading-relaxed">

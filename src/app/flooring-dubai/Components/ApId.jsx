@@ -57,7 +57,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="text-center border border-white/10 bg-[#111] py-4 px-3 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <p className="text-2xl sm:text-3xl font-semibold text-[#4eb5a9]">
+              <p className="text-2xl sm:text-3xl font-semibold text-[#743e38]">
                 {item.value}
               </p>
               <p className="text-xs text-white/60 mt-1 uppercase tracking-wide">
@@ -74,7 +74,7 @@ const ApId = () => {
 
         {/* INTRO */}
         <p className="text-sm sm:text-base leading-7 text-white/80">
-        The process of creating a residential or commercial property includes various aspects that will affect the interior of your property. The selection of flooring materials is one of the important steps during the renovation or refurbishment of a property. At Casa Kraft Interiors, we supply and install <b className="text-[#4eb5a9]"><a href="https://casakraftinteriors.ae/flooring-dubai">premium quality flooring in Dubai</a></b>, providing each property owner with stylish and durable materials for their interior. Regardless whether you plan to renovate your luxury villa or fit out your commercial property, we are here to make your property look perfect. As a <b className="text-[#4eb5a9]"><a href="https://casakraftinteriors.ae/">top-notch flooring company in Dubai, Casa Kraft Interiors</a></b> can offer our clients various floor options, including SPC flooring, vinyl flooring, parquet flooring, laminate flooring, and wooden flooring. Our specialists will help each client select the perfect flooring option considering his or her individual needs and preferences, budget, and requirements. Casa Kraft Interiors is a well-known supplier of high-quality interior solutions throughout Dubai and UAE.
+        The process of creating a residential or commercial property includes various aspects that will affect the interior of your property. The selection of flooring materials is one of the important steps during the renovation or refurbishment of a property. At Casa Kraft Interiors, we supply and install <b className="text-[#743e38]"><a href="https://casakraftinteriors.ae/flooring-dubai">premium quality flooring in Dubai</a></b>, providing each property owner with stylish and durable materials for their interior. Regardless whether you plan to renovate your luxury villa or fit out your commercial property, we are here to make your property look perfect. As a <b className="text-[#743e38]"><a href="https://casakraftinteriors.ae/">top-notch flooring company in Dubai, Casa Kraft Interiors</a></b> can offer our clients various floor options, including SPC flooring, vinyl flooring, parquet flooring, laminate flooring, and wooden flooring. Our specialists will help each client select the perfect flooring option considering his or her individual needs and preferences, budget, and requirements. Casa Kraft Interiors is a well-known supplier of high-quality interior solutions throughout Dubai and UAE.
 
         </p>
          <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-white text-center">
@@ -106,7 +106,7 @@ const ApId = () => {
       className="bg-[#111] border border-white/10 p-5 rounded-md hover:border-[#4eb5a9]/40 transition"
     >
       {/* H3 */}
-      <h3 className="text-[#4eb5a9] font-semibold mb-2 text-sm sm:text-base">
+      <h3 className="text-[#743e38] font-semibold mb-2 text-sm sm:text-base">
         {item.title}
       </h3>
 

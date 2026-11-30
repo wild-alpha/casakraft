@@ -45,7 +45,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="text-center border border-white/10 bg-[#111] py-4 px-3 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <p className="text-3xl font-semibold text-[#4eb5a9]">
+              <p className="text-3xl font-semibold text-[#743e38]">
                 {item.value}
               </p>
 
@@ -88,7 +88,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="bg-[#111] border border-white/10 p-5 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <h3 className="text-[#4eb5a9] font-semibold mb-2 text-sm sm:text-base">
+              <h3 className="text-[#743e38] font-semibold mb-2 text-sm sm:text-base">
                 {item.title}
               </h3>
               <p className="text-white/70 text-sm leading-relaxed">

@@ -71,7 +71,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="text-center border border-white/10 bg-[#111] py-4 px-3 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <p className="text-3xl font-semibold text-[#4eb5a9]">
+              <p className="text-3xl font-semibold text-[#743e38]">
                 {item.value}
               </p>
 
@@ -91,7 +91,7 @@ const ApId = () => {
         {/* INTRO */}
         <p className="text-sm sm:text-base leading-7 text-white/80">
        The office is not only your working ground, the office is the environment where you can impress and make those important deals as well as shape your legacy. At Casa Kraft Interior Design & Renovation, our team offers luxury interior designs that not only decorate the office but are also designed in such a way to increase efficiency and productivity, reflecting the company’s vision and mission statement.
-       Casa Kraft is one of the leading providers of <b className="text-[#4eb5a9]"
+       Casa Kraft is one of the leading providers of <b className="text-[#743e38]"
       ><a href="https://www.instagram.com/p/DWTpFoWCPMS/">office interior designing services in Dubai</a></b>, recognized for its luxurious yet functional office interiors. If you are starting out with an office for the first time or planning to give a new look to an already existing office premises, our team at Casa Kraft is well equipped with the right expertise and knowledge.</p>
 
 
@@ -113,7 +113,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="bg-[#111] border border-white/10 p-5 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <h3 className="text-[#4eb5a9] font-semibold mb-2 text-sm sm:text-base">
+              <h3 className="text-[#743e38] font-semibold mb-2 text-sm sm:text-base">
                 {item.title}
               </h3>
               <p className="text-white/70 text-sm leading-relaxed">

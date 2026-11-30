@@ -69,7 +69,7 @@ const TestimonialCarousel = () => {
             “{testimonials[idx].quote}”
           </p>
 
-          <div className="mt-6 text-[#4eb5a9] font-semibold text-sm md:text-base">
+          <div className="mt-6 text-[#743e38] font-semibold text-sm md:text-base">
             — {testimonials[idx].author}
           </div>
         </div>
@@ -79,7 +79,7 @@ const TestimonialCarousel = () => {
           
           <button
             onClick={() => change(idx - 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ‹
           </button>
@@ -101,7 +101,7 @@ const TestimonialCarousel = () => {
 
           <button
             onClick={() => change(idx + 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ›
           </button>
@@ -316,7 +316,7 @@ We follow a clear and efficient painting process that allows every project to mo
         >
 
           {/* Step number */}
-          <div className="text-[#4eb5a9] font-bold text-sm mb-2">
+          <div className="text-[#743e38] font-bold text-sm mb-2">
             {step.id}
           </div>
 
@@ -393,7 +393,7 @@ We follow a clear and efficient painting process that allows every project to mo
 
       {/* Interior Painting */}
       <div className="bg-[#111] border border-white/10 rounded-md p-6 hover:border-[#4eb5a9]/40 transition">
-        <h3 className="text-[#4eb5a9] text-xl font-semibold mb-4">
+        <h3 className="text-[#743e38] text-xl font-semibold mb-4">
           Interior Painting Services in Dubai
         </h3>
 
@@ -404,7 +404,7 @@ We follow a clear and efficient painting process that allows every project to mo
 
       {/* Exterior Painting */}
       <div className="bg-[#111] border border-white/10 rounded-md p-6 hover:border-[#4eb5a9]/40 transition">
-        <h3 className="text-[#4eb5a9] text-xl font-semibold mb-4">
+        <h3 className="text-[#743e38] text-xl font-semibold mb-4">
           Exterior Walls Painting & Protection Services
         </h3>
 
@@ -464,7 +464,7 @@ Book Your Free Painting Consultation in Dubai Today
         <div className="space-y-4 text-white/80 text-sm sm:text-base font-play text-left">
         <p>
 No matter whether you require villa painting services in Dubai, full interior and exterior wall painting services, apartment painting services in Dubai, or commercial and office painting services, Casa kraft interior design & renovation has got it covered. Our services have made us rank among the top 10 painting companies in Dubai, and we are proud to do so. Do not settle for less when you can experience the difference our services can make.
-<b className="text-[#4eb5a9]"><a href="https://casakraftinteriors.ae/contact-us">Book your painting services in Dubai now</a></b> and feel the difference yourself.
+<b className="text-[#743e38]"><a href="https://casakraftinteriors.ae/contact-us">Book your painting services in Dubai now</a></b> and feel the difference yourself.
 
        </p>
   

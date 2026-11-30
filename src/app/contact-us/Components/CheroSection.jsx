@@ -29,7 +29,7 @@ const CheroSection = () => {
           <div className="max-w-xl ml-[8%] lg:ml-[10%] px-6 space-y-2">
 
             {/* LABEL */}
-            <span className="uppercase tracking-[5px] text-xs text-[#4eb5a9]">
+            <span className="uppercase tracking-[5px] text-xs text-[#743e38]">
               Get In Touch
             </span>
 

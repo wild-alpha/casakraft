@@ -95,7 +95,7 @@ const Hero = () => {
 
           <Link
             href="/contact-us"
-            className="inline-flex items-center gap-2 bg-[#193c38] text-white px-5 py-3 text-xs md:text-sm font-semibold uppercase rounded-full hover:bg-white hover:text-black transition"
+            className="inline-flex items-center gap-2 bg-[#743e38] hover:bg-[#4e2825] text-white px-5 py-3 text-xs md:text-sm font-semibold uppercase rounded-full  hover:text-white transition"
           >
             Request a Call Back →
           </Link>
@@ -178,7 +178,7 @@ const Hero = () => {
           <button
             type="submit"
             disabled={loading}
-            className="w-full mt-4 bg-[#1f4a45] hover:bg-[#275f58] text-white py-3 rounded-md font-semibold text-sm transition disabled:opacity-70"
+            className="w-full mt-4 bg-[#743e38] hover:bg-[#4e2825] text-white py-3 rounded-md font-semibold text-sm transition disabled:opacity-70"
           >
             {loading ? "Sending..." : "Get Started"}
           </button>

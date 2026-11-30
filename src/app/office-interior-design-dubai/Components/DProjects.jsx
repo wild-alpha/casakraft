@@ -67,7 +67,7 @@ const TestimonialCarousel = () => {
             “{testimonials[idx].quote}”
           </p>
 
-          <div className="mt-6 text-[#4eb5a9] font-semibold text-sm md:text-base">
+          <div className="mt-6 text-[#743e38] font-semibold text-sm md:text-base">
             — {testimonials[idx].author}
           </div>
         </div>
@@ -93,7 +93,7 @@ const TestimonialCarousel = () => {
 
           <button
             onClick={() => change(idx + 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ›
           </button>
@@ -241,7 +241,7 @@ const DProjects = () => {
       </h2>
 
       <p className="text-white/80 text-sm md:text-base font-play leading-relaxed">
-      Dubai is a place where international standards are set  and your office interior design should match the trend. Being one of the <b className="text-[#4eb5a9]"><a href="https://casakraftinteriors.ae/">best interior designers in Dubai</a></b>, we at Casa kraft know very well what it takes to meet such high standards and expectations. It is our pleasure to be known among the most successful interior design firms in Dubai. We design and build commercial spaces such as corporate offices, executive suites, co-working environments and more throughout the UAE. Our team of expert architects, designers and artisans work together in order to create luxury office interior designs that will help you take your work to new levels. Our company ranks as one of the top interior office designs in Dubai not out of luck but because of dedication. </p>
+      Dubai is a place where international standards are set  and your office interior design should match the trend. Being one of the <b className="text-[#743e38]"><a href="https://casakraftinteriors.ae/">best interior designers in Dubai</a></b>, we at Casa kraft know very well what it takes to meet such high standards and expectations. It is our pleasure to be known among the most successful interior design firms in Dubai. We design and build commercial spaces such as corporate offices, executive suites, co-working environments and more throughout the UAE. Our team of expert architects, designers and artisans work together in order to create luxury office interior designs that will help you take your work to new levels. Our company ranks as one of the top interior office designs in Dubai not out of luck but because of dedication. </p>
     </div>
 
     {/* Right Side - Image */}
@@ -327,7 +327,7 @@ const DProjects = () => {
         >
 
           {/* Step number */}
-          <div className="text-[#4eb5a9] font-bold text-sm mb-2">
+          <div className="text-[#743e38] font-bold text-sm mb-2">
             {step.id}
           </div>
 
@@ -403,7 +403,7 @@ const DProjects = () => {
         Areas We Serve Across Dubai      </h2>
 
       <p className="text-zinc-400 mx-auto">
-       With Casa Kraft Interior Design & Renovation, we offer the <b className="text-[#4eb5a9]"><a href="https://casakraftinteriors.ae/office-renovation-dubai">best office interior design and renovation services</a></b> in all of Dubai's best business districts and commercial areas. Whether you are looking for a modern corporate office, an executive office, or full renovation of your current office space, we can help! We proudly work for businesses located in Business Bay, DIFC, Downtown Dubai, Dubai Marina, JLT, Dubai Internet City, Dubai Media City, Dubai Silicon Oasis, and offices on Sheikh Zayed Road. With years of experience designing office spaces in all of these top commercial spots, we are experts at delivering the right design for your business.
+       With Casa Kraft Interior Design & Renovation, we offer the <b className="text-[#743e38]"><a href="https://casakraftinteriors.ae/office-renovation-dubai">best office interior design and renovation services</a></b> in all of Dubai's best business districts and commercial areas. Whether you are looking for a modern corporate office, an executive office, or full renovation of your current office space, we can help! We proudly work for businesses located in Business Bay, DIFC, Downtown Dubai, Dubai Marina, JLT, Dubai Internet City, Dubai Media City, Dubai Silicon Oasis, and offices on Sheikh Zayed Road. With years of experience designing office spaces in all of these top commercial spots, we are experts at delivering the right design for your business.
       </p>
     </div>
 
@@ -411,20 +411,20 @@ const DProjects = () => {
     <h2 className="text-3xl md:text-4xl font-semibold text-white text-center mb-10">
         Key Factors That Affect Office Design Cost </h2>
 
-      <ul  class="list-disc"> <li > <b className="text-[#4eb5a9]">Office size -</b> More materials and labour are required for bigger offices, although economies of scale might lower the per-square-foot cost. </li>
+      <ul  class="list-disc"> <li > <b className="text-[#743e38]">Office size -</b> More materials and labour are required for bigger offices, although economies of scale might lower the per-square-foot cost. </li>
 
-      <li > <b className="text-[#4eb5a9]"> Design complexity - </b>Unique designs such as curved walls, feature ceilings, special joinery work, and detailed lighting solutions drive up the cost of the design.</li>
+      <li > <b className="text-[#743e38]"> Design complexity - </b>Unique designs such as curved walls, feature ceilings, special joinery work, and detailed lighting solutions drive up the cost of the design.</li>
       
-      <li ><b className="text-[#4eb5a9]">Material - </b>Cost will be higher if you opt for imported marble, natural timber, and European furniture than locally made products. </li>
+      <li ><b className="text-[#743e38]">Material - </b>Cost will be higher if you opt for imported marble, natural timber, and European furniture than locally made products. </li>
 
-      <li ><b className="text-[#4eb5a9]">MEP works  -</b> Cost depends on the present state of the space and the extent of the project’s fit out. </li>
+      <li ><b className="text-[#743e38]">MEP works  -</b> Cost depends on the present state of the space and the extent of the project’s fit out. </li>
 
-      <li ><b className="text-[#4eb5a9]">Smart office technology - </b>While expensive at first, technology installations like automation systems, AV integration, intelligent lighting, and access control are more efficient in the long run. </li>
+      <li ><b className="text-[#743e38]">Smart office technology - </b>While expensive at first, technology installations like automation systems, AV integration, intelligent lighting, and access control are more efficient in the long run. </li>
 
-      <li ><b className="text-[#4eb5a9]">Furniture and fittings -</b> Ergonomic furniture could range from affordable to very unique, depending on brands and specifications.
+      <li ><b className="text-[#743e38]">Furniture and fittings -</b> Ergonomic furniture could range from affordable to very unique, depending on brands and specifications.
  </li>
 
- <li ><b className="text-[#4eb5a9]">Project duration - </b>Projects that need fast turnarounds can cost extra. Average projects taking between four and 16 weeks are usually budget friendly.
+ <li ><b className="text-[#743e38]">Project duration - </b>Projects that need fast turnarounds can cost extra. Average projects taking between four and 16 weeks are usually budget friendly.
  </li>
       </ul>
 
@@ -477,7 +477,7 @@ const DProjects = () => {
         </h2>
         <div className="space-y-4 text-white/80 text-sm sm:text-base font-play text-left">
         <p>
-      <b className="text-[#4eb5a9]"
+      <b className="text-[#743e38]"
       ><a href="https://casakraftinteriors.ae/interior-design-dubai">Interior design</a></b> is about more than just being aesthetically pleasing; it increases productivity, portrays your brand, and creates an environment that makes you proud to be in it. As a top-rated office interior design company in Dubai, we do not just create office spaces; we create the future of your business. Whether you require modern office interior designs, office renovation services, or an entire office interior fit out in Dubai, we are the team that you have been searching for.
 
        </p>

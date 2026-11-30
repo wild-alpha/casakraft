@@ -66,7 +66,7 @@ const TestimonialCarousel = () => {
             "{testimonials[idx].quote}"
           </p>
 
-          <div className="mt-6 text-[#4eb5a9] font-semibold text-sm md:text-base">
+          <div className="mt-6 text-[#743e38] font-semibold text-sm md:text-base">
             — {testimonials[idx].author}
           </div>
         </div>
@@ -75,7 +75,7 @@ const TestimonialCarousel = () => {
         <div className="flex items-center justify-center gap-6 mt-6">
           <button
             onClick={() => change(idx - 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ‹
           </button>
@@ -95,7 +95,7 @@ const TestimonialCarousel = () => {
 
           <button
             onClick={() => change(idx + 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ›
           </button>
@@ -253,7 +253,7 @@ const DProjects = () => {
           className="space-y-4 text-white/80 text-sm sm:text-base text-center"
         >
           <p>
-            Casa Kraft Interior Design & Renovation is a trusted <b className="text-[#4eb5a9]"
+            Casa Kraft Interior Design & Renovation is a trusted <b className="text-[#743e38]"
  ><a href="https://www.google.com/search?sa=X&sca_esv=100be553d7950a9c&cs=0&biw=1536&bih=695&sxsrf=APpeQnuUYF6leLIL5USzYWTvywB5MXK0RA:1782919123970&kgmid=/g/11yql27kgy&q=Casa+Kraft+Interiors&shem=epsd1,ltae&shndl=30&source=sh/x/loc/uni/m1/1&kgs=ae98336ed73609f4&utm_source=epsd1,ltae,sh/x/loc/uni/m1/1">window and door contractor in Dubai</a></b>, providing premium aluminium doors and windows, professional installation, and repair solutions for domestic and commercial customers in the United Arab Emirates. With more than 10 years of experience in the field, we know all about the weather conditions, building codes, and latest trends in the architecture of Dubai, which allows us to create durable, fashionable and energy-saving products. Our aluminium and glass items are produced at our own manufacturing plant, which guarantees high quality, accuracy and quick installation without delegation to third parties. Each installation work is performed by licensed specialists according to the strict industry standards. Whether it is consultations, manufacturing, installations, or aftercare, Casa Kraft provides you with a complete doors and windows solution along with competitive pricing and customer satisfaction.
           </p>
         </motion.div>        
@@ -314,7 +314,7 @@ const DProjects = () => {
                 key={step.id}
                 className="bg-white/5 hover:bg-white/10 transition rounded-xl p-6 border border-white/10"
               >
-                <div className="text-[#4eb5a9] font-bold text-sm mb-2">{step.id}</div>
+                <div className="text-[#743e38] font-bold text-sm mb-2">{step.id}</div>
                 <h3 className="font-conthrax text-sm md:text-base mb-3">{step.title}</h3>
                 <p className="text-xs md:text-sm text-white/80 leading-relaxed">{step.desc}</p>
               </div>

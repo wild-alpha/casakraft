@@ -25,7 +25,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="text-center border border-white/10 bg-[#111] py-4 px-3 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <p className="text-2xl sm:text-3xl font-semibold text-[#4eb5a9]">
+              <p className="text-2xl sm:text-3xl font-semibold text-[#743e38]">
                 {item.value}
               </p>
               <p className="text-xs text-white/60 mt-1 uppercase tracking-wide">
@@ -41,7 +41,7 @@ const ApId = () => {
             Wardrobes and Cabinet Designs Dubai – Casa Kraft Interior Design & Renovation
           </h2>
           <p className=" text-left text-sm sm:text-base leading-7 text-white/80 ">
-            Storage is one of the key components of any good home, but there is nothing that enhances day-to-day comfort like a wardrobe or cabinet that truly caters to your needs. At Casa Kraft Interior Design & Renovation, we offer professional <b className="text-[#4eb5a9]"
+            Storage is one of the key components of any good home, but there is nothing that enhances day-to-day comfort like a wardrobe or cabinet that truly caters to your needs. At Casa Kraft Interior Design & Renovation, we offer professional <b className="text-[#743e38]"
         ><a href="/wardrobes-and-cabinets">wardrobe and cabinet designs</a></b> for Dubai residents, no matter whether you need closet space in your studio apartment or a spacious walk-in dressing room in your villa.
           </p>
         </div>
@@ -60,7 +60,7 @@ const ApId = () => {
             className="bg-[#111] border border-white/10 p-6 sm:p-8 rounded-lg flex flex-col justify-between hover:border-[#4eb5a9]/30 transition"
           >
             <div>
-              <h3 className="text-xl sm:text-2xl font-semibold text-[#4eb5a9] mb-4 pb-2 border-b border-white/5">
+              <h3 className="text-xl sm:text-2xl font-semibold text-[#743e38] mb-4 pb-2 border-b border-white/5">
                 1. Built-In Wardrobe Design Dubai
               </h3>
               <p className="text-sm sm:text-base text-white/80 leading-7 mb-6 text-justify">
@@ -71,14 +71,14 @@ const ApId = () => {
             {/* Features Sub-Grid inside Column 1 */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-auto">
               <div className="bg-black/40 border border-white/5 p-4 rounded-md">
-                <h4 className="text-[#4eb5a9] font-medium text-sm sm:text-base mb-1">
+                <h4 className="text-[#743e38] font-medium text-sm sm:text-base mb-1">
                   → Space Efficiency
                 </h4>
                 <p className="text-white/70 text-xs sm:text-sm leading-relaxed">
                   Our designs provide maximum storage space with minimum clutter. We design built-in wardrobes to use up all the wasted space in the room effectively and efficiently.                </p>
               </div>
               <div className="bg-black/40 border border-white/5 p-4 rounded-md">
-                <h4 className="text-[#4eb5a9] font-medium text-sm sm:text-base mb-1">
+                <h4 className="text-[#743e38] font-medium text-sm sm:text-base mb-1">
                   → Seamless Interiors
                 </h4>
                 <p className="text-white/70 text-xs sm:text-sm leading-relaxed">
@@ -96,7 +96,7 @@ const ApId = () => {
             className="bg-[#111] border border-white/10 p-6 sm:p-8 rounded-lg flex flex-col justify-between hover:border-[#4eb5a9]/30 transition"
           >
             <div>
-              <h3 className="text-xl sm:text-2xl font-semibold text-[#4eb5a9] mb-4 pb-2 border-b border-white/5">
+              <h3 className="text-xl sm:text-2xl font-semibold text-[#743e38] mb-4 pb-2 border-b border-white/5">
                 2. Walk-In Closet Design Dubai
               </h3>
               <p className="text-sm sm:text-base text-white/80 leading-7 mb-6 text-justify">
@@ -107,14 +107,14 @@ const ApId = () => {
             {/* Features Sub-Grid inside Column 2 */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-auto">
               <div className="bg-black/40 border border-white/5 p-4 rounded-md">
-                <h4 className="text-[#4eb5a9] font-medium text-sm sm:text-base mb-1">
+                <h4 className="text-[#743e38] font-medium text-sm sm:text-base mb-1">
                   → Walk in Wardrobes
                 </h4>
                 <p className="text-white/70 text-xs sm:text-sm leading-relaxed">
                   The wardrobe should do more than simply give you extra room for storing clothes. It is supposed to arrange your daily life. Our walk-in wardrobes & closets for bed rooms are specially designed with smart internal arrangements.                </p>
               </div>
               <div className="bg-black/40 border border-white/5 p-4 rounded-md">
-                <h4 className="text-[#4eb5a9] font-medium text-sm sm:text-base mb-1">
+                <h4 className="text-[#743e38] font-medium text-sm sm:text-base mb-1">
                   → Spacious Designing
                 </h4>
                 <p className="text-white/70 text-xs sm:text-sm leading-relaxed">

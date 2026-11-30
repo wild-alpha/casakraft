@@ -149,7 +149,7 @@ const PProjects = () => {
         <div className="mt-12 flex justify-center">
           <a
             href="mailto:info@casakraftinteriors.ae"
-            className="uppercase font-semibold tracking-wide px-20 py-3.5 text-sm text-[#4eb5a9] bg-transparent transition duration-300 hover:bg-[#4eb5a9]/10 border border-transparent"
+            className="uppercase font-semibold tracking-wide px-20 py-3.5 text-sm text-[#743e38] bg-transparent transition duration-300 hover:bg-[#4eb5a9]/10 border border-transparent"
             style={{
               borderImage: "linear-gradient(to right, #caa193, #4eb5a9)",
               borderImageSlice: 1,

@@ -65,7 +65,7 @@ const TestimonialCarousel = () => {
             "{testimonials[idx].quote}"
           </p>
 
-          <div className="mt-6 text-[#4eb5a9] font-semibold text-sm md:text-base">
+          <div className="mt-6 text-[#743e38] font-semibold text-sm md:text-base">
             — {testimonials[idx].author}
           </div>
         </div>
@@ -74,7 +74,7 @@ const TestimonialCarousel = () => {
         <div className="flex items-center justify-center gap-6 mt-6">
           <button
             onClick={() => change(idx - 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ‹
           </button>
@@ -94,7 +94,7 @@ const TestimonialCarousel = () => {
 
           <button
             onClick={() => change(idx + 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ›
           </button>
@@ -248,7 +248,7 @@ const DProjects = () => {
   className="space-y-4 text-white/80 text-sm sm:text-base text-center"
 >
           <p>
-      The success of your renovation is dependent on the contractor you select. Let us show you how businesses in Dubai have trusted our company, Casa Kraft Interior Design and Renovation, for office renovation Dubai services. Our team of professionals with a wealth of experience offers excellent office renovation services Dubai services for different industries such as finance, technology, healthcare, and retail. The process will begin with your expectations, and our team of designers will come up with <b className="text-[#4eb5a9]"
+      The success of your renovation is dependent on the contractor you select. Let us show you how businesses in Dubai have trusted our company, Casa Kraft Interior Design and Renovation, for office renovation Dubai services. Our team of professionals with a wealth of experience offers excellent office renovation services Dubai services for different industries such as finance, technology, healthcare, and retail. The process will begin with your expectations, and our team of designers will come up with <b className="text-[#743e38]"
      ><a href="https://casakraftinteriors.ae/office-interior-design-dubai">bespoke office interior designs</a></b> based on your expectations. Our team ensures that your new interior design meets the functional requirements and aesthetic needs of our employees. This means that we incorporate smart solutions and technology such as advanced sound systems, AV technology, smart lighting systems, and networking technologies in the renovation process. Our team of designers focuses on creating interiors that reflect elegance and functionality of the space. We offer diligent design services and cost effective solutions for every project.
 
           </p>
@@ -320,7 +320,7 @@ const DProjects = () => {
                 key={step.id}
                 className="bg-white/5 hover:bg-white/10 transition rounded-xl p-6 border border-white/10"
               >
-                <div className="text-[#4eb5a9] font-bold text-sm mb-2">{step.id}</div>
+                <div className="text-[#743e38] font-bold text-sm mb-2">{step.id}</div>
                 <h3 className="font-conthrax text-sm md:text-base mb-3">{step.title}</h3>
                 <p className="text-xs md:text-sm text-white/80 leading-relaxed">{step.desc}</p>
               </div>
@@ -394,7 +394,7 @@ const DProjects = () => {
                 <div className="w-12 h-12 rounded-xl bg-[#4eb5a9]/20 flex items-center justify-center mb-4">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    className="w-6 h-6 text-[#4eb5a9]"
+                    className="w-6 h-6 text-[#743e38]"
                     fill="none"
                     viewBox="0 0 24 24"
                     stroke="currentColor"
@@ -490,7 +490,7 @@ const DProjects = () => {
 
 </h2>
 <p className="text-zinc-400 max-w-5xl text-center mb-10 mx-auto text-sm sm:text-base">
- An office refurbished by professionals makes an immediate positive impact on everyone, boosts employee motivation, and helps in achieving organizational success. At Casa Kraft Interior Design & Renovation, we blend creativity, expertise and project management skills to provide exceptional <b className="text-[#4eb5a9]"
+ An office refurbished by professionals makes an immediate positive impact on everyone, boosts employee motivation, and helps in achieving organizational success. At Casa Kraft Interior Design & Renovation, we blend creativity, expertise and project management skills to provide exceptional <b className="text-[#743e38]"
  ><a href="https://casakraftinteriors.ae/renovation-dubai">renovation services throughout Dubai</a></b> . Whatever you need a contemporary look for your office, luxury commercial renovations, fit-out services or a workplace redesign, we are here to help you transform your space.
 
  </p>

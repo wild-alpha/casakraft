@@ -71,7 +71,7 @@ const AboutSection = () => {
           
 
           <div className="w-full  text-center ">
-            <h2 className="text-[#4eb5a9] text-2xl  font-conthrax mb-4 leading-tight">
+            <h2 className="text-[#743e38] text-2xl  font-conthrax mb-4 leading-tight">
             PROFESSIONAL INTERIOR DESIGN SERVICES IN Dubai Marina
            </h2>
             <p className="text-justify text-white text-base sm:text font-play mb-6 leading-relaxed">
@@ -81,7 +81,7 @@ const AboutSection = () => {
               services of commercial interior design Dubai Marina, such as retail outlets, restaurants, 
               and hotels, ensure that every project is visually attractive and functional.
               <br /><br />
-               <h3 className="text-[#4eb5a9] text-md font-conthrax mb-4 leading-tight">
+               <h3 className="text-[#743e38] text-md font-conthrax mb-4 leading-tight">
                 COMPREHENSIVE SOLUTIONS FOR HOMES AND BUSINESSES
              </h3>
               For our residential clients, our apartment interior design Dubai Marina services helps in 
@@ -110,7 +110,7 @@ const AboutSection = () => {
 
         {/* Right Side - Content */}
         <div className="w-full lg:w-1/2 text-center lg:text-left">
-          <h2 className="text-[#4eb5a9] text-2xl sm:text-2xl font-conthrax mb-4 leading-tight">
+          <h2 className="text-[#743e38] text-2xl sm:text-2xl font-conthrax mb-4 leading-tight">
             Office Interior Design and Fit-Out in Dubai Marina
 
           </h2>
@@ -118,7 +118,7 @@ const AboutSection = () => {
           <p className="text-white text-sm sm:text-base font-play mb-4">
             The commercial towers in Dubai Marina have the most splendid offices, startups, and multinational companies in Dubai. Our office interior design Dubai Marina services are based on delivering spaces that are functional,motivating and matching with the standard corporate environment in Dubai.
           </p>
-         <h3 className="text-[#4eb5a9] text-md font-conthrax mb-4 leading-tight">
+         <h3 className="text-[#743e38] text-md font-conthrax mb-4 leading-tight">
                 COMPREHENSIVE SOLUTIONS FOR HOMES AND BUSINESSES
              </h3>
           <p className="text-white text-sm sm:text-base mb-4 font-play">
@@ -145,7 +145,7 @@ const AboutSection = () => {
       </div>
        {/* Services Section */}
         <div className="text-center mt-10 mb-12">
-           <h2 className="text-[#4eb5a9] text-2xl font-conthrax mb-4 leading-tight">
+           <h2 className="text-[#743e38] text-2xl font-conthrax mb-4 leading-tight">
             Our Interior Services in Dubai Marina
           </h2>
         </div>
@@ -179,11 +179,11 @@ const AboutSection = () => {
   ))}
 </div>
       <div className="text-center mt-10">
-         <h2 className="text-[#4eb5a9] text-2xl  font-conthrax mb-4 leading-tight">
+         <h2 className="text-[#743e38] text-2xl  font-conthrax mb-4 leading-tight">
             Turnkey Fit-Out and Design & Build Solutions
           </h2>
           <p className=" text-center max-w-6xl mx-auto mt-0 md:mt-4 text-[12px] sm:text-base text-white py-2 md:py-6 font-play">
-          At <b className="text-[#4eb5a9]"
+          At <b className="text-[#743e38]"
          ><a href="https://casakraftinteriors.ae/">Casa Kraft Interior design & renovation</a></b>, we offer full-service turnkey fit out Dubai Marina services for our clients who are looking for all in one experience. As a reputable design and build company Dubai, we oversee all aspects of the process, from the first consultation and design concept to the approvals from the authorities Dubai, through to completion and delivery. Our end-to-end process ensures a smooth, efficient, and high-quality experience at all times. Our clients can take advantage of our knowledge in interior design and fit out companies in Dubai.
 
             </p>
@@ -198,15 +198,15 @@ const AboutSection = () => {
 
         {/* Right Side - Content */}
         <div className="w-full lg:w-1/2 text-center lg:text-left">
-          <h2 className="text-[#4eb5a9] text-2xl sm:text-2xl font-conthrax mb-4 leading-tight">
+          <h2 className="text-[#743e38] text-2xl sm:text-2xl font-conthrax mb-4 leading-tight">
             Apartment and Luxury Interior Design in Dubai Marina
 
           </h2>
 
           <p className="text-white text-sm sm:text-base font-play mb-4">
-            Dubai Marina is known for its luxury residential properties, and our <b className="text-[#4eb5a9]"
+            Dubai Marina is known for its luxury residential properties, and our <b className="text-[#743e38]"
             ><a href="https://casakraftinteriors.ae/apartment-interior-design-dubai">apartment interior design in Dubai Marina Dubai</a></b> services are designed to provide you with luxurious, comfortable, and contemporary living spaces. We are experts in luxury interior design Dubai and provide homes that are a perfect blend of beauty and functionality</p>
-         <h3 className="text-[#4eb5a9] text-md font-conthrax mb-4 leading-tight">
+         <h3 className="text-[#743e38] text-md font-conthrax mb-4 leading-tight">
                ELEGANT RESIDENTIAL SPACES TAILORED TO YOUR LIFESTYLE
              </h3>
           <p className="text-white text-sm sm:text-base mb-4 font-play">
@@ -242,7 +242,7 @@ const AboutSection = () => {
       </div>
       
       <div className="text-center mt-10">
-         <h2 className="text-[#4eb5a9] text-2xl  font-conthrax mb-4 leading-tight">
+         <h2 className="text-[#743e38] text-2xl  font-conthrax mb-4 leading-tight">
             Why Choose Casa Kraft Interior design & renovationin Dubai Marina
 
           </h2>
@@ -270,7 +270,7 @@ const AboutSection = () => {
                       {/* Overlay */}
                       <div className="absolute inset-y-0 text-start right-0 w-1/2 md:w-1/3 bg-black/70 p-2 sm:p-10 flex flex-col justify-center">
                         
-                        <h2 className="text-lg text-[#4eb5a9] font-conthrax uppercase">
+                        <h2 className="text-lg text-[#743e38] font-conthrax uppercase">
                           START YOUR INTERIOR DESIGN PROJECT IN Dubai Marina TODAY
                         </h2>
                         <p className="text-[15px]  leading-relaxed text-gray-300 font-play overflow-hidden max-h-30 md:max-h-none transition-all duration-300 ease-in-out">
@@ -284,7 +284,7 @@ const AboutSection = () => {
                 </div>
 
                 <div className="text-center mb-0">
-         <h2 className="text-[#4eb5a9] text-2xl  font-conthrax mb-4 leading-tight">
+         <h2 className="text-[#743e38] text-2xl  font-conthrax mb-4 leading-tight">
            Commercial Interior Design in Dubai Marina
           </h2>
           <p className=" text-center max-w-6xl mx-auto mt-0 md:mt-4 text-[12px] sm:text-base text-white py-2 md:py-6 font-play">
@@ -298,7 +298,7 @@ const AboutSection = () => {
 
     {/* Section Heading */}
     <div className="text-center mb-12">
-      <h2 className="text-[#4eb5a9] text-3xl font-conthrax mb-4 leading-tight">
+      <h2 className="text-[#743e38] text-3xl font-conthrax mb-4 leading-tight">
         Our Projects in Dubai Marina
       </h2>
       <p className="text-gray-300 max-w-3xl mx-auto font-play">
@@ -351,14 +351,14 @@ const AboutSection = () => {
 {/* ================= END Dubai Marina PROJECTS SECTION ================= */}
        
          <div className="text-left mt-10 mb-0">
-         <h2 className="text-[#4eb5a9] text-2xl  font-conthrax mb-4 leading-tight">
+         <h2 className="text-[#743e38] text-2xl  font-conthrax mb-4 leading-tight">
            Interior Renovation and Upgrade Services
           </h2>
           <p className=" text-left mx-auto mt-0 md:mt-4 text-[12px] sm:text-base text-white py-2 md:py-6 font-play">
           Not only Interior Design, we also deliver our premium renovation services. Our team optimizes layouts, integrates smart systems, and upgrades finishes to provide best interior designs that enhance both aesthetics and functionality of your space. We provide full renovation services in Dubai Marina and nearby locations. Our team of experts works on layouts, smart systems, and finishes to provide high-end interior solutions that improve aesthetics and functionality.
           
          </p>
-         <h2 className="text-[#4eb5a9] text-2xl  font-conthrax mb-4 leading-tight">
+         <h2 className="text-[#743e38] text-2xl  font-conthrax mb-4 leading-tight">
            Local Expertise and Presence in Dubai
           </h2>
             <p className=" text-left mx-auto mt-0 md:mt-4 text-[12px] sm:text-base text-white py-2 md:py-6 font-play">
@@ -372,27 +372,27 @@ const AboutSection = () => {
             <h2 class="text-[#a3664eb5a952] text-2xl font-conthrax leading-tight py-5">
              Frequently asked questions (FAQs)
             </h2>
-            <h3 class="text-[#4eb5a9] text-md font-conthrax leading-tight py-5">
+            <h3 class="text-[#743e38] text-md font-conthrax leading-tight py-5">
               1-  How long does an office fit-out in Dubai Marina take?
             </h3>
             <p>
             Office fit-outs usually take six to twelve weeks, depending on the size and complexity of the project. Our team takes care of all approvals from DCD and approvals from the authority in Dubai.
             </p>
 
-            <h3 class="text-[#4eb5a9] text-md font-conthrax leading-tight py-5">
+            <h3 class="text-[#743e38] text-md font-conthrax leading-tight py-5">
              2-  Do you provide turnkey fit-out services?
             </h3>
             <p>
             Yes, our turnkey fit out services in Dubai Marina include all aspects, from design and approval to completion and delivery to our clients. </p>
 
-            <h3 class="text-[#4eb5a9] text-md font-conthrax leading-tight py-5">
+            <h3 class="text-[#743e38] text-md font-conthrax leading-tight py-5">
              3- Can you design luxury apartments in Dubai Marina?
             </h3>
             <p>
              Yes, we can. At Casa Kraft, we are experts in apartment interior design in Dubai Marina and luxury residential projects, designing homes that are both beautiful and functional.
             </p>
 
-            <h3 class="text-[#4eb5a9] text-md font-conthrax leading-tight py-5">
+            <h3 class="text-[#743e38] text-md font-conthrax leading-tight py-5">
              4- Are you among the best interior design companies in Dubai Marina?
             </h3>
             <p>

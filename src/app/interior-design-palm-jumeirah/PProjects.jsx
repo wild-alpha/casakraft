@@ -51,7 +51,7 @@ const faqs = [
   {
   question: 'Why is Casa Kraft considered the best interior design company in Palm Jumeirah?',
   answer:
-    'Casa Kraft Interior Design & Renovation brings together the best of <a href="https://casakraftinteriors.ae/interior-design-dubai" className="text-[#4eb5a9] font-semibold">interior design Dubai</a> skills, a dedicated in-house joinery factory, and over 12 years of experience in providing top-notch luxury interior design services in Palm Jumeirah. With Casa Kraft, all aspects of your project are handled from conceptualization and 3D design to fit-outs and handover giving you the very best in terms of bespoke and superior design services. It is our in house process that makes us the only choice when it comes to interior design companies in Palm Jumeirah.',
+    'Casa Kraft Interior Design & Renovation brings together the best of <a href="https://casakraftinteriors.ae/interior-design-dubai" className="text-[#743e38] font-semibold">interior design Dubai</a> skills, a dedicated in-house joinery factory, and over 12 years of experience in providing top-notch luxury interior design services in Palm Jumeirah. With Casa Kraft, all aspects of your project are handled from conceptualization and 3D design to fit-outs and handover giving you the very best in terms of bespoke and superior design services. It is our in house process that makes us the only choice when it comes to interior design companies in Palm Jumeirah.',
 },
   {
     question: 'Does Casa Kraft do sustainable interior design in Palm Jumeirah?',
@@ -135,7 +135,7 @@ const TestimonialCarousel = () => {
             “{testimonials[idx].quote}”
           </p>
 
-          <div className="mt-6 text-[#4eb5a9] font-semibold text-sm md:text-base">
+          <div className="mt-6 text-[#743e38] font-semibold text-sm md:text-base">
             — {testimonials[idx].author}
           </div>
         </div>
@@ -143,7 +143,7 @@ const TestimonialCarousel = () => {
         <div className="flex items-center justify-center gap-6 mt-6">
           <button
             onClick={() => change(idx - 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ‹
           </button>
@@ -162,7 +162,7 @@ const TestimonialCarousel = () => {
 
           <button
             onClick={() => change(idx + 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ›
           </button>
@@ -243,23 +243,23 @@ const AboutSection = () => {
                 <h2 className="text-3xl md:text-4xl font-semibold text-white  mb-5">
            Our Interior Design Process in Dubai
           </h2>
-         <h3 className="text-[#4eb5a9] text-md font-conthrax mb-4 leading-tight"> Consultation & Discovery
+         <h3 className="text-[#743e38] text-md font-conthrax mb-4 leading-tight"> Consultation & Discovery
          </h3>
           <p className="text-white text-sm sm:text-base  mb-4">
             We start by having an extensive consultation that will help us understand your way of living, tastes and the type of interior design that you have for your Palm Jumeirah property. No good project ever starts without listening to our clients.</p>
-        <h3 className="text-[#4eb5a9] text-md font-conthrax mb-4 leading-tight">
+        <h3 className="text-[#743e38] text-md font-conthrax mb-4 leading-tight">
                Concept & 3D Design
              </h3>
           <p className="text-white text-sm sm:text-base mb-4 ">
            Our team of designers will create mood boards, spatial plans and photorealistic 3D renderings to ensure that you are satisfied with the design concept before anything is even done.</p>
 
-          <h3 className="text-[#4eb5a9] text-md font-conthrax mb-4 leading-tight"> Material and Finishes</h3>
+          <h3 className="text-[#743e38] text-md font-conthrax mb-4 leading-tight"> Material and Finishes</h3>
           <p className="text-white text-sm sm:text-base mb-4 ">The selection of materials and finishes is done after consultation to ensure all your ideas are covered. You get a carefully selected collection of finishes, fabrics, lighting and furnishings which suit both the design idea and the benchmark expected in luxurious interiors in Palm Jumeirah.</p>
           
-          <h3 className="text-[#4eb5a9] text-md font-conthrax mb-4 leading-tight">Installation and Execution</h3>
+          <h3 className="text-[#743e38] text-md font-conthrax mb-4 leading-tight">Installation and Execution</h3>
            <p className="text-white text-sm sm:text-base mb-4 ">With our team of craftsmen and specialists, we execute the design with unrivalled accuracy. From civil work to joinery and installation, it will all be done to an extremely high standard  bespoke fitout with high quality finishes and installation.</p>
 
-           <h3 className="text-[#4eb5a9] text-md font-conthrax mb-4 leading-tight"> Handover</h3>
+           <h3 className="text-[#743e38] text-md font-conthrax mb-4 leading-tight"> Handover</h3>
            <p className="text-white text-sm sm:text-base mb-4 ">Quality control guarantees you that every little detail conforms to the high standards of Casa Kraft before it gets into your hands.</p>
 
 
@@ -275,7 +275,7 @@ const AboutSection = () => {
 
                 <a
                   href="/contact-us"
-                  className="text-white px-7 py-3 text-sm bg-[#1f4a45] hover:bg-[#275f58] transition text-center"
+                  className="text-white px-7 py-3 text-sm bg-[#743e38] hover:bg-[#4e2825] transition text-center"
                 >
                   Free Consultation
                 </a>
@@ -376,7 +376,7 @@ const AboutSection = () => {
     {/* ================= LEFT SIDE (TEXT CONTENT) ================= */}
    
 <div className="space-y-6">
-        <h3 className="text-[#4eb5a9] text-2xl font-conthrax mb-2 leading-tight">
+        <h3 className="text-[#743e38] text-2xl font-conthrax mb-2 leading-tight">
        Penthouse Interior Design
       </h3>
 
@@ -384,39 +384,39 @@ const AboutSection = () => {
         The penthouse on Palm Jumeirah is considered the ultimate manifestation of luxury living and our designers ensure that these interiors meet the expectations of such an esteemed property by designing interiors. Featuring high ceilings, stunning views and bespoke interiors, our designs embody elegance and functionality in equal measure.
       </p>
 
-      <h3 className="text-[#4eb5a9] text-2xl font-conthrax mb-2 leading-tight">
+      <h3 className="text-[#743e38] text-2xl font-conthrax mb-2 leading-tight">
       Townhouse Interior Design
       </h3>
  <p className="text-sm text-white/70">
         Our design team brings the same level of refinement and sophistication to the process of designing interiors for townhouses in Palm Jumeirah. Our services include crafting personalized interiors that combine sophisticated elements with a contemporary design approach utilizing every aspect of your townhouse through innovative design and high quality materials.
       </p>
 
- <h3 className="text-[#4eb5a9] text-2xl font-conthrax mb-2 leading-tight">Apartment Interior Design</h3>
-  <p className="text-sm text-white/70">Whether you are looking for studio apartments or luxurious waterfront properties, we offer <b className="text-[#4eb5a9]"
+ <h3 className="text-[#743e38] text-2xl font-conthrax mb-2 leading-tight">Apartment Interior Design</h3>
+  <p className="text-sm text-white/70">Whether you are looking for studio apartments or luxurious waterfront properties, we offer <b className="text-[#743e38]"
 ><a href="https://casakraftinteriors.ae/apartment-interior-design-dubai">apartment interior design services</a></b> for all sizes and styles of apartments in Palm Jumeirah. At Casa Kraft Interior Design & Renovation, our emphasis is on creating spacious, sophisticated and totally modern interior spaces in Palm Jumeirah.</p>
     </div>
 
     {/* ================= RIGHT SIDE (SERVICES LIST) ================= */}
     <div className="space-y-6">
 
-    <h3 className="text-[#4eb5a9] text-2xl font-conthrax mb-2 leading-tight">
+    <h3 className="text-[#743e38] text-2xl font-conthrax mb-2 leading-tight">
        Home Interior Design
       </h3>
        <p className="text-sm text-white/70">Your house is your haven and this is how we treat each home interior design project in Palm Jumeirah. We spend time understanding who you are and what you want from us before creating a unique design for your house interior. Casa kraft interior design ensures that our interior and architectural designs in Palm Jumeirah give you an experience that feels just like a dream home.</p>
       <div className="space-y-4 text-white ">
 
         <div>
-          <h3 className="text-[#4eb5a9] text-2xl font-conthrax mb-2 leading-tight">Office Interior Design</h3>
+          <h3 className="text-[#743e38] text-2xl font-conthrax mb-2 leading-tight">Office Interior Design</h3>
           <p className="text-sm text-white/70">
-          A perfect workplace creates motivation, creativity and inspiration. We at Casa Kraft Interior Design & Renovation provide <b className="text-[#4eb5a9]"
+          A perfect workplace creates motivation, creativity and inspiration. We at Casa Kraft Interior Design & Renovation provide <b className="text-[#743e38]"
           ><a href="https://casakraftinteriors.ae/office-interior-design-dubai">Office interior design solutions in Palm Jumeirah</a></b> for both office spaces and commercial buildings ensuring that our designs not only look modern but are also sophisticated and embody your brand. For boutique offices to corporate offices, we will make sure that our interior design reflects your brand.
           </p>
         </div>
 
         <div>
-        <h3 className="text-[#4eb5a9] text-2xl font-conthrax mb-4 leading-tight">Restaurant Interior Design</h3>
+        <h3 className="text-[#743e38] text-2xl font-conthrax mb-4 leading-tight">Restaurant Interior Design</h3>
           <p className="text-sm text-white/70">
-           <b className="text-[#4eb5a9]"
+           <b className="text-[#743e38]"
 ><a href="https://casakraftinteriors.ae/restaurant-interior-design-dubai">Restaurant interiors</a></b>  have to be given as much importance as the dishes they serve. At Casa Kraft, we specialize in creating restaurant interiors at Palm Jumeirah that will help in creating an atmosphere, telling a story and leaving an indelible impression on every guest who steps into our designed restaurants. 
 
           </p>

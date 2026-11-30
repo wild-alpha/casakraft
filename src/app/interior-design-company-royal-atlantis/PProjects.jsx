@@ -129,7 +129,7 @@ const TestimonialCarousel = () => {
             “{testimonials[idx].quote}”
           </p>
 
-          <div className="mt-6 text-[#4eb5a9] font-semibold text-sm md:text-base">
+          <div className="mt-6 text-[#743e38] font-semibold text-sm md:text-base">
             — {testimonials[idx].author}
           </div>
         </div>
@@ -137,7 +137,7 @@ const TestimonialCarousel = () => {
         <div className="flex items-center justify-center gap-6 mt-6">
           <button
             onClick={() => change(idx - 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ‹
           </button>
@@ -156,7 +156,7 @@ const TestimonialCarousel = () => {
 
           <button
             onClick={() => change(idx + 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ›
           </button>
@@ -180,7 +180,7 @@ const AboutSection = () => {
               <h2 className="text-3xl md:text-4xl font-semibold text-white  mb-10">
            Transform Your Atlantis The Royal Residence With Casa Kraft</h2>
             <p className="text-justify text-white text-base sm:text  mb-6 leading-relaxed">
-             Living in Atlantis The Royal calls for interiors befitting both the status of the building and the sophistication of the occupant. At Casa Kraft Interior Design & Renovation, we pride ourselves on offering ultra-luxury interior designs, premium renovations and high end fit-outs to discerning clients in search of exclusivity and elegance. As one of the <b className="text-[#4eb5a9]"><a href="https://casakraftinteriors.ae/">best interior design firms at Atlantis The Royal Dubai</a></b>, we ensure the creation of interiors which blend architecture, aesthetics and practicality. Our expertise in the field has helped us position ourselves among the Top luxury interior design companies in Dubai by creating customized interiors based on individual demands.
+             Living in Atlantis The Royal calls for interiors befitting both the status of the building and the sophistication of the occupant. At Casa Kraft Interior Design & Renovation, we pride ourselves on offering ultra-luxury interior designs, premium renovations and high end fit-outs to discerning clients in search of exclusivity and elegance. As one of the <b className="text-[#743e38]"><a href="https://casakraftinteriors.ae/">best interior design firms at Atlantis The Royal Dubai</a></b>, we ensure the creation of interiors which blend architecture, aesthetics and practicality. Our expertise in the field has helped us position ourselves among the Top luxury interior design companies in Dubai by creating customized interiors based on individual demands.
 
             </p>
                <h3 className="text-3xl md:text-2xl font-semibold text-white  mb-5">What Is Luxury Interior Design in Atlantis The Royal Dubai?</h3>
@@ -241,27 +241,27 @@ const AboutSection = () => {
                 <h2 className="text-3xl md:text-4xl font-semibold text-white  mb-5">
            Our Interior Design Process in ATR, Dubai
           </h2>
-         <h3 className="text-[#4eb5a9] text-md font-conthrax mb-4 leading-tight">  Inquiry & Understanding
+         <h3 className="text-[#743e38] text-md font-conthrax mb-4 leading-tight">  Inquiry & Understanding
          </h3>
           <p className="text-white text-sm sm:text-base  mb-4">
              We receive your query through phone calls, WhatsApp or even the contact form on our website. You tell us your needs, vision and timelines.</p>
-        <h3 className="text-[#4eb5a9] text-md font-conthrax mb-4 leading-tight">
+        <h3 className="text-[#743e38] text-md font-conthrax mb-4 leading-tight">
                Site Visit
              </h3>
           <p className="text-white text-sm sm:text-base mb-4 ">
           The design team visits your property to analyze your interiors in detail, take accurate measurements and identify any architectural features that will affect the design.
            </p>
 
-          <h3 className="text-[#4eb5a9] text-md font-conthrax mb-4 leading-tight"> Design Development & Visualization</h3>
+          <h3 className="text-[#743e38] text-md font-conthrax mb-4 leading-tight"> Design Development & Visualization</h3>
           <p className="text-white text-sm sm:text-base mb-4 ">The creation of custom interior designs and visualization is done at this stage to help you visualize how your interiors will look before construction starts.</p>
           
-          <h3 className="text-[#4eb5a9] text-md font-conthrax mb-4 leading-tight">Proposal and Quote</h3>
+          <h3 className="text-[#743e38] text-md font-conthrax mb-4 leading-tight">Proposal and Quote</h3>
            <p className="text-white text-sm sm:text-base mb-4 ">You are presented with a transparent proposal that outlines the cost and other aspects of executing your design.</p>
 
-           <h3 className="text-[#4eb5a9] text-md font-conthrax mb-4 leading-tight"> Finalization of Materials and Design Details</h3>
+           <h3 className="text-[#743e38] text-md font-conthrax mb-4 leading-tight"> Finalization of Materials and Design Details</h3>
            <p className="text-white text-sm sm:text-base mb-4 ">This involves selecting the finishing materials, furnishing your space, lighting fixtures, and all necessary planning to prepare for execution.</p>
           
-           <h3 className="text-[#4eb5a9] text-md font-conthrax mb-4 leading-tight">Execution & Handover</h3>
+           <h3 className="text-[#743e38] text-md font-conthrax mb-4 leading-tight">Execution & Handover</h3>
            <p className="text-white text-sm sm:text-base mb-4 ">Our project management team oversees every aspect of construction, fit-out, installation, and final styling to ensure flawless delivery and a seamless handover.</p>
 
           {/* BUTTONS */}
@@ -276,7 +276,7 @@ const AboutSection = () => {
 
                 <a
                   href="/contact-us"
-                  className="text-white px-7 py-3 text-sm bg-[#1f4a45] hover:bg-[#275f58] transition text-center"
+                  className="text-white px-7 py-3 text-sm bg-[#743e38] hover:bg-[#4e2825] transition text-center"
                 >
                   Free Consultation
                 </a>
@@ -378,15 +378,15 @@ const AboutSection = () => {
     {/* ================= LEFT SIDE (TEXT CONTENT) ================= */}
    
 <div className="space-y-6">
-        <h3 className="text-[#4eb5a9] text-2xl font-conthrax mb-2 leading-tight">
+        <h3 className="text-[#743e38] text-2xl font-conthrax mb-2 leading-tight">
        Full Interior Design & Luxury Fit-Out
       </h3>
 
      <p className="text-sm text-white/70">
-       Our <b className="text-[#4eb5a9]"><a href="https://casakraftinteriors.ae/interior-design-dubai">complete interior design and fit out services </a></b>will help you enhance every area of your home. We design for the living room, dining, bedroom, kitchen, bathroom, walk in wardrobe and entertainment zones using the same design theme. Our turnkey solution guarantees that you will be working with just one firm all through the process.
+       Our <b className="text-[#743e38]"><a href="https://casakraftinteriors.ae/interior-design-dubai">complete interior design and fit out services </a></b>will help you enhance every area of your home. We design for the living room, dining, bedroom, kitchen, bathroom, walk in wardrobe and entertainment zones using the same design theme. Our turnkey solution guarantees that you will be working with just one firm all through the process.
       </p>
 
-      <h3 className="text-[#4eb5a9] text-2xl font-conthrax mb-2 leading-tight">
+      <h3 className="text-[#743e38] text-2xl font-conthrax mb-2 leading-tight">
       Bespoke Joinery and Custom Furniture
 
       </h3>
@@ -394,30 +394,30 @@ const AboutSection = () => {
        Being professionals in bespoke interior design and fit out services, we provide unique furniture items that suit your house. These range from luxurious wardrobes, TV cabinets to unique dining tables and feature walls among others.
       </p>
 
- <h3 className="text-[#4eb5a9] text-2xl font-conthrax mb-2 leading-tight"> Luxury Living Room Interior Design</h3>
+ <h3 className="text-[#743e38] text-2xl font-conthrax mb-2 leading-tight"> Luxury Living Room Interior Design</h3>
   <p className="text-sm text-white/70">The living room is usually the center of luxury homes. We design luxury living areas with beautiful décor, designer lighting, custom finishes on the walls and ceilings, and a layout of luxury furniture. No matter whether you opt for the contemporary look of luxury or classical elegance, casa kraft helps you to achieve it.</p>
     </div>
 
     {/* ================= RIGHT SIDE (SERVICES LIST) ================= */}
     <div className="space-y-6">
 
-    <h3 className="text-[#4eb5a9] text-2xl font-conthrax mb-2 leading-tight">
+    <h3 className="text-[#743e38] text-2xl font-conthrax mb-2 leading-tight">
       Master Bedroom & Private Suite Design
       </h3>
        <p className="text-sm text-white/70">We provide <b><a href="/bedroom-interior-design-trends">luxury bedroom designs</a></b> , drawing inspiration from top-notch hospitality experiences around the globe. From custom bedheads and walk in closets to custom lighting and furniture, each design offers maximum luxury with consistency in its design elements.</p>
       <div className="space-y-4 text-white ">
 
         <div>
-          <h3 className="text-[#4eb5a9] text-2xl font-conthrax mb-2 leading-tight">Luxury Kitchens & Bathrooms</h3>
+          <h3 className="text-[#743e38] text-2xl font-conthrax mb-2 leading-tight">Luxury Kitchens & Bathrooms</h3>
           <p className="text-sm text-white/70">
-        We offer <b className="text-[#4eb5a9]"
+        We offer <b className="text-[#743e38]"
 ><a href="https://casakraftinteriors.ae/kitchen-interior-design-in-dubai">kitchens interior designs in Atlantis The Royal</a></b> which include quality cabinetry, stone countertops, ample storage, and luxurious finishing. As far as bathrooms are concerned, our luxury bathrooms will take you to the level of a spa where you can enjoy quality designer vanity, freestanding bathtub, lighting fixtures, and quality materials.
 
           </p>
         </div>
 
         <div>
-        <h3 className="text-[#4eb5a9] text-2xl font-conthrax mb-4 leading-tight">Outdoor Entertainment Areas </h3>
+        <h3 className="text-[#743e38] text-2xl font-conthrax mb-4 leading-tight">Outdoor Entertainment Areas </h3>
           <p className="text-sm text-white/70">
     In addition to luxurious interiors, Atlantis The Royal has magnificent outdoor areas. Therefore, we provide luxury terraces, lounge areas, outdoor dining areas, entertainment areas, and relaxation areas.
 
@@ -462,7 +462,7 @@ const AboutSection = () => {
         </div>
 
         <div className="p-7">
-          <h3 className="text-2xl text-[#4eb5a9] font-semibold mb-4">
+          <h3 className="text-2xl text-[#743e38] font-semibold mb-4">
           Modern Luxury Interiors
           </h3>
 
@@ -485,7 +485,7 @@ const AboutSection = () => {
         </div>
 
         <div className="p-7">
-          <h3 className="text-2xl text-[#4eb5a9] font-semibold mb-4">
+          <h3 className="text-2xl text-[#743e38] font-semibold mb-4">
           Contemporary Sophisticated Interiors
            </h3>
 
@@ -508,7 +508,7 @@ const AboutSection = () => {
         </div>
 
         <div className="p-7">
-          <h3 className="text-2xl text-[#4eb5a9] font-semibold mb-4">
+          <h3 className="text-2xl text-[#743e38] font-semibold mb-4">
           Timeless Classic Luxury Interiors
           </h3>
 

@@ -160,7 +160,7 @@ export default function AboutUsPage() {
 
           <div className="max-w-xl ml-[8%] lg:ml-[10%] px-6">
 
-            <span className="mt-10 uppercase tracking-[5px] text-xs text-[#4eb5a9]">
+            <span className="mt-10 uppercase tracking-[5px] text-xs text-[#743e38]">
               Casa Kraft Interiors
             </span>
 
@@ -177,7 +177,7 @@ export default function AboutUsPage() {
 
               <a
                 href="/gallery"
-                className="bg-[#1f4a45] hover:bg-[#275f58] transition-all duration-300 px-6 py-3 text-sm text-white"
+                className="bg-[#743e38] hover:bg-[#4e2825] transition-all duration-300 px-6 py-3 text-sm text-white"
               >
                 Explore Projects
               </a>
@@ -220,7 +220,7 @@ export default function AboutUsPage() {
 
           <div className="fade-right">
 
-            <span className="uppercase tracking-[5px] text-xs text-[#4eb5a9]">
+            <span className="uppercase tracking-[5px] text-xs text-[#743e38]">
               Our Story
             </span>
 
@@ -243,7 +243,7 @@ export default function AboutUsPage() {
 
             <a
               href="/contact-us"
-              className="inline-flex items-center gap-2 mt-6 text-white px-6 py-3 text-sm bg-[#1f4a45] hover:bg-[#275f58] transition-all duration-300"
+              className="inline-flex items-center gap-2 mt-6 text-white px-6 py-3 text-sm bg-[#743e38] hover:bg-[#4e2825] transition-all duration-300"
             >
               Contact Us <ArrowRight size={16} />
             </a>
@@ -388,7 +388,7 @@ export default function AboutUsPage() {
 
         <div className="max-w-6xl mx-auto px-6 text-center">
 
-          <span className="uppercase tracking-[5px] text-xs text-[#4eb5a9]">
+          <span className="uppercase tracking-[5px] text-xs text-[#743e38]">
             Our Services
           </span>
 
@@ -458,7 +458,7 @@ export default function AboutUsPage() {
             {/* CONTENT */}
             <div className="max-w-xl order-2 lg:order-1 fade-left">
 
-              <p className="uppercase tracking-[4px] text-xs text-[#4eb5a9] mb-4">
+              <p className="uppercase tracking-[4px] text-xs text-[#743e38] mb-4">
                 WHY CHOOSE US
               </p>
 
@@ -494,7 +494,7 @@ export default function AboutUsPage() {
 
                 <a
                   href="/contact-us"
-                  className="text-white px-7 py-3 text-sm bg-[#1f4a45] hover:bg-[#275f58] transition text-center"
+                  className="text-white px-7 py-3 text-sm bg-[#743e38] hover:bg-[#4e2825] transition text-center"
                 >
                   Free Consultation
                 </a>
@@ -545,7 +545,7 @@ export default function AboutUsPage() {
 
           <a
             href="/contact-us"
-            className="text-white px-7 py-3 text-sm bg-[#1f4a45] hover:bg-[#275f58] transition text-center inline-block mt-8"
+            className="text-white px-7 py-3 text-sm bg-[#743e38] hover:bg-[#4e2825] transition text-center inline-block mt-8"
           >
             Schedule Consultation
           </a>

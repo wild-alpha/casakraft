@@ -79,7 +79,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="text-center border border-white/10 bg-[#111] py-4 px-3 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <p className="text-2xl sm:text-3xl font-semibold text-[#4eb5a9]">
+              <p className="text-2xl sm:text-3xl font-semibold text-[#743e38]">
                 {item.value}
               </p>
               <p className="text-xs text-white/60 mt-1 uppercase tracking-wide">
@@ -96,7 +96,7 @@ const ApId = () => {
 
         {/* INTRO */}
         <p className="space-y-4 text-white/80 text-sm sm:text-base text-center">
-       Finding a <b className="text-[#4eb5a9]"
+       Finding a <b className="text-[#743e38]"
  ><a href="https://casakraftinteriors.ae/">window and door company in Dubai</a></b> has become easier than ever. Casa Kraft Interior Design & Renovation is Dubai’s leading window and door company, offering the best windows and doors in Dubai for villas, apartments, commercial offices, retail spaces, and hospitality projects in the United Arab Emirates. Whether you are looking for aluminum doors and windows or high-end glass doors and windows, our skilled team from Casa Kraft can help you with any project.        </p>
       
         {/* HEADING */}
@@ -118,7 +118,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="bg-[#111] border border-white/10 p-5 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <h3 className="text-[#4eb5a9] font-semibold mb-2 text-sm sm:text-base">
+              <h3 className="text-[#743e38] font-semibold mb-2 text-sm sm:text-base">
                 {item.title}
               </h3>
               <p className="text-white/70 text-sm leading-relaxed">

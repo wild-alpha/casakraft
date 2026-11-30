@@ -87,7 +87,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="text-center border border-white/10 bg-[#111] py-4 px-3 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <p className="text-2xl sm:text-3xl font-semibold text-[#4eb5a9]">
+              <p className="text-2xl sm:text-3xl font-semibold text-[#743e38]">
                 {item.value}
               </p>
               <p className="text-xs text-white/60 mt-1 uppercase tracking-wide">
@@ -104,7 +104,7 @@ const ApId = () => {
 
         {/* INTRO */}
         <p className="space-y-4 text-white/80 text-sm sm:text-base text-center">
-       Windows are one of the most essential components of an interior design, and with the right window treatments, you can create an entirely new look and feeling for your home. At <b className="text-[#4eb5a9]"
+       Windows are one of the most essential components of an interior design, and with the right window treatments, you can create an entirely new look and feeling for your home. At <b className="text-[#743e38]"
  ><a href="https://casakraftinteriors.ae/renovation-dubai">Casa Kraft Interior Design & Renovation</a></b>, we provide high quality custom made curtains & blind installation services that will help you enhance the interior in accordance with your way of life, the theme of the interior design, and requirements of functionality. Whether you want to design luxurious villa interiors, interior design of modern apartments, office interiors, or commercial interiors, our experienced trainer will provide you with bespoke window treatments that will not only be elegant and comfortable but also functional. Every item from our range of curtains and blinds is manufactured from high-quality materials and installed professionally to give you an everlasting product with excellent performance.       </p>
       
         {/* HEADING */}
@@ -113,7 +113,7 @@ const ApId = () => {
 
         </h2>
 <p className="space-y-4 text-white/80 text-sm sm:text-base text-center">
-       <b className="text-[#4eb5a9]"
+       <b className="text-[#743e38]"
  ><a href="https://casakraftinteriors.ae/">Casa Kraft</a></b> provides full spectrum window treatment services that are specifically customized to meet the needs of your property. Here's a brief summary of our services for the properties in Dubai.
        </p>
 
@@ -130,7 +130,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="bg-[#111] border border-white/10 p-5 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <h3 className="text-[#4eb5a9] font-semibold mb-2 text-sm sm:text-base">
+              <h3 className="text-[#743e38] font-semibold mb-2 text-sm sm:text-base">
                 {item.title}
               </h3>
               <p className="text-white/70 text-sm leading-relaxed">

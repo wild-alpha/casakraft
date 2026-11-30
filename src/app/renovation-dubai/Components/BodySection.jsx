@@ -276,7 +276,7 @@ const projects = useMemo(() => [
          
           {/* BUTTON */}
           <Link href="/contact-us">
-            <button className="group bg-[#1f4a45] hover:bg-[#275f58] text-white px-6 py-3 uppercase tracking-widest text-xs flex items-center gap-2 transition">
+            <button className="group bg-[#743e38] hover:bg-[#4e2825] text-white px-6 py-3 uppercase tracking-widest text-xs flex items-center gap-2 transition">
               Free Consultation
               <FiArrowRight className="group-hover:translate-x-1 transition" />
             </button>
@@ -378,7 +378,7 @@ const projects = useMemo(() => [
 
         <Link
           href="/gallery"
-          className="flex items-center gap-2 text-white hover:text-[#4eb5a9] transition text-sm"
+          className="flex items-center gap-2 text-white hover:text-[#743e38] transition text-sm"
         >
           More <ArrowRight size={18} />
         </Link>
@@ -485,7 +485,7 @@ const projects = useMemo(() => [
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {stats.map((s, i) => (
               <div key={i} className="text-center">
-                <p className="text-3xl font-semibold text-[#4eb5a9]">{s.value}</p>
+                <p className="text-3xl font-semibold text-[#743e38]">{s.value}</p>
                 <p className="mt-1 text-sm text-white/60">{s.label}</p>
                 <div className="mx-auto mt-4 h-[2px] w-16 bg-white/10" />
               </div>
@@ -581,7 +581,7 @@ const projects = useMemo(() => [
       viewport={{ once: true }}
       className="text-center mb-12"
     >
-      <p className="text-[#4eb5a9] uppercase tracking-[4px] text-sm mb-3">
+      <p className="text-[#743e38] uppercase tracking-[4px] text-sm mb-3">
         How We Work
       </p>
 
@@ -666,7 +666,7 @@ const projects = useMemo(() => [
 
             {/* STEP NUMBER */}
             <div className="min-w-[60px] text-center">
-              <h3 className="text-2xl font-bold text-[#4eb5a9]">
+              <h3 className="text-2xl font-bold text-[#743e38]">
                 {item.year}
               </h3>
 
@@ -731,7 +731,7 @@ const projects = useMemo(() => [
         >
           <summary className="cursor-pointer text-white font-medium flex justify-between items-center">
             {item.q}
-            <span className="text-[#4eb5a9] group-open:rotate-45 transition text-xl">+</span>
+            <span className="text-[#743e38] group-open:rotate-45 transition text-xl">+</span>
           </summary>
 
           <p className="mt-3 text-sm text-white/70 leading-relaxed">

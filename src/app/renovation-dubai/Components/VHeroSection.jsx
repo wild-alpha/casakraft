@@ -53,7 +53,7 @@ const CheroSection = () => {
             {/* LABEL */}
             <motion.span
               variants={item}
-              className="uppercase tracking-[5px] text-xs text-[#4eb5a9] inline-block"
+              className="uppercase tracking-[5px] text-xs text-[#743e38] inline-block"
             >
               Renovation Dubai
             </motion.span>

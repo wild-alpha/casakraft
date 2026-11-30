@@ -72,7 +72,7 @@ author: "Omar Hassan, Emirates Hills",
             “{testimonials[idx].quote}”
           </p>
 
-          <div className="mt-6 text-[#4eb5a9] font-semibold text-sm md:text-base">
+          <div className="mt-6 text-[#743e38] font-semibold text-sm md:text-base">
             — {testimonials[idx].author}
           </div>
         </div>
@@ -82,7 +82,7 @@ author: "Omar Hassan, Emirates Hills",
           
           <button
             onClick={() => change(idx - 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ‹
           </button>
@@ -104,7 +104,7 @@ author: "Omar Hassan, Emirates Hills",
 
           <button
             onClick={() => change(idx + 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ›
           </button>
@@ -244,7 +244,7 @@ const DProjects = () => {
         </h2>
         <div className="space-y-4 text-white/80 text-sm sm:text-base font-play text-left">
         <p>
-       <b className="text-[#4eb5a9]"><a href="https://casakraftinteriors.ae/"> Casa Kraft Interiors</a></b>  is your reliable kitchen renovation services provider, offering the expert kitchen renovation in Dubai, whether in small kitchens, luxurious kitchens, or any type of kitchen in between. We also pride ourselves in providing customized kitchen renovation services to suit every family, making sure our designs are functional, fashionable, and in-tune with every family's ideas.
+       <b className="text-[#743e38]"><a href="https://casakraftinteriors.ae/"> Casa Kraft Interiors</a></b>  is your reliable kitchen renovation services provider, offering the expert kitchen renovation in Dubai, whether in small kitchens, luxurious kitchens, or any type of kitchen in between. We also pride ourselves in providing customized kitchen renovation services to suit every family, making sure our designs are functional, fashionable, and in-tune with every family's ideas.
 
         </p>
         <p>We also serve all the key areas in Dubai, such as Business Bay, Downtown Dubai, Jumeirah, Palm Jumeirah, Emirates Hills, and Dubai Marina, making Casa Kraft Dubai kitchen renovations & remodels one of the best choices to cater to the Dubai kitchen renovation needs of everyone. At Casa Kraft Interiors, we integrate modern means in kitchen renovation, combine this with our excellent craftsmanship, quality, and price, and guarantee on time delivery, making us the best kitchen renovation in Dubai.
@@ -323,7 +323,7 @@ const DProjects = () => {
         >
 
           {/* Step number */}
-          <div className="text-[#4eb5a9] font-bold text-sm mb-2">
+          <div className="text-[#743e38] font-bold text-sm mb-2">
             {step.id}
           </div>
 
@@ -346,7 +346,7 @@ const DProjects = () => {
     <div className="flex justify-center mt-8">
       <div className="bg-white/5 hover:bg-white/10 transition rounded-xl p-6 border border-white/10 w-full max-w-md text-center">
 
-        <div className="text-[#4eb5a9] font-bold text-sm mb-2">
+        <div className="text-[#743e38] font-bold text-sm mb-2">
           {krSteps[6].id}
         </div>
 
@@ -418,7 +418,7 @@ const DProjects = () => {
       </h2>
 
       <p className="text-zinc-400 max-w-2xl mx-auto">
-        Delivering <b className="text-[#4eb5a9]"><a href="https://casakraftinteriors.ae/kitchen-interior-design-in-dubai">luxury Kitchen interior design and renovation</a></b> projects
+        Delivering <b className="text-[#743e38]"><a href="https://casakraftinteriors.ae/kitchen-interior-design-in-dubai">luxury Kitchen interior design and renovation</a></b> projects
         across Dubai's most prestigious communities.
       </p>
     </div>
@@ -432,7 +432,7 @@ const DProjects = () => {
           <div className="w-12 h-12 rounded-xl bg-[#4eb5a9]/20 flex items-center justify-center mb-5">
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              className="w-6 h-6 text-[#4eb5a9]"
+              className="w-6 h-6 text-[#743e38]"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"

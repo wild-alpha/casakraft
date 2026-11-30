@@ -56,7 +56,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="text-center border border-white/10 bg-[#111] py-4 px-3 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <p className="text-2xl sm:text-3xl font-semibold text-[#4eb5a9]">
+              <p className="text-2xl sm:text-3xl font-semibold text-[#743e38]">
                 {item.value}
               </p>
               <p className="text-xs text-white/60 mt-1 uppercase tracking-wide">
@@ -75,7 +75,7 @@ const ApId = () => {
         <p className="text-sm sm:text-base leading-7 text-white/80">
           Your villa should match your lifestyle, preferences and future ambitions. At Casa Kraft
           Interior Design & Renovation, our focus lies in providing the{' '}
-          <b className="text-[#4eb5a9]">
+          <b className="text-[#743e38]">
             <a href="https://casakraftinteriors.ae/villa-renovation">
               best villa renovation services in Dubai
             </a>
@@ -117,7 +117,7 @@ const ApId = () => {
               viewport={{ once: true }}
               className="bg-[#111] border border-white/10 p-5 rounded-md hover:border-[#4eb5a9]/40 transition"
             >
-              <h3 className="text-[#4eb5a9] font-semibold mb-2 text-sm sm:text-base">
+              <h3 className="text-[#743e38] font-semibold mb-2 text-sm sm:text-base">
                 {item.title}
               </h3>
               <p className="text-white/70 text-sm leading-relaxed">

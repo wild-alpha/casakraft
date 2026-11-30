@@ -73,7 +73,7 @@ const testimonials = [
             “{testimonials[idx].quote}”
           </p>
 
-          <div className="mt-6 text-[#4eb5a9] font-semibold text-sm md:text-base">
+          <div className="mt-6 text-[#743e38] font-semibold text-sm md:text-base">
             — {testimonials[idx].author}
           </div>
         </div>
@@ -99,7 +99,7 @@ const testimonials = [
 
           <button
             onClick={() => change(idx + 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ›
           </button>
@@ -261,7 +261,7 @@ const DProjects = () => {
 
      <p className="text-white/80 text-sm md:text-base font-play leading-relaxed">
   Dubai is a city where design excellence and luxury craftsmanship set global benchmarks, and your interiors deserve nothing less. As one of the 
-  <b className="text-[#4eb5a9]">
+  <b className="text-[#743e38]">
     <a href="https://casakraftinteriors.ae/">best interior designers in Dubai</a>
   </b>, Casa Kraft specializes in delivering bespoke custom furniture and premium joinery solutions that elevate every space. 
 
@@ -356,7 +356,7 @@ const DProjects = () => {
         >
 
           {/* Step number */}
-          <div className="text-[#4eb5a9] font-bold text-sm mb-2">
+          <div className="text-[#743e38] font-bold text-sm mb-2">
             {step.id}
           </div>
 
@@ -445,31 +445,31 @@ We proudly serve clients across Business Bay, DIFC, Downtown Dubai, Dubai Marina
 
 <ul className="list-disc text-white/80 text-sm md:text-base font-play leading-relaxed space-y-3">
   <li>
-    <b className="text-[#4eb5a9]">Furniture size -</b> Larger bespoke furniture pieces and full joinery installations require more materials, craftsmanship, and production time, which directly impacts the overall cost.
+    <b className="text-[#743e38]">Furniture size -</b> Larger bespoke furniture pieces and full joinery installations require more materials, craftsmanship, and production time, which directly impacts the overall cost.
   </li>
 
   <li>
-    <b className="text-[#4eb5a9]">Design complexity -</b> Intricate detailing such as curved forms, hidden storage, CNC detailing, premium finishes, and custom-built features increase fabrication time and cost.
+    <b className="text-[#743e38]">Design complexity -</b> Intricate detailing such as curved forms, hidden storage, CNC detailing, premium finishes, and custom-built features increase fabrication time and cost.
   </li>
 
   <li>
-    <b className="text-[#4eb5a9]">Material selection -</b> Costs vary depending on whether you choose engineered wood, solid timber, natural veneer, marble accents, or imported premium materials.
+    <b className="text-[#743e38]">Material selection -</b> Costs vary depending on whether you choose engineered wood, solid timber, natural veneer, marble accents, or imported premium materials.
   </li>
 
   <li>
-    <b className="text-[#4eb5a9]">Joinery scope -</b> Full fit-out joinery works such as wardrobes, kitchens, wall cladding, and built-in units require more extensive detailing and installation effort.
+    <b className="text-[#743e38]">Joinery scope -</b> Full fit-out joinery works such as wardrobes, kitchens, wall cladding, and built-in units require more extensive detailing and installation effort.
   </li>
 
   <li>
-    <b className="text-[#4eb5a9]">Finishes & hardware -</b> Premium paints, laminates, lacquer finishes, and high-end hardware fittings significantly influence the final pricing.
+    <b className="text-[#743e38]">Finishes & hardware -</b> Premium paints, laminates, lacquer finishes, and high-end hardware fittings significantly influence the final pricing.
   </li>
 
   <li>
-    <b className="text-[#4eb5a9]">Customization level -</b> Highly personalized solutions tailored to unique spaces or client-specific requirements generally require more design and production resources.
+    <b className="text-[#743e38]">Customization level -</b> Highly personalized solutions tailored to unique spaces or client-specific requirements generally require more design and production resources.
   </li>
 
   <li>
-    <b className="text-[#4eb5a9]">Project timeline -</b> Faster delivery schedules may increase costs due to prioritization of labor, production, and installation resources.
+    <b className="text-[#743e38]">Project timeline -</b> Faster delivery schedules may increase costs due to prioritization of labor, production, and installation resources.
   </li>
 </ul>
 

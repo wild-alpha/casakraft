@@ -58,7 +58,7 @@ const TestimonialCarousel = () => {
           <p className="text-white/80 text-sm md:text-lg leading-relaxed italic font-play">
             "{testimonials[idx].quote}"
           </p>
-          <div className="mt-6 text-[#4eb5a9] font-semibold text-sm md:text-base">
+          <div className="mt-6 text-[#743e38] font-semibold text-sm md:text-base">
             — {testimonials[idx].author}
           </div>
         </div>
@@ -76,7 +76,7 @@ const TestimonialCarousel = () => {
           </div>
           <button
             onClick={() => change(idx + 1)}
-            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#4eb5a9] hover:bg-[#4eb5a9] hover:text-black transition"
+            className="w-10 h-10 rounded-full border border-[#4eb5a9] text-[#743e38] hover:bg-[#4eb5a9] hover:text-black transition"
           >
             ›
           </button>
@@ -188,7 +188,7 @@ const DProjects = () => {
             </h2>
             <p className="text-white/80 text-sm md:text-base font-play leading-relaxed">
               A penthouse in Dubai is more than a home — it is a statement of achievement, taste, and lifestyle. At Casa Kraft Interior Design & Renovation, we understand the unique demands of luxury penthouse living and deliver interiors that match the grandeur of the space. As one of the{" "}
-              <b className="text-[#4eb5a9]">
+              <b className="text-[#743e38]">
                 <a href="https://casakraftinteriors.ae/">best interior designers in Dubai</a>
               </b>
               , we bring together a team of expert architects, designers, and master craftsmen to create penthouse interiors that are as functional as they are breathtaking. From sky-high living rooms with panoramic views to bespoke master suites, custom kitchens, and private terraces — every element is thoughtfully designed and meticulously executed to reflect your vision of luxury living.
@@ -258,7 +258,7 @@ const DProjects = () => {
                 key={step.id}
                 className="bg-white/5 hover:bg-white/10 transition rounded-xl p-6 border border-white/10"
               >
-                <div className="text-[#4eb5a9] font-bold text-sm mb-2">{step.id}</div>
+                <div className="text-[#743e38] font-bold text-sm mb-2">{step.id}</div>
                 <h3 className="font-conthrax text-sm md:text-base mb-3">{step.title}</h3>
                 <p className="text-xs md:text-sm text-white/80 leading-relaxed">{step.desc}</p>
               </div>
@@ -299,8 +299,8 @@ const DProjects = () => {
             </h2>
             <p className="text-zinc-400 mx-auto">
               Casa Kraft Interior Design & Renovation delivers premium penthouse interior design services across Dubai's most prestigious residential addresses. Whether your penthouse overlooks the Palm, the Downtown skyline, or the Dubai Marina waterfront, our team brings unmatched design expertise to your doorstep. We proudly serve clients across{" "}
-              <b className="text-[#4eb5a9]">Palm Jumeirah, Downtown Dubai, Dubai Marina, Bluewaters Island, DIFC, Business Bay, Dubai Creek Harbour,</b>{" "}
-              and <b className="text-[#4eb5a9]">Emirates Hills.</b>
+              <b className="text-[#743e38]">Palm Jumeirah, Downtown Dubai, Dubai Marina, Bluewaters Island, DIFC, Business Bay, Dubai Creek Harbour,</b>{" "}
+              and <b className="text-[#743e38]">Emirates Hills.</b>
             </p>
           </div>
 
@@ -317,13 +317,13 @@ const DProjects = () => {
               Key Factors That Affect Penthouse Interior Design Cost
             </h2>
             <ul className="list-disc space-y-3 pl-4">
-              <li><b className="text-[#4eb5a9]">Penthouse size —</b> Larger spaces require more materials, design time, and installation effort, though larger projects can benefit from economies of scale.</li>
-              <li><b className="text-[#4eb5a9]">Design complexity —</b> Bespoke features such as curved ceilings, feature walls, custom joinery, and intricate lighting designs increase both time and cost.</li>
-              <li><b className="text-[#4eb5a9]">Material selection —</b> Premium choices such as Italian marble, natural stone, solid timber, and imported hardware significantly influence the final budget.</li>
-              <li><b className="text-[#4eb5a9]">MEP works —</b> The scope of electrical, plumbing, and air conditioning upgrades depends on the existing condition of the space and desired outcome.</li>
-              <li><b className="text-[#4eb5a9]">Smart home integration —</b> Automation systems for lighting, climate control, security, and AV require specialist installation but add lasting value to luxury penthouses.</li>
-              <li><b className="text-[#4eb5a9]">Custom furniture & joinery —</b> Bespoke wardrobes, kitchen cabinetry, entertainment walls, and statement pieces vary in cost based on material and complexity.</li>
-              <li><b className="text-[#4eb5a9]">Project timeline —</b> Accelerated delivery schedules may require additional resources. Standard penthouse projects typically take between 8 to 20 weeks.</li>
+              <li><b className="text-[#743e38]">Penthouse size —</b> Larger spaces require more materials, design time, and installation effort, though larger projects can benefit from economies of scale.</li>
+              <li><b className="text-[#743e38]">Design complexity —</b> Bespoke features such as curved ceilings, feature walls, custom joinery, and intricate lighting designs increase both time and cost.</li>
+              <li><b className="text-[#743e38]">Material selection —</b> Premium choices such as Italian marble, natural stone, solid timber, and imported hardware significantly influence the final budget.</li>
+              <li><b className="text-[#743e38]">MEP works —</b> The scope of electrical, plumbing, and air conditioning upgrades depends on the existing condition of the space and desired outcome.</li>
+              <li><b className="text-[#743e38]">Smart home integration —</b> Automation systems for lighting, climate control, security, and AV require specialist installation but add lasting value to luxury penthouses.</li>
+              <li><b className="text-[#743e38]">Custom furniture & joinery —</b> Bespoke wardrobes, kitchen cabinetry, entertainment walls, and statement pieces vary in cost based on material and complexity.</li>
+              <li><b className="text-[#743e38]">Project timeline —</b> Accelerated delivery schedules may require additional resources. Standard penthouse projects typically take between 8 to 20 weeks.</li>
             </ul>
             <p className="mt-6 text-white/80">
               Get a free, no-obligation quote. Every penthouse is unique — let Casa Kraft Interiors provide you with a tailored quotation designed specifically for your space, style, and requirements.
@@ -368,7 +368,7 @@ const DProjects = () => {
         <div className="space-y-4 text-white/80 text-sm sm:text-base font-play text-left">
           <p>
             A penthouse interior is more than aesthetics — it is the ultimate expression of luxury living, personal style, and architectural vision. At Casa Kraft Interior Design & Renovation, we don't simply design penthouse interiors; we create residences that inspire, impress, and stand the test of time. Whether you require a complete penthouse transformation, a refined renovation, or bespoke furniture and joinery solutions, our team delivers excellence at every stage. Contact Casa Kraft today and let us bring your dream penthouse to life —{" "}
-            <b className="text-[#4eb5a9]">
+            <b className="text-[#743e38]">
               <a href="https://casakraftinteriors.ae/interior-design-dubai">explore our full range of interior design services.</a>
             </b>
           </p>

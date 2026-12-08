@@ -1,12 +1,6 @@
-"use client";
 
-import React, { useLayoutEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-
-gsap.registerPlugin(ScrollTrigger);
 
 // ---------------- AREAS ----------------
 const areas = [
@@ -33,47 +27,12 @@ const services = [
 ];
 
 const PProjects = () => {
-  const sectionRef = useRef(null);
-
-  useLayoutEffect(() => {
-    const ctx = gsap.context(() => {
-      // Areas animation
-      gsap.from(".area-card", {
-        opacity: 0,
-        y: 30,
-        duration: 0.8,
-        stagger: 0.07,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: ".areas-section",
-          start: "top 85%",
-        },
-      });
-
-      // Services animation
-      gsap.from(".service-card", {
-        opacity: 0,
-        y: 30,
-        duration: 0.8,
-        stagger: 0.07,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: ".services-section",
-          start: "top 85%",
-        },
-      });
-    }, sectionRef);
-
-    return () => ctx.revert();
-  }, []);
-
   return (
-    <section
-      ref={sectionRef}
-      className="bg-[url('/images/p-bg.webp')] bg-cover bg-center bg-no-repeat text-white py-14"
-    >
+    <section className="bg-[url('/images/p-bg.webp')] bg-cover bg-center bg-no-repeat text-white py-14">
+
       {/* ================= AREAS ================= */}
       <div className="areas-section max-w-6xl mx-auto px-4 md:px-10 lg:px-14 mb-20">
+
         <h2 className="text-white mb-10 md:text-3xl font-bold text-center">
           AREAS WE SERVE IN DUBAI
         </h2>
@@ -83,14 +42,15 @@ const PProjects = () => {
             <Link
               key={item.id}
               href={item.href}
-              className="area-card group relative overflow-hidden rounded-md border border-white/10"
+              className="group relative overflow-hidden rounded-md border border-white/10"
             >
               <Image
                 src={item.src}
                 alt={item.name}
                 width={700}
                 height={400}
-                className="w-full h-[180px] object-cover group-hover:scale-105 transition duration-500"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                className="w-full h-[180px] object-cover"
               />
 
               <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/60 to-transparent" />
@@ -100,7 +60,7 @@ const PProjects = () => {
                   {item.name}
                 </h3>
 
-                <p className="text-[10px] text-white/70 opacity-0 group-hover:opacity-100 transition duration-300">
+                <p className="text-[10px] text-white/70">
                   Interior projects in {item.name}
                 </p>
               </div>
@@ -111,6 +71,7 @@ const PProjects = () => {
 
       {/* ================= SERVICES ================= */}
       <div className="services-section max-w-6xl mx-auto px-4 md:px-10 lg:px-14">
+
         <h2 className="text-white mb-10 md:text-3xl font-bold text-center">
           OUR INTERIOR DESIGN SERVICES IN DUBAI
         </h2>
@@ -120,14 +81,15 @@ const PProjects = () => {
             <Link
               key={item.id}
               href={item.href}
-              className="service-card group relative overflow-hidden rounded-md border border-white/10"
+              className="group relative overflow-hidden rounded-md border border-white/10"
             >
               <Image
                 src={item.src}
                 alt={item.name}
                 width={700}
                 height={400}
-                className="w-full h-[180px] object-cover group-hover:scale-105 transition duration-500"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                className="w-full h-[180px] object-cover"
               />
 
               <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/60 to-transparent" />
@@ -137,7 +99,7 @@ const PProjects = () => {
                   {item.name}
                 </h3>
 
-                <p className="text-[10px] text-white/70 opacity-0 group-hover:opacity-100 transition duration-300">
+                <p className="text-[10px] text-white/70">
                   Premium {item.name} in Dubai
                 </p>
               </div>
@@ -149,15 +111,12 @@ const PProjects = () => {
         <div className="mt-12 flex justify-center">
           <a
             href="mailto:info@casakraftinteriors.ae"
-            className="uppercase font-semibold tracking-wide px-20 py-3.5 text-sm text-[#743e38] bg-transparent transition duration-300 hover:bg-[#4eb5a9]/10 border border-transparent"
-            style={{
-              borderImage: "linear-gradient(to right, #caa193, #4eb5a9)",
-              borderImageSlice: 1,
-            }}
+            className="uppercase font-semibold tracking-wide px-20 py-3.5 text-sm text-[#743e38] bg-transparent border border-[#caa193]"
           >
             SEND YOUR ENQUIRY NOW
           </a>
         </div>
+
       </div>
     </section>
   );

@@ -1,51 +1,93 @@
-"use client";
 
-import React from "react";
 import Image from "next/image";
+import Link from "next/link";
+
+const highlights = [
+  { label: "Approved by", value: "DM & DCD" },
+  { label: "Experience", value: "8+ Years" },
+  { label: "Joinery", value: "Own Factory" },
+];
 
 const PHeroSection = () => {
   return (
-    <section className="relative w-full h-screen overflow-hidden">
-      
+    <section className="relative isolate w-full overflow-hidden">
       {/* Background Image */}
       <Image
-        src="/images/pjv-1.png"
-        alt="Luxury Interior Design Dubai in palm jumeirah"
+        src="/images/burj-khalifa-address-boulevard-apartment-interior.webp"
+        alt="Casa Kraft Interiors residential interior design in Dubai"
         fill
         priority
-        className="object-cover"
+        sizes="100vw"
+        className="object-cover object-center"
       />
 
-      {/* Dark Gradient Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-transparent z-10" />
+      {/* Dark Overlay */}
+      <div
+        className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/70 to-black/30"
+        aria-hidden="true"
+      />
 
       {/* Content */}
-      <div className="relative z-20 flex items-center h-full">
-        <div className="max-w-6xl px-6 md:px-16 text-white">
-          
-          
+      <div className="relative z-10 px-4 sm:px-8 lg:px-16">
+        <div className="container mx-auto pt-32 pb-12 sm:pb-16 text-white">
+          <div className="max-w-3xl">
 
-          {/* Main Heading */}
-          <h1 className="text-3xl sm:text-5xl md:text-4xl font-conthrax leading-tight">
-           Interior Design Company in <br />Palm Jumeirah, Dubai
-          </h1>
+            <h1 className="text-3xl sm:text-5xl font-conthrax leading-tight">
+              Interior Design Company in{" "}
+              <span className="text-[#b98877]">
+                Palm Jumeirah, Dubai
+              </span>
+            </h1>
 
-          {/* Subheading */}
-          <p className="font-play mt-6  max-w-2xl text-gray-200">
-           Interior design company in Palm Jumeirah. We offer bespoke interiors, renovation services across Dubai. Call Now.</p>
+            <p className="font-play mt-5 max-w-2xl text-gray-200 text-sm sm:text-base leading-relaxed">
+              Casa Kraft Interiors is an interior design company in Palm
+              Jumeirah offering residential interior design, renovation
+              and fit-out solutions. From Signature Villas to modern
+              apartments, we manage projects from initial space planning
+              and design through execution and final handover, bringing
+              every stage together under one roof.
+            </p>
 
-          {/* CTA Button */}
-          <div className="mt-8">
-            <button className="bg-[#b98877] hover:bg-[#b88f83] text-black font-conthrax px-6 py-3 rounded-md transition duration-300">
-             <a href="https://casakraftinteriors.ae/gallery">Our Palm Jumeirah Projects</a> 
-            </button>
+            {/* CTA Buttons */}
+            <div className="mt-6 flex flex-col sm:flex-row gap-3">
+              <Link
+                href="/contact-us"
+                className="bg-[#b98877] hover:bg-[#caa193] text-black font-conthrax px-7 py-3.5 rounded-md text-center text-sm transition-colors duration-300"
+              >
+                Book a Consultation
+              </Link>
+
+              <a
+                href="https://wa.me/971586023677"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="border border-[#b98877] text-[#caa193] hover:bg-[#b98877] hover:text-black font-conthrax px-7 py-3.5 rounded-md text-center text-sm transition-colors duration-300"
+              >
+                WhatsApp +971 58 602 3677
+              </a>
+            </div>
+
+            {/* Company Highlights */}
+            <div className="mt-8 grid grid-cols-3 max-w-xl gap-3 sm:gap-6">
+              {highlights.map((h) => (
+                <div
+                  key={h.label}
+                  className="border-l-2 border-[#b98877] pl-3 sm:pl-4"
+                >
+                  <p className="text-[10px] sm:text-xs uppercase tracking-widest text-gray-300 font-play">
+                    {h.label}
+                  </p>
+
+                  <p className="text-sm sm:text-lg font-conthrax">
+                    {h.value}
+                  </p>
+                </div>
+              ))}
+            </div>
+
           </div>
-
         </div>
       </div>
-
-      
-
     </section>
   );
 };

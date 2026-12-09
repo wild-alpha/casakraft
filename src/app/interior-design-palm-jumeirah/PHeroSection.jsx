@@ -13,7 +13,7 @@ const PHeroSection = () => {
     <section className="relative isolate w-full overflow-hidden">
       {/* Background Image */}
       <Image
-        src="/images/burj-khalifa-address-boulevard-apartment-interior.webp"
+        src="/images/palm-jumeirah-interior-design-hero.png"
         alt="Casa Kraft Interiors residential interior design in Dubai"
         fill
         priority

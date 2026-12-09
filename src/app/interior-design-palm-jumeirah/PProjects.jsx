@@ -3,24 +3,46 @@ import Link from "next/link";
 
 /* IMAGES: current files, swap paths here */
 const IMG = {
-  intro: "/images/downtown-dubai-apartment-interior-detail.webp",
-  penthouseCard: "/images/luxury-penthouse-interior-design-downtown-dubai.webp",
-  apartment: "/images/apartment-penthouse-interior-design-downtown-dubai.webp",
-  office: "/images/office-interior-design-downtown-dubai.webp",
-  joinery: "/images/bespoke-joinery-downtown-dubai-apartment.webp",
-  restaurant: "/images/restaurant-cafe-interior-design-downtown-dubai.webp",
-  villaCard: "/images/old-town-downtown-dubai-interior-design.webp",
-  villa: "/images/opera-district-apartment-interior-downtown-dubai.webp",
-  towers: "/images/downtown-dubai-apartment-interior-with-burj-khalifa-views.webp",
-  fitout: "/images/interior-fitout-approvals-downtown-dubai.webp",
-  factory: "/images/in-house-joinery-custom-cabinetry-dubai.webp",
-  coastal: "/images/luxury-apartment-materials-finishes-downtown-dubai.webp",
-  outdoor: "/images/retail-interior-design-downtown-dubai.webp",
-  cost: "/images/interior-design-cost-downtown-dubai-apartment.webp",
-  why: "/images/interior-fitout-quality-downtown-dubai.webp",
-  process: "/images/interior-design-consultation-downtown-dubai.webp",
-  faq: "/images/downtown-dubai-interior-design-faq.webp",
-  cta: "/images/book-interior-design-consultation-downtown-dubai.webp",
+  intro: "/images/palm-jumeirah-interior-detail-travertine-walnut.png",
+  penthouseCard: "/images/palm-jumeirah-penthouse-interior-design.png",
+  apartment: "/images/palm-jumeirah-apartment-interior-design.png",
+  office: "/images/palm-jumeirah-office-interior-design.png",
+  joinery: "/images/palm-jumeirah-bespoke-joinery-custom-furniture.png",
+  restaurant: "/images/palm-jumeirah-restaurant-interior-design.png",
+  villaCard: "/images/palm-jumeirah-villa-interior-design-dubai.webp",
+  villa: "/images/palm-jumeirah-villa-renovation-interior.png",
+  towers: "/images/palm-jumeirah-apartment-interior-sea-view.png",
+  fitout: "/images/palm-jumeirah-turnkey-interior-fitout.png",
+  factory: "/images/palm-jumeirah-custom-kitchen-joinery.png",
+  coastal: "/images/palm-jumeirah-coastal-interior-materials.png",
+  outdoor: "/images/palm-jumeirah-outdoor-living-terrace-design.png",
+  cost: "/images/palm-jumeirah-interior-design-cost-material-selection.png",
+  why: "/images/palm-jumeirah-interior-fitout-quality-craftsmanship.png",
+  process: "/images/palm-jumeirah-interior-design-consultation.png",
+  faq: "/images/palm-jumeirah-home-interior-faq.png",
+  cta: "/images/palm-jumeirah-home-design-consultation-cta.png",
+};
+
+/* ALT TEXT: from the image optimization file */
+const ALT = {
+  intro: "Travertine and smoked walnut interior detailing in a Palm Jumeirah residence",
+  penthouseCard: "Palm Jumeirah penthouse living room with panoramic sea-facing glazing",
+  apartment: "Open-plan Palm Jumeirah apartment living and dining interior",
+  office: "Contemporary private office interior with warm walnut finishes in Palm Jumeirah",
+  joinery: "Bespoke smoked walnut kitchen joinery with an ivory stone island in Palm Jumeirah",
+  restaurant: "Contemporary Palm Jumeirah restaurant interior with curved banquette seating",
+  villaCard: "Contemporary villa living room with garden access in Palm Jumeirah",
+  villa: "Renovated Palm Jumeirah villa interior with connected living and dining spaces",
+  towers: "Palm Jumeirah apartment living room overlooking the Arabian Gulf",
+  fitout: "Completed turnkey interior fit-out in a Palm Jumeirah apartment",
+  factory: "Custom kitchen cabinetry and travertine island in a Palm Jumeirah home",
+  coastal: "Coastal-resilient interior material samples for Palm Jumeirah homes",
+  outdoor: "Palm Jumeirah villa terrace with shaded outdoor seating and pool",
+  cost: "Interior design material samples and floor plan for a Palm Jumeirah home",
+  why: "Precision walnut joinery and stone finishing in a Palm Jumeirah interior",
+  process: "Interior design consultation reviewing floor plans and material samples for a Palm Jumeirah home",
+  faq: "Calm contemporary Palm Jumeirah apartment interior with warm natural finishes",
+  cta: "Welcoming Palm Jumeirah villa living room opening onto a private terrace",
 };
 
 /* Keep FAQs and process steps identical to the copy in layout.js */
@@ -60,12 +82,12 @@ const keyFacts = [
 ];
 
 const services = [
-  { title: "Villa Interior Design", text: "Layouts, extensions, finishes, lighting and furniture for Signature Villas, Garden Homes and Canal Cove townhouses.", image: IMG.villaCard, href: "/villa-interior-design-palm-jumeirah", link: "Villa Interior Design Palm Jumeirah" },
-  { title: "Apartment Interior Design", text: "Layout changes, kitchens, bathrooms and storage for trunk and Crescent apartments.", image: IMG.apartment, href: "/apartment-design-palm-jumeirah", link: "Apartment Design Palm Jumeirah" },
-  { title: "Penthouse Interior Design", text: "Double-height living rooms, terraces and large open-plan spaces.", image: IMG.penthouseCard, href: "/penthouse-interior-design-palm-jumeirah", link: "Penthouse Interior Design Palm Jumeirah" },
-  { title: "Office Interior Design", text: "Workspaces and offices on the Palm.", image: IMG.office, href: "/office-interior-design-palm-jumeirah", link: "Office Interior Design Palm Jumeirah" },
-  { title: "Restaurant Interior Design", text: "Restaurants, cafes and lounges, built to the authority fit-out rules.", image: IMG.restaurant, href: "/restaurant-interior-palm-jumeirah", link: "Restaurant Interior Palm Jumeirah" },
-  { title: "Joinery and Custom Furniture", text: "Kitchens, wardrobes, wall panelling and loose furniture made in our own factory.", image: IMG.joinery, href: "/custom-furniture-joinery-dubai", link: "See Bespoke Joinery" },
+  { title: "Villa Interior Design", text: "Layouts, extensions, finishes, lighting and furniture for Signature Villas, Garden Homes and Canal Cove townhouses.", image: IMG.villaCard, alt: ALT.villaCard, href: "/villa-interior-design-palm-jumeirah", link: "Villa Interior Design Palm Jumeirah" },
+  { title: "Apartment Interior Design", text: "Layout changes, kitchens, bathrooms and storage for trunk and Crescent apartments.", image: IMG.apartment, alt: ALT.apartment, href: "/apartment-design-palm-jumeirah", link: "Apartment Design Palm Jumeirah" },
+  { title: "Penthouse Interior Design", text: "Double-height living rooms, terraces and large open-plan spaces.", image: IMG.penthouseCard, alt: ALT.penthouseCard, href: "/penthouse-interior-design-palm-jumeirah", link: "Penthouse Interior Design Palm Jumeirah" },
+  { title: "Office Interior Design", text: "Workspaces and offices on the Palm.", image: IMG.office, alt: ALT.office, href: "/office-interior-design-palm-jumeirah", link: "Office Interior Design Palm Jumeirah" },
+  { title: "Restaurant Interior Design", text: "Restaurants, cafes and lounges, built to the authority fit-out rules.", image: IMG.restaurant, alt: ALT.restaurant, href: "/restaurant-interior-palm-jumeirah", link: "Restaurant Interior Palm Jumeirah" },
+  { title: "Joinery and Custom Furniture", text: "Kitchens, wardrobes, wall panelling and loose furniture made in our own factory.", image: IMG.joinery, alt: ALT.joinery, href: "/custom-furniture-joinery-dubai", link: "See Bespoke Joinery" },
 ];
 
 const villaTypes = [
@@ -230,7 +252,7 @@ function Overview() {
             experience of the island, book a consultation with us. We will visit your property, take
             measurements and plan budgets.
           </p>
-          <Photo src={IMG.intro} alt="Palm Jumeirah apartment interior detail" className="flex-1 min-h-[200px]" />
+          <Photo src={IMG.intro} alt={ALT.intro} className="flex-1 min-h-[200px]" />
         </div>
         <div className={`${card} lg:col-span-6 p-5 sm:p-6`}>
           <h2 className={`${h3} mb-4`}>Key Facts: Casa Kraft, Interior Design Company in Palm Jumeirah, Dubai</h2>
@@ -262,7 +284,7 @@ function Services() {
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {services.map((s) => (
           <article key={s.title} className={`${card} flex flex-col hover:border-[#743e38]`}>
-            <Photo src={s.image} alt={`${s.title} in Palm Jumeirah`} className="h-36 !rounded-none" sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" />
+            <Photo src={s.image} alt={s.alt} className="h-36 !rounded-none" sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" />
             <div className="p-4 flex-1 flex flex-col">
               <h3 className={h3}>{s.title}</h3>
               <p className={`${body} mt-1.5 mb-3`}>{s.text}</p>
@@ -283,7 +305,7 @@ function Services() {
 function Villas() {
   return (
     <Section>
-      <Split image={IMG.villa} alt="Villa interior design and renovation in Palm Jumeirah">
+      <Split image={IMG.villa} alt={ALT.villa}>
         <h2 className={`${h2} mb-3`}>Villa Interior Design &amp; Renovation in Palm Jumeirah</h2>
         <p className={`${body} mb-4`}>
           Most of the villas on Palm Jumeirah were constructed in the 2000s, and many still have their
@@ -312,7 +334,7 @@ function Apartments() {
   return (
     <Section alt>
       <h2 className={`${h2} mb-4`}>Apartment &amp; Penthouse Interior Design in Palm Jumeirah</h2>
-      <Split image={IMG.towers} alt="Apartment interior design in Palm Jumeirah with sea views" reverse>
+      <Split image={IMG.towers} alt={ALT.towers} reverse>
         <div className="space-y-3 mb-4">
           <p className={body}>
             Apartment interior design in Palm Jumeirah is different from villa work. You&apos;re working
@@ -352,7 +374,7 @@ function Apartments() {
 function Fitout() {
   return (
     <Section>
-      <Split image={IMG.fitout} alt="Turnkey interior fit-out in Palm Jumeirah">
+      <Split image={IMG.fitout} alt={ALT.fitout}>
         <h2 className={`${h2} mb-3`}>Interior Fit-Out and Turnkey Renovation</h2>
         <p className={`${body} mb-4`}>
           A turnkey renovation in Palm Jumeirah means you deal with one company from design through to
@@ -375,7 +397,7 @@ function Fitout() {
         </ul>
       </Split>
       <div id="bespoke-joinery" className={`${card} mt-6 grid md:grid-cols-12 scroll-mt-28`}>
-        <Photo src={IMG.factory} alt="Bespoke joinery and custom kitchens for Palm Jumeirah homes" className="aspect-[16/9] md:aspect-auto md:min-h-[200px] md:col-span-4 !rounded-none" />
+        <Photo src={IMG.factory} alt={ALT.factory} className="aspect-[16/9] md:aspect-auto md:min-h-[200px] md:col-span-4 !rounded-none" />
         <div className="p-5 sm:p-6 md:col-span-8">
           <h2 className={`${h2} mb-3`}>Bespoke Joinery, Custom Kitchens and Furniture</h2>
           <p className={body}>
@@ -402,12 +424,12 @@ function Coastal() {
         into joinery. Strong sun fades fabrics and bleaches timber. Beachfront villa interior design has
         to account for all of this from the start, or you end up paying to fix it later.
       </p>
-      <Split image={IMG.coastal} alt="Marine-grade materials and finishes for Palm Jumeirah interiors">
+      <Split image={IMG.coastal} alt={ALT.coastal}>
         <h3 className={`${h3} mb-2`}>How we specify for the sea</h3>
         <Table head={["Problem", "What we specify instead"]} rows={coastal} />
       </Split>
       <div className="mt-6">
-        <Split image={IMG.outdoor} alt="Outdoor living design in Palm Jumeirah" reverse>
+        <Split image={IMG.outdoor} alt={ALT.outdoor} reverse>
           <h2 className={`${h2} mb-3`}>Outdoor Living Design in Palm Jumeirah</h2>
           <p className={`${body} mb-3`}>
             On the Palm, terraces, pool decks and beach frontage get used as much as the living room.
@@ -452,7 +474,7 @@ function Portfolio() {
 function Cost() {
   return (
     <Section alt>
-      <Split image={IMG.cost} alt="Interior design cost in Palm Jumeirah">
+      <Split image={IMG.cost} alt={ALT.cost}>
         <h2 className={`${h2} mb-3`}>Interior Design Cost in Palm Jumeirah</h2>
         <p className={`${body} mb-4`}>
           Every home on the Palm is different, so we price each project after a site survey. Five things
@@ -488,7 +510,7 @@ function Why() {
         ))}
       </ul>
       <div className="mt-6">
-        <Split image={IMG.why} alt="Choosing an interior design company in Palm Jumeirah" reverse>
+        <Split image={IMG.why} alt={ALT.why} reverse>
           <h3 className={`${h3} mb-2`}>Comparing companies? Ask these five questions</h3>
           <p className={`${body} mb-3`}>
             If you&apos;re looking for the best interior design company in Palm Jumeirah for your home,
@@ -524,7 +546,7 @@ function Process() {
           ))}
         </ol>
         <div className="relative min-h-[180px] rounded-sm overflow-hidden flex items-end p-4">
-          <Image src={IMG.process} alt="Interior design consultation for a Palm Jumeirah property" fill sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 100vw" className="object-cover" />
+          <Image src={IMG.process} alt={ALT.process} fill sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 100vw" className="object-cover" />
           <div className="absolute inset-0 bg-black/55" />
           <Link href="/contact-us" className={`relative w-full ${btn}`}>Book a Consultation</Link>
         </div>
@@ -540,7 +562,7 @@ function Faq() {
       <div className="grid lg:grid-cols-12 gap-6 lg:gap-10">
         <div className="lg:col-span-4 flex flex-col">
           <h2 className={`${h2} mb-4`}>Frequently Asked Questions</h2>
-          <Photo src={IMG.faq} alt="Palm Jumeirah interior design questions" className="hidden lg:block flex-1 min-h-[240px]" sizes="33vw" />
+          <Photo src={IMG.faq} alt={ALT.faq} className="hidden lg:block flex-1 min-h-[240px]" sizes="33vw" />
         </div>
         <div className="lg:col-span-8 space-y-2">
           {faqs.map((f, i) => (
@@ -563,7 +585,7 @@ function Faq() {
 function Contact() {
   return (
     <section className="relative border-t border-[#2E2E2E] font-play">
-      <Image src={IMG.cta} alt="Book an interior design consultation for your Palm Jumeirah home" fill sizes="100vw" className="object-cover" />
+      <Image src={IMG.cta} alt={ALT.cta} fill sizes="100vw" className="object-cover" />
       <div className="absolute inset-0 bg-[#111111]/85" />
       <div className="relative px-4 sm:px-8 lg:px-16 py-12">
         <div className="container mx-auto grid lg:grid-cols-5 gap-8 items-center">
